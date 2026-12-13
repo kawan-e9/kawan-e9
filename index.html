@@ -18,19 +18,21 @@
   <meta property="og:site_name" content="Kawan E9">
   <meta property="og:title" content="Kawan E9 : Solusi di Setiap Situasi">
   <meta property="og:description" content="Direktori mandiri 62 kantor Nodongbu, 18 shelter pekerja asing, 45 masjid di Korea Selatan, kalkulator pesangon &amp; lembur, kurs KRW–IDR, dan kamus Korea praktis.">
-  <meta property="og:image" content="./og-preview.svg">
-  <meta property="og:image:type" content="image/svg+xml">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://kawan-e9.github.io/kawan-e9/">
+  <meta property="og:image" content="https://kawan-e9.github.io/kawan-e9/logo-kawan-e9.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kawan E9 : Solusi di Setiap Situasi">
   <meta name="twitter:description" content="Direktori mandiri 62 kantor Nodongbu, 18 shelter, 45 masjid di Korea Selatan, kalkulator gaji &amp; pesangon, serta kamus Korea.">
-  <meta name="twitter:image" content="./og-preview.svg">
-  <link rel="shortcut icon" href="./favicon.ico" type="image/svg+xml">
+  <meta name="twitter:image" content="https://kawan-e9.github.io/kawan-e9/logo-kawan-e9.png">
+  <link rel="canonical" href="https://kawan-e9.github.io/kawan-e9/">
   <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="manifest" href="./manifest.json">
-  <link id="pwaAppIcon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230f172a'/%3E%3Cstop offset='100%25' stop-color='%231e3a8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='192' height='192' rx='44' fill='url(%23kawanGradMain)'/%3E%3Ccircle cx='96' cy='96' r='54' fill='none' stroke='%23fbbf24' stroke-width='10'/%3E%3Cpolygon points='124,68 106,106 68,124 86,86' fill='%2334d399'/%3E%3C/svg%3E">
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230f172a'/%3E%3Cstop offset='100%25' stop-color='%231e3a8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='192' height='192' rx='44' fill='url(%23kawanGradMain)'/%3E%3Ccircle cx='96' cy='96' r='54' fill='none' stroke='%23fbbf24' stroke-width='10'/%3E%3Cpolygon points='124,68 106,106 68,124 86,86' fill='%2334d399'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
   <title>Kawan E9 : Solusi di Setiap Situasi</title>
   <link rel="stylesheet" href="./tailwind.min.css">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
@@ -54,6 +56,15 @@
     :focus-visible {
       outline: 2px solid rgba(37, 99, 235, 0.65);
       outline-offset: 2px;
+    }
+    .hidden { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
     }
 
     body {
@@ -444,6 +455,12 @@
           <span class="font-semibold text-slate-700">Sen–Jum 09.00–18.00 KST · Istirahat 12.00–13.00 KST</span>
         </div>
         <div id="topUpcomingHolidaysPreview" class="bg-white/45 rounded-[18px] px-3 py-2 font-semibold text-slate-700 leading-relaxed"></div>
+        <div class="flex justify-end">
+          <button id="btnCopyScheduleSummary" type="button" class="motion-120 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-slate-900/90 hover:bg-slate-900 text-white text-[10px] font-extrabold cursor-pointer">
+            <i data-lucide="copy" class="w-3 h-3 text-amber-300 shrink-0"></i>
+            <span>Salin Ringkasan Jadwal</span>
+          </button>
+        </div>
       </div>
 
       <!-- Native App / Fullscreen Mode Banner (Auto-hides when already opened as App) -->
@@ -495,6 +512,10 @@
           <button id="btnToggleFont" type="button" class="motion-120 inline-flex items-center gap-1 px-3 py-2 rounded-full bg-white/10 hover:bg-white/20 text-amber-300 text-xs font-extrabold cursor-pointer" title="Perbesar Ukuran Huruf">
             <i data-lucide="type" class="w-3.5 h-3.5"></i>
             <span>A+</span>
+          </button>
+          <button id="btnToggleGlassTone" type="button" class="motion-120 inline-flex items-center gap-1 px-3 py-2 rounded-full bg-white/10 hover:bg-white/20 text-cyan-300 text-xs font-extrabold cursor-pointer" title="Mode Kaca Kontras">
+            <i data-lucide="contrast" class="w-3.5 h-3.5"></i>
+            <span>Kontras</span>
           </button>
           <button id="btnSharePortal" type="button" class="motion-120 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-xs font-extrabold shadow-none cursor-pointer">
             <i data-lucide="share-2" class="w-3.5 h-3.5"></i>
@@ -696,7 +717,7 @@
             <i data-lucide="globe" class="w-3 h-3 text-blue-600"></i>
             <span>EPS (eps.go.kr)</span>
           </a>
-          <a href="https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000339&systCnntId=CI00002290&systId=SI00000446" target="_blank" rel="noopener noreferrer" class="tactile-press motion-120 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-[18px] bg-white/30 hover:bg-blue-50 text-slate-800 font-bold">
+          <a href="https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000339&amp;systCnntId=CI00002290&amp;systId=SI00000446" target="_blank" rel="noopener noreferrer" class="tactile-press motion-120 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-[18px] bg-white/30 hover:bg-blue-50 text-slate-800 font-bold">
             <i data-lucide="briefcase" class="w-3 h-3 text-indigo-600"></i>
             <span>Work24 (고용24)</span>
           </a>
@@ -792,7 +813,7 @@
           <h2 class="text-sm font-extrabold text-slate-900 mt-1">Cek Nodongbu, Shelter &amp; Masjid Berdasarkan Kota / Kawasan Pabrik</h2>
         </div>
         <div class="flex flex-wrap items-center gap-1.5">
-          <select id="regionMatcherSelect" class="px-3 py-2 rounded-[18px] bg-white/35 font-bold text-slate-800 text-xs">
+          <select id="regionMatcherSelect" aria-label="Pilih kota wilayah kerja" class="px-3 py-2 rounded-[18px] bg-white/35 font-bold text-slate-800 text-xs">
             <option value="Eumseong">Eumseong · 음성 (Chungbuk)</option>
             <option value="Ansan">Ansan · 안산 (Gyeonggi)</option>
             <option value="Hwaseong">Hwaseong · 화성 (Gyeonggi)</option>
@@ -807,7 +828,8 @@
             <option value="Changwon">Changwon · 창원 (Gyeongnam)</option>
             <option value="Busan">Busan · 부산</option>
             <option value="Ulsan">Ulsan · 울산</option>
-            <option value="Gwangju">Gwangju · 광주</option>
+            <option value="GwangjuMetro">Gwangju Metropolitan · 광주광역시</option>
+            <option value="GwangjuGyeonggi">Gwangju Gyeonggi · 경기도 광주</option>
           </select>
           <button id="btnCopyRegionBundle" type="button" class="motion-120 inline-flex items-center gap-1 px-3 py-2 rounded-[18px] bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs cursor-pointer">
             <i data-lucide="copy" class="w-3.5 h-3.5"></i>
@@ -908,7 +930,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
           <div class="sm:col-span-2 relative">
             <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3"></i>
-            <input id="searchInput" type="text" placeholder="Cari kota, provinsi, atau nama kantor..." class="w-full pl-10 pr-16 py-2.5 text-sm rounded-[18px] bg-white/30 focus:outline-none focus:ring-0 focus:ring-0">
+            <input id="searchInput" aria-label="Cari kantor Nodongbu" type="text" placeholder="Cari kota, provinsi, atau nama kantor..." class="w-full pl-10 pr-16 py-2.5 text-sm rounded-[18px] bg-white/30 focus:outline-none focus:ring-2 focus:ring-blue-500/60">
             <button id="btnClearSearch" type="button" class="hidden absolute right-2.5 top-2 text-xs font-bold px-2 py-1 rounded-lg bg-slate-200 text-slate-700 hover:bg-slate-300 cursor-pointer">Hapus</button>
           </div>
           <div class="flex items-center">
@@ -986,13 +1008,17 @@
               <i data-lucide="phone" class="w-3.5 h-3.5"></i>
               <span>041-622-9314 (Cheonan)</span>
             </a>
+            <button id="btnOpenConsultFromTile" type="button" class="motion-120 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[18px] bg-slate-900 hover:bg-slate-800 text-white text-xs font-extrabold cursor-pointer">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+              <span>Konsultasi Ansan &amp; Cheonan</span>
+            </button>
           </div>
         </div>
 
         <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
           <div class="relative flex-1">
             <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3"></i>
-            <input id="shelterSearchInput" type="text" placeholder="Cari kota shelter atau kontak (Ansan, Cheonan, Incheon, Busan, Gimhae)..." class="w-full pl-10 pr-16 py-2.5 text-sm rounded-[18px] bg-white/30 focus:outline-none focus:ring-0 focus:ring-0">
+            <input id="shelterSearchInput" aria-label="Cari shelter" type="text" placeholder="Cari kota shelter atau kontak (Ansan, Cheonan, Incheon, Busan, Gimhae)..." class="w-full pl-10 pr-16 py-2.5 text-sm rounded-[18px] bg-white/30 focus:outline-none focus:ring-2 focus:ring-blue-500/60">
             <button id="btnClearShelterSearch" type="button" class="hidden absolute right-2.5 top-2 text-xs font-bold px-2 py-1 rounded-lg bg-slate-200 text-slate-700 hover:bg-slate-300 cursor-pointer">Hapus</button>
           </div>
           <span id="shelterCountBadge" class="liquid-subglass text-xs font-extrabold text-slate-700 px-3.5 py-2.5 rounded-[18px] text-center shrink-0">18 Pusat Bantuan</span>
@@ -1036,7 +1062,7 @@
 
         <div class="relative">
           <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3"></i>
-          <input id="mosqueSearchInput" type="text" placeholder="Cari kota atau nama masjid (Geumwang, Mugeuk, Al-Barokah, Hwaseong, Changwon, Gumi, Ansan)..." class="w-full pl-10 pr-16 py-2.5 text-sm rounded-[18px] bg-white/30 focus:outline-none focus:ring-0 focus:ring-0">
+          <input id="mosqueSearchInput" aria-label="Cari masjid" type="text" placeholder="Cari kota atau nama masjid (Geumwang, Mugeuk, Al-Barokah, Hwaseong, Changwon, Gumi, Ansan)..." class="w-full pl-10 pr-16 py-2.5 text-sm rounded-[18px] bg-white/30 focus:outline-none focus:ring-2 focus:ring-blue-500/60">
           <button id="btnClearMosqueSearch" type="button" class="hidden absolute right-2.5 top-2 text-xs font-bold px-2 py-1 rounded-lg bg-slate-200 text-slate-700 hover:bg-slate-300 cursor-pointer">Hapus</button>
         </div>
 
@@ -1400,7 +1426,7 @@
 
         <div class="relative">
           <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3"></i>
-          <input id="kamusSearchInput" type="text" placeholder="Cari kata atau kalimat (mesin, lembur, gaji, sakit, diagnosis, bank, alamat)..." class="w-full pl-10 pr-3.5 py-2.5 text-sm rounded-[18px] bg-white/30 focus:outline-none focus:ring-0 focus:ring-0">
+          <input id="kamusSearchInput" aria-label="Cari kamus Korea" type="text" placeholder="Cari kata atau kalimat (mesin, lembur, gaji, terluka, diagnosis, bank, alamat)..." class="w-full pl-10 pr-3.5 py-2.5 text-sm rounded-[18px] bg-white/30 focus:outline-none focus:ring-2 focus:ring-blue-500/60">
         </div>
 
         <div class="space-y-2">
@@ -1443,9 +1469,9 @@
           <div class="liquid-subglass rounded-[24px] p-4 space-y-3">
             <h3 class="text-sm font-extrabold text-slate-900">1. Estimasi Pesangon (퇴직금 — Min. 1 Tahun Kerja)</h3>
             <div class="grid grid-cols-3 gap-2 text-xs">
-              <div><label class="block font-bold text-slate-700 mb-1">Gaji/Bln</label><input id="pesangonAvgWage" type="number" value="2500000" step="50000" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
-              <div><label class="block font-bold text-slate-700 mb-1">Tahun</label><input id="pesangonYears" type="number" value="1" min="0" max="10" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
-              <div><label class="block font-bold text-slate-700 mb-1">Bulan</label><input id="pesangonMonths" type="number" value="6" min="0" max="11" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
+              <div><label for="pesangonAvgWage" class="block font-bold text-slate-700 mb-1">Gaji/Bln</label><input id="pesangonAvgWage" type="number" value="2500000" step="50000" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
+              <div><label for="pesangonYears" class="block font-bold text-slate-700 mb-1">Tahun</label><input id="pesangonYears" type="number" value="1" min="0" max="10" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
+              <div><label for="pesangonMonths" class="block font-bold text-slate-700 mb-1">Bulan</label><input id="pesangonMonths" type="number" value="6" min="0" max="11" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
             </div>
             <button id="btnCalcPesangon" type="button" class="motion-120 w-full py-2.5 rounded-[18px] bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold cursor-pointer">Hitung Perkiraan Pesangon</button>
             <div id="pesangonResult" class="hidden rounded-[18px] bg-emerald-50/90 p-3 text-xs space-y-1"></div>
@@ -1454,10 +1480,10 @@
           <div class="liquid-subglass rounded-[24px] p-4 space-y-3">
             <h3 class="text-sm font-extrabold text-slate-900">2. Cek Lembur &amp; Shift Malam (잔업·야간수당)</h3>
             <div class="grid grid-cols-2 gap-2 text-xs">
-              <div><label class="block font-bold text-slate-700 mb-1">Upah/Jam (KRW)</label><input id="otHourly" type="number" value="10320" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
-              <div><label class="block font-bold text-slate-700 mb-1">Jam Lembur (1.5x)</label><input id="otHours" type="number" value="40" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
-              <div><label class="block font-bold text-slate-700 mb-1">Kerja Libur (1.5x)</label><input id="holidayHours" type="number" value="16" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
-              <div><label class="block font-bold text-slate-700 mb-1">Jam Malam (+0.5x)</label><input id="nightHours" type="number" value="0" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
+              <div><label for="otHourly" class="block font-bold text-slate-700 mb-1">Upah/Jam (KRW)</label><input id="otHourly" type="number" value="10320" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
+              <div><label for="otHours" class="block font-bold text-slate-700 mb-1">Jam Lembur (1.5x)</label><input id="otHours" type="number" value="40" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
+              <div><label for="holidayHours" class="block font-bold text-slate-700 mb-1">Kerja Libur (1.5x)</label><input id="holidayHours" type="number" value="16" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
+              <div><label for="nightHours" class="block font-bold text-slate-700 mb-1">Jam Malam (+0.5x)</label><input id="nightHours" type="number" value="0" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35"></div>
             </div>
             <button id="btnCalcOvertime" type="button" class="motion-120 w-full py-2.5 rounded-[18px] bg-slate-900 hover:bg-slate-800 text-white text-xs font-extrabold cursor-pointer">Hitung Total Gaji Kotor</button>
             <div id="overtimeResult" class="hidden rounded-[18px] bg-blue-50/90 p-3 text-xs space-y-1"></div>
@@ -1482,8 +1508,8 @@
               <button type="button" data-fx-preset="3000000" class="motion-120 px-2 py-0.5 rounded-full bg-white/30 font-bold text-slate-700 cursor-pointer">3 Jt</button>
             </div>
             <div class="grid grid-cols-2 gap-2 text-xs">
-              <div><label class="block font-bold text-slate-700 mb-1">Nominal KRW</label><input id="fxWonInput" type="number" value="2500000" step="50000" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35 font-semibold"></div>
-              <div><label class="block font-bold text-slate-700 mb-1">Kurs 1 KRW (IDR)</label><input id="fxRateInput" type="number" value="11.3" step="0.01" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35 font-semibold"></div>
+              <div><label for="fxWonInput" class="block font-bold text-slate-700 mb-1">Nominal KRW</label><input id="fxWonInput" type="number" value="2500000" step="50000" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35 font-semibold"></div>
+              <div><label for="fxRateInput" class="block font-bold text-slate-700 mb-1">Kurs 1 KRW (IDR)</label><input id="fxRateInput" type="number" value="11.3" step="0.01" class="w-full px-2.5 py-2 rounded-[18px] bg-white/35 font-semibold"></div>
             </div>
             <div id="fxResultBox" class="rounded-[18px] bg-emerald-50/90 p-3 text-sm font-black text-emerald-950"></div>
             <div id="fxStatusMeta" class="text-[11px] font-semibold text-slate-600">Memuat kurs pasar dunia KRW &rarr; IDR...</div>
@@ -1495,7 +1521,7 @@
               <button type="button" data-today-target="moveDateInput" class="motion-120 px-2.5 py-1 rounded-full bg-white/60 hover:bg-white text-slate-800 text-[10px] font-extrabold cursor-pointer">Hari Ini</button>
             </div>
             <div class="flex gap-2">
-              <input id="moveDateInput" type="date" class="flex-1 px-3 py-2 text-xs rounded-[18px] bg-white/35">
+              <input id="moveDateInput" aria-label="Tanggal pindah" type="date" class="flex-1 px-3 py-2 text-xs rounded-[18px] bg-white/35">
               <button id="btnCalcMove14" type="button" class="motion-120 px-3.5 py-2 rounded-[18px] bg-slate-900 text-white text-xs font-extrabold cursor-pointer">Cek Batas</button>
             </div>
             <div id="move14Result" class="hidden text-xs p-2.5 rounded-[18px] bg-amber-100/35 font-semibold"></div>
@@ -1580,13 +1606,13 @@
   </div>
 
   <!-- Common Shelter Consultation Modal (Ansan & Cheonan Priority) -->
-  <div id="consultSheetModal" class="fixed inset-0 z-50 hidden backdrop-fade-120 bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-4">
+  <div id="consultSheetModal" role="dialog" aria-modal="true" aria-label="Konsultasi shelter Ansan dan Cheonan" class="fixed inset-0 z-50 hidden backdrop-fade-120 bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-4">
     <div class="liquid-glass sheet-open-120 squircle max-w-md w-full p-5 space-y-3.5">
       <div class="flex items-center justify-between pb-2">
         <div class="flex items-center gap-1.5">
           <span class="px-2.5 py-0.5 rounded-full bg-emerald-600 text-white text-[11px] font-black">KONSULTASI SHELTER UMUM</span>
         </div>
-        <button id="btnCloseConsultSheet" type="button" class="motion-120 p-1.5 rounded-full bg-white/30 hover:bg-white text-slate-700 cursor-pointer">
+        <button id="btnCloseConsultSheet" type="button" aria-label="Tutup" class="motion-120 p-1.5 rounded-full bg-white/30 hover:bg-white text-slate-700 cursor-pointer">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
@@ -1624,7 +1650,7 @@
   </div>
 
   <!-- Taxi & Security Guard Screen Modal (Closed by Default) -->
-  <div id="taxiModal" class="fixed inset-0 z-50 hidden backdrop-fade-120 bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-4">
+  <div id="taxiModal" role="dialog" aria-modal="true" aria-label="Kartu informasi tujuan" class="fixed inset-0 z-50 hidden backdrop-fade-120 bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-4">
     <div class="liquid-glass sheet-open-120 squircle max-w-lg w-full p-5 sm:p-6 shadow-none space-y-4">
       <div class="flex items-center justify-between pb-3">
         <div class="flex items-center gap-2">
@@ -1634,7 +1660,7 @@
           </span>
           <span id="taxiModalId" class="text-xs font-bold text-slate-600"></span>
         </div>
-        <button id="btnCloseTaxiModal" type="button" class="motion-120 p-1.5 rounded-full bg-white/25 hover:bg-white text-slate-700 cursor-pointer">
+        <button id="btnCloseTaxiModal" type="button" aria-label="Tutup" class="motion-120 p-1.5 rounded-full bg-white/25 hover:bg-white text-slate-700 cursor-pointer">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
@@ -1783,7 +1809,7 @@
       { city: "Gyeonggi · Anyang", name: "Anyang Islamic Center", addr: "경기도 안양시 만안구 안양로 314", phone: "031-444-7860" },
       { city: "Incheon · Bupyeong", name: "Incheon Islamic Center (Bupyeong)", addr: "인천광역시 부평구 부평대로 32", phone: "" },
       { city: "Incheon · Michuhol-gu", name: "Incheon Islamic Center (Michuhol-gu)", addr: "인천광역시 미추홀구 경인로 177", phone: "" },
-      { city: "Chungbuk · Eumseong", name: "Masjid Ar-Royyan Mugeuk", addr: "충청북도 금왕읍 무극리 105-1", phone: "" },
+      { city: "Chungbuk · Eumseong", name: "Masjid Ar-Royyan Mugeuk", addr: "충청북도 음성군 금왕읍 무극리 105-1", phone: "" },
       { city: "Chungbuk · Chungju", name: "Mushola Nurul Jadid (Chungju)", addr: "충청북도 충주시 지현동 362", phone: "" },
       { city: "Chungbuk · Cheongju", name: "Cheongju Islamic Center (Ochang)", addr: "충청북도 청주시 청원구 오창읍 중심상업로 32", phone: "" },
       { city: "Chungnam · Cheonan", name: "Masjid Al-Ittihad Cheonan (Seongjeong)", addr: "충청남도 천안시 서북구 성정중7길 12", phone: "" },
@@ -1910,7 +1936,7 @@
     function pushSearchHistory(q) {
       const clean = (q || "").trim();
       if (clean.length < 2) return;
-      const list = safeGetStorage(SEARCH_HIST_KEY, []).filter(x => x.toLowerCase() !== clean.toLowerCase());
+      const list = safeGetStorage(SEARCH_HIST_KEY, []).filter(x => typeof x === "string" && x.toLowerCase() !== clean.toLowerCase());
       list.unshift(clean);
       safeSetStorage(SEARCH_HIST_KEY, list.slice(0, 5));
       renderRecentSearchChips();
@@ -1919,7 +1945,7 @@
     function renderRecentSearchChips() {
       const row = document.getElementById("recentSearchRow");
       if (!row) return;
-      const list = safeGetStorage(SEARCH_HIST_KEY, []);
+      const list = safeGetStorage(SEARCH_HIST_KEY, []).filter(x => typeof x === "string");
       if (!list.length) {
         row.classList.add("hidden");
         row.innerHTML = "";
@@ -1927,17 +1953,36 @@
       }
       row.classList.remove("hidden");
       row.innerHTML = '<span class="font-bold text-slate-600 shrink-0">Terakhir:</span>' +
-        list.map(term => '<button type="button" data-hist-q="' + term.replace(/"/g, "&quot;") + '" class="motion-120 shrink-0 px-2.5 py-0.5 rounded-full bg-white/55 hover:bg-white border border-slate-900/15 text-slate-800 font-semibold cursor-pointer">' + term + '</button>').join("");
+        list.map(term => '<button type="button" data-hist-q="' + escapeHtml(term) + '" class="motion-120 shrink-0 px-2.5 py-0.5 rounded-full bg-white/55 hover:bg-white border border-slate-900/15 text-slate-800 font-semibold cursor-pointer">' + escapeHtml(term) + '</button>').join("");
     }
     let toastTimer = null;
 
     function safeGetStorage(key, fallback) {
       try {
         const raw = localStorage.getItem(key);
-        return raw ? JSON.parse(raw) : fallback;
+        if (!raw) return fallback;
+        const val = JSON.parse(raw);
+        if (Array.isArray(fallback)) return Array.isArray(val) ? val : fallback;
+        if (fallback && typeof fallback === "object") return (val && typeof val === "object" && !Array.isArray(val)) ? val : fallback;
+        return val;
       } catch (e) {
         return fallback;
       }
+    }
+
+    function escapeHtml(s) {
+      return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+
+    // Token latin dicocokkan di awal kata: "incheon" tidak kena "Jincheon",
+    // "ansan" tidak kena "Wansan-gu"; pencarian sebagian ("ans") tetap jalan.
+    function matchesToken(hay, tok) {
+      if (!tok) return true;
+      if (/^[a-z0-9][a-z0-9._-]*$/.test(tok)) {
+        const esc = tok.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        return new RegExp("(^|[^a-z0-9])" + esc).test(hay);
+      }
+      return hay.includes(tok);
     }
 
     function safeSetStorage(key, val) {
@@ -1973,8 +2018,8 @@
       document.body.appendChild(ta);
       ta.select();
       try {
-        document.execCommand("copy");
-        showToast(label);
+        const ok = document.execCommand("copy");
+        showToast(ok ? label : "Gagal menyalin teks");
       } catch (e) {
         showToast("Gagal menyalin teks");
       }
@@ -2075,7 +2120,8 @@
         const inner = FALLBACK_ICON_PATHS[name];
         if (!inner) return;
         const cls = el.getAttribute("class") || "w-4 h-4";
-        el.outerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="' + cls + '">' + inner + '</svg>';
+        const elId = el.getAttribute("id");
+        el.outerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"' + (elId ? ' id="' + escapeHtml(elId) + '"' : '') + ' class="' + escapeHtml(cls) + '">' + inner + '</svg>';
       });
     }
 
@@ -2148,10 +2194,11 @@
         if (clockText) clockText.textContent = hh + ":" + mm + " KST";
 
 
-        const isLunch = !isWeekend && mins >= 720 && mins < 780;
-        const isOpen = !isWeekend && mins >= 540 && mins < 1080 && !isLunch;
+        const todayHoliday = KR_HOLIDAYS.find(h => h.date === isoToday);
+        const isLunch = !isWeekend && !todayHoliday && mins >= 720 && mins < 780;
+        const isOpen = !isWeekend && !todayHoliday && mins >= 540 && mins < 1080 && !isLunch;
         const upcomingList = KR_HOLIDAYS.filter(h => h.date >= isoToday).slice(0, 3);
-        const nextHol = upcomingList[0] || KR_HOLIDAYS[0];
+        const nextHol = upcomingList[0] || null;
 
         const topHeadline = document.getElementById("topKstStatusHeadline");
         const topIconBadge = document.getElementById("topKstIconBadge");
@@ -2164,6 +2211,9 @@
           if (isOpen) {
             topHeadline.textContent = "Loket Nodongbu BUKA";
             topIconBadge.className = "w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-700 flex items-center justify-center shrink-0";
+          } else if (todayHoliday) {
+            topHeadline.textContent = "Libur Nasional · Loket Tutup";
+            topIconBadge.className = "w-7 h-7 rounded-full bg-rose-500/20 text-rose-700 flex items-center justify-center shrink-0";
           } else if (isLunch) {
             topHeadline.textContent = "Istirahat Siang (12–13)";
             topIconBadge.className = "w-7 h-7 rounded-full bg-amber-400/25 text-amber-800 flex items-center justify-center shrink-0";
@@ -2172,8 +2222,8 @@
             topIconBadge.className = "w-7 h-7 rounded-full bg-slate-900/10 text-slate-700 flex items-center justify-center shrink-0";
           }
         }
-        if (topHolidayEl && nextHol) {
-          const holLabel = "Libur Terdekat: " + nextHol.date + " (" + nextHol.name.split(" (")[0] + ")";
+        if (topHolidayEl) {
+          const holLabel = nextHol ? "Libur Terdekat: " + nextHol.date + " (" + nextHol.name.split(" (")[0] + ")" : "Data libur perlu diperbarui";
           if (holLabel !== lastHolidayRendered) {
             lastHolidayRendered = holLabel;
             topHolidayEl.textContent = holLabel;
@@ -2214,8 +2264,8 @@
         if (currentStatus === "UNSAVED" && isSaved) return false;
         if (searchQuery.trim() !== "") {
           const tokens = searchQuery.toLowerCase().trim().split(/\s+/);
-          const hay = (item.id + " " + item.nameId + " " + item.nameKr + " " + item.roadAddr + " " + item.latinAddr + " " + item.floor + " " + item.area + " " + item.phone).toLowerCase();
-          if (!tokens.every(t => hay.includes(t))) return false;
+          const hay = (item.id + " " + item.zone + " " + item.zoneLabel + " " + item.nameId + " " + item.nameKr + " " + item.roadAddr + " " + item.latinAddr + " " + item.floor + " " + item.area + " " + item.phone).toLowerCase();
+          if (!tokens.every(t => matchesToken(hay, t))) return false;
         }
         return true;
       });
@@ -2271,6 +2321,7 @@
       const shelfBar = document.getElementById("appleShelfBar");
       if (shelfBar) shelfBar.classList.toggle("hidden", !isAppleShelf || list.length === 0);
 
+      const prevScrollLeft = grid.scrollLeft;
       grid.innerHTML = list.map(item => {
         const isSaved = savedIds.has(item.id);
         const enc = encodeURIComponent(item.roadAddr);
@@ -2347,7 +2398,8 @@
         `;
       }).join("");
       if (isAppleShelf) {
-        grid.scrollLeft = 0;
+        grid.scrollLeft = prevScrollLeft;
+        updateAppleShelfCounter(list.length);
       }
       refreshIcons();
     }
@@ -2358,8 +2410,8 @@
       const list = SHELTER_CENTERS.filter(s => {
         if (!shelterQuery.trim()) return true;
         const tokens = shelterQuery.toLowerCase().trim().split(/\s+/);
-        const hay = (s.region + " " + s.nameId + " " + s.nameKr + " " + s.roadAddr + " " + s.latinAddr + " " + s.phone + " " + s.note).toLowerCase();
-        return tokens.every(t => hay.includes(t));
+        const hay = (s.region + " " + s.nameId + " " + s.nameKr + " " + s.roadAddr + " " + s.latinAddr + " " + s.phone + " " + (s.altPhone || "") + " " + s.note).toLowerCase();
+        return tokens.every(t => matchesToken(hay, t));
       });
       if (badge) badge.textContent = list.length + " dari " + SHELTER_CENTERS.length + " Pusat";
       if (!grid) return;
@@ -2410,10 +2462,6 @@
           </article>
         `;
       }).join("");
-      if (isAppleShelf) {
-        grid.scrollLeft = 0;
-        updateAppleShelfCounter(list.length);
-      }
       refreshIcons();
     }
 
@@ -2465,12 +2513,11 @@
       const t = (tok || "").toLowerCase().trim();
       if (!t) return [];
       const set = new Set([t]);
-      Object.entries(SEARCH_ALIASES).forEach(([k, arr]) => {
-        if (k.includes(t) || arr.some(a => a.includes(t))) {
-          set.add(k);
-          arr.forEach(a => set.add(a));
-        }
-      });
+      // Hanya token persis nama provinsi yang mengembang ke kota-kotanya.
+      // Token kota (ansan, gwangju, ...) tidak boleh melebar ke se-provinsi.
+      if (Object.prototype.hasOwnProperty.call(SEARCH_ALIASES, t)) {
+        SEARCH_ALIASES[t].forEach(a => set.add(a));
+      }
       return Array.from(set);
     }
 
@@ -2485,16 +2532,15 @@
       const summary = document.getElementById("mosqueSummary");
       const list = MOSQUES.filter(m => {
         if (mosqueProv) {
-          const provSyns = expandSearchToken(mosqueProv);
-          const hayProv = (m.city + " " + m.addr).toLowerCase();
-          if (!provSyns.some(s => hayProv.includes(s))) return false;
+          const prov = m.city.split("·")[0].trim().toLowerCase();
+          if (prov !== mosqueProv.toLowerCase()) return false;
         }
         if (!mosqueQuery.trim()) return true;
         const tokens = mosqueQuery.toLowerCase().trim().split(/\s+/);
-        const hay = (m.city + " " + m.name + " " + m.addr).toLowerCase();
+        const hay = (m.city + " " + m.name + " " + m.addr + " " + (m.phone || "")).toLowerCase();
         return tokens.every(t => {
           const syns = expandSearchToken(t);
-          return syns.some(s => hay.includes(s));
+          return syns.some(s => matchesToken(hay, s));
         });
       });
 
@@ -2573,9 +2619,13 @@
       const list = KAMUS_DATA.filter(k => {
         if (kamusCat !== "ALL" && k.cat !== kamusCat) return false;
         if (!kamusQuery.trim()) return true;
-        const q = kamusQuery.toLowerCase();
-        return (k.kr + " " + k.pron + " " + k.id).toLowerCase().includes(q);
+        const hay = (k.cat + " " + k.kr + " " + k.pron + " " + k.id).toLowerCase();
+        return kamusQuery.toLowerCase().trim().split(/\s+/).every(t => hay.includes(t));
       });
+      if (list.length === 0) {
+        grid.innerHTML = '<div class="col-span-full liquid-subglass rounded-[24px] p-8 text-center space-y-1"><p class="text-sm font-bold text-slate-800">Tidak ditemukan frasa yang sesuai.</p><p class="text-xs text-slate-600">Coba kata kunci lain seperti mesin, lembur, gaji, atau terluka.</p></div>';
+        return;
+      }
       grid.innerHTML = list.map(k => `
         <div class="liquid-subglass motion-120 rounded-[24px] p-3.5 flex flex-col justify-between gap-2.5 text-xs">
           <div class="space-y-1">
@@ -2687,16 +2737,20 @@
 
     function updateFxCalc() {
       const won = Math.max(0, Number(document.getElementById("fxWonInput")?.value || 0));
-      const rate = Math.max(0, Number(document.getElementById("fxRateInput")?.value || 11.3));
+      const rateRaw = document.getElementById("fxRateInput")?.value;
+      const rate = Math.max(0, Number(rateRaw || 0));
       const box = document.getElementById("fxResultBox");
-      if (box) box.textContent = won.toLocaleString("id-ID") + " KRW ≈ Rp " + Math.round(won * rate).toLocaleString("id-ID");
+      if (!box) return;
+      box.textContent = rate > 0
+        ? won.toLocaleString("id-ID") + " KRW ≈ Rp " + Math.round(won * rate).toLocaleString("id-ID")
+        : "Isi kurs 1 KRW (IDR) untuk melihat hasil konversi.";
     }
 
     async function fetchLiveKrwRate(forceNotify) {
       const rateInp = document.getElementById("fxRateInput");
       const metaEl = document.getElementById("fxStatusMeta");
       const cached = safeGetStorage(FX_KEY, null);
-      if (cached && cached.rate && rateInp && !forceNotify) {
+      if (cached && typeof cached === "object" && Number(cached.rate) > 0 && rateInp && !forceNotify) {
         rateInp.value = Number(cached.rate).toFixed(2);
         updateFxCalc();
         if (metaEl) metaEl.textContent = "Kurs tersimpan: 1 KRW = Rp " + Number(cached.rate).toFixed(2) + " (" + cached.updatedAt + ")";
@@ -2801,6 +2855,27 @@
       }
       refreshIcons();
     }
+    function pickRegionBundle(cityRaw) {
+      const city = String(cityRaw || "Eumseong");
+      const key = city.toLowerCase();
+      const match = (hay) => hay.toLowerCase().includes(key);
+      let nd = null, sh = null, mq = null;
+      if (city === "GwangjuMetro") {
+        nd = NODONGBU_CENTERS.find(c => c.roadAddr.includes("광주광역시"));
+        sh = SHELTER_CENTERS.find(s => s.roadAddr.includes("광주광역시"));
+        mq = MOSQUES.find(m => m.city.toLowerCase().startsWith("gwangju ·"));
+      } else if (city === "GwangjuGyeonggi") {
+        nd = NODONGBU_CENTERS.find(c => c.roadAddr.includes("경기도 광주시"));
+        sh = SHELTER_CENTERS.find(s => s.roadAddr.includes("경기도 광주시"));
+        mq = MOSQUES.find(m => m.city.toLowerCase() === "gyeonggi · gwangju");
+      } else {
+        nd = NODONGBU_CENTERS.find(c => match(c.nameId + " " + c.area + " " + c.roadAddr));
+        sh = SHELTER_CENTERS.find(s => match(s.region + " " + s.nameId + " " + s.roadAddr));
+        mq = MOSQUES.find(m => match(m.city + " " + m.name + " " + m.addr));
+      }
+      return { nd: nd || null, sh: sh || null, mq: mq || null };
+    }
+
     function renderRegionMatcher() {
       const pill = document.getElementById("iosLiveReadinessPill");
       if (pill) {
@@ -2809,13 +2884,16 @@
       const sel = document.getElementById("regionMatcherSelect");
       const out = document.getElementById("regionMatcherOutput");
       if (!sel || !out) return;
-      const city = (sel.value || "Eumseong").toLowerCase();
+      const cityLabel = sel.options[sel.selectedIndex] ? sel.options[sel.selectedIndex].textContent.split("·")[0].trim() : (sel.value || "Eumseong");
+      const { nd, sh, mq } = pickRegionBundle(sel.value || "Eumseong");
+      const emptyCard = (title, what) => `
+        <div class="liquid-subglass rounded-[24px] p-3 space-y-1.5">
+          <div class="text-[10px] font-black uppercase text-slate-600">${title}</div>
+          <div class="font-extrabold text-slate-900">Belum ada data ${what} untuk ${escapeHtml(cityLabel)}</div>
+          <div class="text-[11px] text-slate-700">Lihat daftar lengkapnya di tab terkait, atau hubungi 1577-0071 (Bahasa Indonesia) untuk rujukan terdekat.</div>
+        </div>`;
 
-      const nd = NODONGBU_CENTERS.find(c => (c.nameId + " " + c.area + " " + c.roadAddr).toLowerCase().includes(city)) || NODONGBU_CENTERS[0];
-      const sh = SHELTER_CENTERS.find(s => (s.region + " " + s.nameId + " " + s.roadAddr).toLowerCase().includes(city)) || SHELTER_CENTERS[0];
-      const mq = MOSQUES.find(m => (m.city + " " + m.name + " " + m.addr).toLowerCase().includes(city)) || MOSQUES[0];
-
-      out.innerHTML = `
+      out.innerHTML = (nd ? `
         <div class="liquid-subglass rounded-[24px] p-3 space-y-1.5">
           <div class="text-[10px] font-black uppercase text-blue-800">Nodongbu Wilayah</div>
           <div class="font-extrabold text-slate-900">${nd.nameId}</div>
@@ -2827,7 +2905,7 @@
               <a href="https://map.kakao.com/link/search/${encodeURIComponent(nd.roadAddr)}" target="_blank" rel="noopener noreferrer" class="kakao-btn px-2.5 py-1 rounded-lg text-[10px] font-black">KakaoMap</a>
             </div>
           </div>
-        </div>
+        </div>` : emptyCard("Nodongbu Wilayah", "nodongbu")) + (sh ? `
         <div class="liquid-subglass rounded-[24px] p-3 space-y-1.5">
           <div class="text-[10px] font-black uppercase text-emerald-800">Shelter Terdekat</div>
           <div class="font-extrabold text-slate-900">${sh.nameId}</div>
@@ -2839,7 +2917,7 @@
               <a href="https://map.kakao.com/link/search/${encodeURIComponent(sh.roadAddr)}" target="_blank" rel="noopener noreferrer" class="kakao-btn px-2.5 py-1 rounded-lg text-[10px] font-black">KakaoMap</a>
             </div>
           </div>
-        </div>
+        </div>` : emptyCard("Shelter Terdekat", "shelter")) + (mq ? `
         <div class="liquid-subglass rounded-[24px] p-3 space-y-1.5">
           <div class="text-[10px] font-black uppercase text-teal-800">Masjid Terdekat</div>
           <div class="font-extrabold text-slate-900">${mq.name}</div>
@@ -2848,8 +2926,7 @@
             <button type="button" data-action="copy-text" data-copy="${mq.name} - ${mq.addr}" class="px-2 py-1 rounded-lg bg-slate-900 text-white text-[10px] font-bold cursor-pointer">Salin</button>
             <a href="https://map.kakao.com/link/search/${encodeURIComponent(mq.addr)}" target="_blank" rel="noopener noreferrer" class="kakao-btn px-2.5 py-1 rounded-lg text-[10px] font-black">KakaoMap</a>
           </div>
-        </div>
-      `;
+        </div>` : emptyCard("Masjid Terdekat", "masjid"));
     }
 
 
@@ -2897,34 +2974,6 @@
     function setupAppMode() {
       const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
       const isHttp = /^https?:/i.test(window.location.href);
-
-      if (isHttp) {
-        try {
-          const iconSvg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230f172a'/%3E%3Cstop offset='100%25' stop-color='%231e3a8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='192' height='192' rx='44' fill='url(%23kawanGradMain)'/%3E%3Ccircle cx='96' cy='96' r='54' fill='none' stroke='%23fbbf24' stroke-width='10'/%3E%3Cpolygon points='124,68 106,106 68,124 86,86' fill='%2334d399'/%3E%3C/svg%3E";
-          const manifestObj = {
-            name: "kawan-e9",
-            short_name: "kawan-e9",
-            start_url: window.location.pathname || "./",
-            scope: "./",
-            display: "standalone",
-            orientation: "portrait",
-            background_color: "#eaf0f6",
-            theme_color: "#eaf0f6",
-            icons: [
-              { src: iconSvg, sizes: "192x192", type: "image/svg+xml", purpose: "any maskable" },
-              { src: iconSvg, sizes: "512x512", type: "image/svg+xml", purpose: "any maskable" }
-            ]
-          };
-          if (!document.querySelector('link[rel="manifest"][href="./manifest.json"]')) {
-            const blob = new Blob([JSON.stringify(manifestObj)], { type: "application/manifest+json" });
-            const link = document.createElement("link");
-            link.rel = "manifest";
-            link.href = URL.createObjectURL(blob);
-            document.head.appendChild(link);
-          }
-        } catch (e) {}
-      }
-
 
       if ("serviceWorker" in navigator && (window.location.protocol === "https:" || window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")) {
         navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(function () {});
@@ -3035,8 +3084,8 @@
       const savedTexId = safeGetStorage(TEX_KEY, "glass");
       const foundTexIdx = SURFACE_TEXTURES.findIndex(t => t.id === savedTexId);
       applySurfaceTexture(foundTexIdx >= 0 ? foundTexIdx : 0, false);
-      savedIds = new Set(safeGetStorage(STORAGE_KEY, []));
-      checkedDocs = new Set(safeGetStorage(DOC_KEY, []));
+      savedIds = new Set(safeGetStorage(STORAGE_KEY, []).filter(x => typeof x === "number"));
+      checkedDocs = new Set(safeGetStorage(DOC_KEY, []).filter(x => typeof x === "number"));
       setupAppMode();
       updateKstClock();
       setInterval(updateKstClock, 30000);
@@ -3098,6 +3147,7 @@
           mosqueQuery = "";
           const inp = document.getElementById("mosqueSearchInput");
           if (inp) inp.value = "";
+          document.getElementById("btnClearMosqueSearch")?.classList.add("hidden");
           document.querySelectorAll(".mosque-prov-btn").forEach(b => {
             const active = (b.getAttribute("data-mosque-prov") || "") === val;
             b.className = active
@@ -3126,6 +3176,7 @@
             const willOpen = pop.classList.contains("hidden");
             pop.classList.toggle("hidden", !willOpen);
             moreBtn.classList.toggle("is-open", willOpen);
+            moreBtn.setAttribute("aria-expanded", String(willOpen));
             if (willOpen) {
               pop.classList.remove("sheet-open-120");
               void pop.offsetWidth;
@@ -3323,8 +3374,8 @@
           showToast(isLarge ? "Ukuran huruf diperbesar" : "Ukuran huruf normal");
         } else if (e.target.closest("#btnCopyScheduleSummary")) {
           const { hh, mm, isoToday } = getSeoulTimeParts();
-          const nextHol = KR_HOLIDAYS.find(h => h.date >= isoToday) || KR_HOLIDAYS[0];
-          copyText("Jam Loket Nodongbu: Sen–Jum 09.00–18.00 KST (Istirahat 12.00–13.00 KST) | Waktu KST: " + hh + ":" + mm + " | Libur Terdekat: " + nextHol.date + " (" + nextHol.name + ")", "Ringkasan jadwal & hari libur disalin!");
+          const nextHol = KR_HOLIDAYS.find(h => h.date >= isoToday) || null;
+          copyText("Jam Loket Nodongbu: Sen–Jum 09.00–18.00 KST (Istirahat 12.00–13.00 KST) | Waktu KST: " + hh + ":" + mm + (nextHol ? " | Libur Terdekat: " + nextHol.date + " (" + nextHol.name + ")" : ""), "Ringkasan jadwal & hari libur disalin!");
         } else if (e.target.closest("#btnToggleTopScheduleDetail")) {
           const btn = document.getElementById("btnToggleTopScheduleDetail");
           const panel = document.getElementById("topScheduleDetailPanel");
@@ -3338,7 +3389,7 @@
             if (willOpen && preview) {
               const { isoToday } = getSeoulTimeParts();
               const up = KR_HOLIDAYS.filter(h => h.date >= isoToday).slice(0, 4);
-              preview.innerHTML = "<strong class='text-slate-900'>Libur Nasional Korea Berikutnya:</strong> " + up.map(h => h.date + " (" + h.name.split(" (")[0] + ")").join(" · ");
+              preview.innerHTML = up.length ? "<strong class='text-slate-900'>Libur Nasional Korea Berikutnya:</strong> " + up.map(h => h.date + " (" + h.name.split(" (")[0] + ")").join(" · ") : "Data hari libur perlu diperbarui.";
             }
             refreshIcons();
           }
@@ -3360,8 +3411,8 @@
           }
         } else if (e.target.closest("#btnQuickCopyTopInfo")) {
           const { hh, mm, isoToday } = getSeoulTimeParts();
-          const nextHol = KR_HOLIDAYS.find(h => h.date >= isoToday) || KR_HOLIDAYS[0];
-          copyText("Jam Loket Nodongbu: Sen–Jum 09.00–18.00 KST (Istirahat 12.00–13.00 KST) | Waktu KST: " + hh + ":" + mm + " | Libur Terdekat: " + nextHol.date + " (" + nextHol.name + ")", "Ringkasan jadwal & hari libur disalin!");
+          const nextHol = KR_HOLIDAYS.find(h => h.date >= isoToday) || null;
+          copyText("Jam Loket Nodongbu: Sen–Jum 09.00–18.00 KST (Istirahat 12.00–13.00 KST) | Waktu KST: " + hh + ":" + mm + (nextHol ? " | Libur Terdekat: " + nextHol.date + " (" + nextHol.name + ")" : ""), "Ringkasan jadwal & hari libur disalin!");
         } else if (e.target.closest("#btnDismissAppBanner")) {
           document.getElementById("appInstallBanner")?.classList.add("hidden");
           safeSetStorage("direktori_app_banner_dismissed_v1", true);
@@ -3397,7 +3448,8 @@
           const isWeb = /^https?:/i.test(window.location.href);
           const cleanUrl = isWeb ? (window.location.origin + window.location.pathname) : "";
           if (isWeb && navigator.share) {
-            navigator.share({ title: shareTitle, text: shareText, url: cleanUrl }).catch(() => {
+            navigator.share({ title: shareTitle, text: shareText, url: cleanUrl }).catch((err) => {
+              if (err && err.name === "AbortError") return;
               copyText(shareText + " — " + cleanUrl, "Tautan direktori disalin!");
             });
           } else if (isWeb) {
@@ -3480,13 +3532,15 @@
           copyText(document.getElementById("reqJobKrText")?.textContent || "", "Kalimat permintaan disalin!");
         } else if (e.target.closest("#btnCalcPesangon")) {
           const wage = Math.max(0, Number(document.getElementById("pesangonAvgWage")?.value || 0));
-          const yrs = Math.max(0, Number(document.getElementById("pesangonYears")?.value || 0));
-          const mos = Math.max(0, Number(document.getElementById("pesangonMonths")?.value || 0));
+          const yrs = Math.min(50, Math.max(0, Math.floor(Number(document.getElementById("pesangonYears")?.value || 0))));
+          const mos = Math.min(11, Math.max(0, Math.floor(Number(document.getElementById("pesangonMonths")?.value || 0))));
           const totalMonths = yrs * 12 + mos;
           const res = document.getElementById("pesangonResult");
           if (res) {
             res.classList.remove("hidden");
-            if (totalMonths < 12) {
+            if (!(wage > 0)) {
+              res.innerHTML = "<strong class='text-rose-700'>Isi gaji rata-rata per bulan terlebih dahulu.</strong>";
+            } else if (totalMonths < 12) {
               res.innerHTML = "<strong class='text-rose-700'>Belum memenuhi syarat minimal 12 bulan (1 tahun penuh) di tempat kerja yang sama.</strong>";
             } else {
               const est = Math.round(wage * (totalMonths / 12));
@@ -3494,7 +3548,7 @@
             }
           }
         } else if (e.target.closest("#btnCalcOvertime")) {
-          const hr = Math.max(0, Number(document.getElementById("otHourly")?.value || 10320));
+          const hr = Math.max(0, Number(document.getElementById("otHourly")?.value || 0));
           const ot = Math.max(0, Number(document.getElementById("otHours")?.value || 0));
           const hol = Math.max(0, Number(document.getElementById("holidayHours")?.value || 0));
           const night = Math.max(0, Number(document.getElementById("nightHours")?.value || 0));
@@ -3502,7 +3556,10 @@
           const extra = Math.round(hr * 1.5 * (ot + hol) + hr * 0.5 * night);
           const total = base + extra;
           const res = document.getElementById("overtimeResult");
-          if (res) {
+          if (res && !(hr > 0)) {
+            res.classList.remove("hidden");
+            res.innerHTML = "<strong class='text-rose-700'>Isi upah per jam (KRW) terlebih dahulu.</strong>";
+          } else if (res) {
             res.classList.remove("hidden");
             res.innerHTML = "<strong class='text-blue-950 text-sm'>Total Gaji Kotor: " + total.toLocaleString("id-ID") + " KRW</strong><p class='text-slate-600'>Pokok (209 jam): " + base.toLocaleString("id-ID") + " KRW + Tunjangan Lembur/Libur/Malam: " + extra.toLocaleString("id-ID") + " KRW.</p>";
           }
@@ -3545,22 +3602,23 @@
             showToast("Diisi tanggal hari ini (KST)");
           }
         } else if (e.target.closest("#btnCopyRegionBundle")) {
-          const city = document.getElementById("regionMatcherSelect")?.value || "Eumseong";
-          const nd = NODONGBU_CENTERS.find(c => (c.nameId + " " + c.area + " " + c.roadAddr).toLowerCase().includes(city.toLowerCase())) || NODONGBU_CENTERS[0];
-          const sh = SHELTER_CENTERS.find(s => (s.region + " " + s.nameId + " " + s.roadAddr).toLowerCase().includes(city.toLowerCase())) || SHELTER_CENTERS[0];
-          const mq = MOSQUES.find(m => (m.city + " " + m.name + " " + m.addr).toLowerCase().includes(city.toLowerCase())) || MOSQUES[0];
+          const selEl = document.getElementById("regionMatcherSelect");
+          const city = selEl?.value || "Eumseong";
+          const cityLabel = selEl && selEl.options[selEl.selectedIndex] ? selEl.options[selEl.selectedIndex].textContent.split("·")[0].trim() : city;
+          const { nd, sh, mq } = pickRegionBundle(city);
           const bundle = [
-            "=== PAKET WILAYAH (" + city + ") ===",
-            "Nodongbu: " + nd.nameId + " | " + nd.roadAddr + " | Telp: " + nd.phone,
-            "Shelter: " + sh.nameId + " | " + sh.roadAddr + " | Telp: " + sh.phone,
-            "Masjid: " + mq.name + " | " + mq.addr
+            "=== PAKET WILAYAH (" + cityLabel + ") ===",
+            nd ? "Nodongbu: " + nd.nameId + " | " + nd.roadAddr + " | Telp: " + nd.phone : "Nodongbu: belum ada data untuk wilayah ini",
+            sh ? "Shelter: " + sh.nameId + " | " + sh.roadAddr + " | Telp: " + sh.phone : "Shelter: belum ada data untuk wilayah ini (hubungi 1577-0071)",
+            mq ? "Masjid: " + mq.name + " | " + mq.addr : "Masjid: belum ada data untuk wilayah ini"
           ].join("\n");
-          copyText(bundle, "Paket wilayah " + city + " disalin!");
+          copyText(bundle, "Paket wilayah " + cityLabel + " disalin!");
         } else if (e.target.closest("#btnResetMosqueFilter")) {
           mosqueProv = "";
           mosqueQuery = "";
           const inp = document.getElementById("mosqueSearchInput");
           if (inp) inp.value = "";
+          document.getElementById("btnClearMosqueSearch")?.classList.add("hidden");
           document.querySelectorAll(".mosque-prov-btn").forEach(b => {
             const active = (b.getAttribute("data-mosque-prov") || "") === "";
             b.className = active
@@ -3746,6 +3804,7 @@
     function startShowcaseAutoplay() {
       if (showcaseTimer) clearInterval(showcaseTimer);
       if (!showcasePlaying) return;
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       showcaseTimer = setInterval(() => {
         goToShowcaseSlide(showcaseIdx + 1);
       }, 6500);
@@ -3813,6 +3872,7 @@
         yearKey: yy,
         yearly: 0
       });
+      if (!stats || typeof stats !== "object" || Array.isArray(stats)) return;
 
       if (stats.dayKey !== isoToday) {
         stats.dayKey = isoToday;
@@ -3859,7 +3919,7 @@
   <div id="moreMenuPopover" class="fixed bottom-24 left-3.5 right-3.5 sm:left-1/2 sm:right-auto sm:-translate-x-1/2 sm:w-[420px] max-w-full z-50 hidden bg-white/95 backdrop-blur-xl border border-slate-900/15 squircle p-3.5 shadow-none space-y-2.5">
     <div class="flex items-center justify-between border-b border-slate-200/80 pb-2">
       <span class="text-xs font-black text-slate-900">Menu Alat &amp; Fitur</span>
-      <button id="btnCloseMoreMenu" type="button" class="motion-120 p-1 rounded-full bg-slate-100 hover:bg-slate-200 border border-slate-300/70 text-slate-700 cursor-pointer">
+      <button id="btnCloseMoreMenu" type="button" aria-label="Tutup" class="motion-120 p-1 rounded-full bg-slate-100 hover:bg-slate-200 border border-slate-300/70 text-slate-700 cursor-pointer">
         <i data-lucide="x" class="w-3.5 h-3.5"></i>
       </button>
     </div>
@@ -3909,7 +3969,7 @@
         </span>
         <span>Kamus</span>
       </button>
-      <button id="btnToggleMoreMenu" type="button" aria-label="Menu Lainnya" class="more-dots-btn motion-120 shrink-0 ml-1 cursor-pointer">
+      <button id="btnToggleMoreMenu" type="button" aria-label="Menu Lainnya" aria-haspopup="true" aria-expanded="false" class="more-dots-btn motion-120 shrink-0 ml-1 cursor-pointer">
         <i data-lucide="more-horizontal" class="w-5 h-5"></i>
       </button>
     </div>

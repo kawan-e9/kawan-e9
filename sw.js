@@ -1,4 +1,7 @@
-const CACHE_NAME = 'kawan-e9-cache-v1';
+// kawan-e9 service worker
+// HTML & API: network-first (selalu segar, cache hanya cadangan offline).
+// Aset statis same-origin: cache-first. Cross-origin tidak di-cache.
+const CACHE_NAME = 'kawan-e9-cache-v2';
 const ASSETS = [
   './',
   './index.html',
@@ -6,18 +9,16 @@ const ASSETS = [
   './icon-192.png',
   './icon-512.png',
   './apple-touch-icon.png',
-  './logo-kawan-e9.png',
   './favicon.ico',
-  './kawan-e9-core.js',
-  './pwa-install-helper.js',
   './tailwind.min.css',
-  './og-preview.svg',
   './404.html'
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)).catch(() => {})
+    caches.open(CACHE_NAME)
+      .then((cache) => Promise.allSettled(ASSETS.map((url) => cache.add(url))))
+      .catch(() => {})
   );
   self.skipWaiting();
 });
@@ -33,13 +34,41 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
+
+  // Cross-origin (API kurs, CDN): selalu jaringan, jangan pernah di-cache.
+  if (url.origin !== self.location.origin) return;
+
+  const isHtml = event.request.mode === 'navigate' ||
+    url.pathname.endsWith('/') || url.pathname.endsWith('.html');
+
+  if (isHtml) {
+    // Network-first: update situs langsung sampai ke pengguna.
+    event.respondWith(
+      fetch(event.request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy)).catch(() => {});
+          }
+          return response;
+        })
+        .catch(() => caches.match(event.request).then((cached) => cached || caches.match('./index.html')))
+    );
+    return;
+  }
+
+  // Aset statis: cache-first, simpan hanya respons OK.
   event.respondWith(
     caches.match(event.request).then((cached) => {
-      return cached || fetch(event.request).then((response) => {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy)).catch(() => {});
+      if (cached) return cached;
+      return fetch(event.request).then((response) => {
+        if (response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy)).catch(() => {});
+        }
         return response;
-      }).catch(() => caches.match('./index.html'));
+      });
     })
   );
 });
