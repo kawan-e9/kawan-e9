@@ -4165,5 +4165,38 @@ body{background:transparent!important}
  apply(); setInterval(apply,3600000);
 })();
 </script>
+
+<style>
+#theme-art{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.16}
+#theme-art svg{position:absolute;bottom:0;left:0;width:100%;height:34vh}
+</style>
+<script>
+(function(){
+ var ART={
+  "성탄절":'<path d="M60 220 L110 90 L160 220 Z M95 220 L140 130 L185 220 Z" fill="#14532d"/><circle cx="110" cy="80" r="8" fill="#fbbf24"/><circle cx="90" cy="150" r="5" fill="#ef4444"/><circle cx="130" cy="180" r="5" fill="#f59e0b"/>',
+  "설날":'<circle cx="330" cy="70" r="34" fill="#dc2626"/><path d="M40 220 Q120 150 200 220 T360 220 V260 H40Z" fill="#7f1d1d"/><path d="M70 190 l18-26 18 26M150 190 l18-26 18 26" stroke="#fbbf24" stroke-width="5" fill="none"/>',
+  "추석":'<circle cx="320" cy="64" r="30" fill="#f59e0b"/><path d="M0 230 Q90 180 180 230 T400 230 V270 H0Z" fill="#92400e"/><path d="M60 230 v-50M60 190 q-16-12-24-28M60 190 q16-12 24-28M120 230 v-44M120 196 q-14-10-20-24M120 196 q14-10 20-24" stroke="#d97706" stroke-width="5" fill="none"/>',
+  "어린이날":'<circle cx="80" cy="80" r="26" fill="#ec4899"/><circle cx="150" cy="55" r="20" fill="#f59e0b"/><circle cx="220" cy="85" r="24" fill="#38bdf8"/><path d="M80 106 q-8 40 6 70M150 75 q6 36-4 66M220 109 q-6 34 4 62" stroke="#64748b" stroke-width="2" fill="none"/>',
+  "어버이날":'<circle cx="110" cy="120" r="22" fill="#e11d48"/><circle cx="140" cy="100" r="18" fill="#fb7185"/><circle cx="85" cy="95" r="16" fill="#fda4af"/><path d="M110 142 v80M110 180 q-26-6-36-26M110 196 q26-6 36-26" stroke="#15803d" stroke-width="5" fill="none"/>',
+  "스승의 날":'<rect x="70" y="150" width="120" height="16" rx="3" fill="#7c3aed"/><rect x="82" y="130" width="100" height="16" rx="3" fill="#a78bfa"/><rect x="94" y="110" width="80" height="16" rx="3" fill="#5b21b6"/><circle cx="260" cy="110" r="18" fill="#e11d48"/><path d="M260 128 v60" stroke="#15803d" stroke-width="5"/>',
+  "한글날":'<text x="36" y="210" font-size="120" font-weight="900" fill="#7c3aed" opacity=".55">한글</text>',
+  "광복절":'<circle cx="200" cy="110" r="52" fill="#fff"/><path d="M148 110 a52 52 0 0 1 104 0 a26 26 0 0 1-52 0 a26 26 0 0 0-52 0Z" fill="#dc2626"/><path d="M148 110 a52 52 0 0 0 104 0 a26 26 0 0 1-52 0 a26 26 0 0 0-52 0Z" fill="#2563eb"/>',
+  "삼일절":'<circle cx="200" cy="110" r="52" fill="#fff"/><path d="M148 110 a52 52 0 0 1 104 0 a26 26 0 0 1-52 0 a26 26 0 0 0-52 0Z" fill="#dc2626"/><path d="M148 110 a52 52 0 0 0 104 0 a26 26 0 0 1-52 0 a26 26 0 0 0-52 0Z" fill="#2563eb"/>',
+  "개천절":'<circle cx="200" cy="110" r="52" fill="#fff"/><path d="M148 110 a52 52 0 0 1 104 0 a26 26 0 0 1-52 0 a26 26 0 0 0-52 0Z" fill="#dc2626"/><path d="M148 110 a52 52 0 0 0 104 0 a26 26 0 0 1-52 0 a26 26 0 0 0-52 0Z" fill="#2563eb"/>',
+  "부처님오신날":'<ellipse cx="200" cy="120" rx="34" ry="46" fill="#f59e0b"/><ellipse cx="200" cy="120" rx="20" ry="34" fill="#fbbf24"/><path d="M200 74 v-22M186 60 h28" stroke="#92400e" stroke-width="5"/>',
+  "현충일":'<path d="M0 240 Q120 190 240 240 T480 240 V280 H0Z" fill="#334155"/><rect x="188" y="120" width="24" height="110" fill="#475569"/><path d="M176 120 h48 l-24-26Z" fill="#64748b"/>'
+ };
+ function keyFor(title){ for(var k in ART){ if(title.indexOf(k)===0) return k; } return null; }
+ function apply(){
+  var t=document.title.replace("Kawan E9 · ",""), k=keyFor(t);
+  var old=document.getElementById("theme-art"); if(old) old.remove();
+  if(!k) return;
+  var d=document.createElement("div"); d.id="theme-art";
+  d.innerHTML='<svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMax slice">'+ART[k]+'</svg>';
+  document.body.prepend(d);
+ }
+ apply(); setInterval(apply,3600000);
+})();
+</script>
 </body>
 </html>
