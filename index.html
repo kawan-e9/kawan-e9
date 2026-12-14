@@ -4049,16 +4049,51 @@ body{background:transparent!important}
   const now=new Date(),m=now.getMonth()+1,d=now.getDate(),md=m*100+d;
   const season=m>=3&&m<=5?"semi":m>=6&&m<=8?"panas":m>=9&&m<=11?"gugur":"dingin";
   const HOLIDAYS={
-    101:["Tahun Baru","새해 복 많이 받으세요 · Selamat Tahun Baru","#1d4ed8"],
-    301:["Hari Gerakan Kemerdekaan","삼일절 · 1 Maret","#b91c1c"],
-    505:["Hari Anak Korea","어린이날 · 5 Mei","#059669"],
-    606:["Hari Peringatan Korea","현충일 · 6 Juni","#374151"],
-    815:["Hari Kemerdekaan Korea","광복절 · 15 Agustus","#1d4ed8"],
-    817:["Hari Kemerdekaan Indonesia","Dirgahayu Republik Indonesia","#b91c1c"],
-    1003:["Hari Pendirian Negara Korea","개천절 · 3 Oktober","#92400e"],
-    1009:["Hari Hangeul","한글날 · 9 Oktober","#6d28d9"],
-    1225:["Natal","메리 크리스마스 · Selamat Natal","#166534"],
-    1231:["Malam Tahun Baru","한 해 수고하셨습니다 · Terima kasih tahun ini","#7c2d12"]
+    "2026-01-01":["Tahun Baru","신정 · Selamat Tahun Baru","#1d4ed8"],
+    "2026-02-16":["Seollal","설날 · Tahun Baru Imlek Korea, mudik dan tteokguk","#b91c1c"],
+    "2026-02-17":["Seollal","설날 · Tahun Baru Imlek Korea, mudik dan tteokguk","#b91c1c"],
+    "2026-02-18":["Seollal","설날 · Tahun Baru Imlek Korea, mudik dan tteokguk","#b91c1c"],
+    "2026-03-01":["Hari Gerakan Kemerdekaan","삼일절 · 1 Maret","#b91c1c"],
+    "2026-03-02":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"],
+    "2026-05-01":["Hari Buruh","노동절 · 1 Mei, hari pekerja","#065f46"],
+    "2026-05-05":["Hari Anak","어린이날 · 5 Mei","#059669"],
+    "2026-05-24":["Hari Waisak Korea","부처님오신날 · Lampion teratai di kuil","#92400e"],
+    "2026-05-25":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"],
+    "2026-06-06":["Hari Peringatan","현충일 · Mengheningkan cipta","#374151"],
+    "2026-07-17":["Hari Konstitusi","제헌절 · 17 Juli","#1e3a8a"],
+    "2026-08-15":["Hari Kemerdekaan Korea","광복절 · 15 Agustus","#1d4ed8"],
+    "2026-08-17":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"],
+    "2026-09-24":["Chuseok","추석 · Panen raya, songpyeon, mudik","#9a3412"],
+    "2026-09-25":["Chuseok","추석 · Panen raya, songpyeon, mudik","#9a3412"],
+    "2026-09-26":["Chuseok","추석 · Panen raya, songpyeon, mudik","#9a3412"],
+    "2026-10-03":["Hari Pendirian Negara","개천절 · 3 Oktober","#92400e"],
+    "2026-10-05":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"],
+    "2026-10-09":["Hari Hangeul","한글날 · Merayakan aksara Korea","#6d28d9"],
+    "2026-12-25":["Natal","성탄절 · 메리 크리스마스","#166534"],
+    "2027-01-01":["Tahun Baru","신정 · Selamat Tahun Baru","#1d4ed8"],
+    "2027-02-06":["Seollal","설날 · Tahun Baru Imlek Korea, mudik dan tteokguk","#b91c1c"],
+    "2027-02-07":["Seollal","설날 · Tahun Baru Imlek Korea, mudik dan tteokguk","#b91c1c"],
+    "2027-02-08":["Seollal","설날 · Tahun Baru Imlek Korea, mudik dan tteokguk","#b91c1c"],
+    "2027-02-09":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"],
+    "2027-03-01":["Hari Gerakan Kemerdekaan","삼일절 · 1 Maret","#b91c1c"],
+    "2027-05-01":["Hari Buruh","노동절 · 1 Mei, hari pekerja","#065f46"],
+    "2027-05-03":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"],
+    "2027-05-05":["Hari Anak","어린이날 · 5 Mei","#059669"],
+    "2027-05-13":["Hari Waisak Korea","부처님오신날 · Lampion teratai di kuil","#92400e"],
+    "2027-06-06":["Hari Peringatan","현충일 · Mengheningkan cipta","#374151"],
+    "2027-07-17":["Hari Konstitusi","제헌절 · 17 Juli","#1e3a8a"],
+    "2027-07-19":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"],
+    "2027-08-15":["Hari Kemerdekaan Korea","광복절 · 15 Agustus","#1d4ed8"],
+    "2027-08-16":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"],
+    "2027-09-14":["Chuseok","추석 · Panen raya, songpyeon, mudik","#9a3412"],
+    "2027-09-15":["Chuseok","추석 · Panen raya, songpyeon, mudik","#9a3412"],
+    "2027-09-16":["Chuseok","추석 · Panen raya, songpyeon, mudik","#9a3412"],
+    "2027-10-03":["Hari Pendirian Negara","개천절 · 3 Oktober","#92400e"],
+    "2027-10-04":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"],
+    "2027-10-09":["Hari Hangeul","한글날 · Merayakan aksara Korea","#6d28d9"],
+    "2027-10-11":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"],
+    "2027-12-25":["Natal","성탄절 · 메리 크리스마스","#166534"],
+    "2027-12-27":["Libur Pengganti","대체공휴일 · Hari libur pengganti","#0f766e"]
   };
   const SEASONS={
     semi:["Musim Semi","벚꽃 · Bunga sakura bermekaran","#9d174d","M12 3c2 3 2 6 0 8-2-2-2-5 0-8zM4 9c3 0 6 1 7 3-3 1-6 0-7-3zM20 9c-3 0-6 1-7 3 3 1 6 0 7-3zM7 18c2-2 4-3 5-2-1 2-3 3-5 2zM17 18c-2-2-4-3-5-2 1 2 3 3 5 2z"],
@@ -4066,7 +4101,8 @@ body{background:transparent!important}
     gugur:["Musim Gugur","단풍 · Daun maple memerah","#9a3412","M12 3l3 6 6-2-4 5 4 4-7-1-2 6-2-6-7 1 4-4-4-5 6 2z"],
     dingin:["Musim Dingin","겨울 · Pakai pakaian hangat","#1e40af","M12 2v20M4 6l16 12M20 6L4 18M12 2l-3 3M12 2l3 3M12 22l-3-3M12 22l3-3"]
   };
-  const h=HOLIDAYS[md];
+  const key=now.getFullYear()+"-"+String(m).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+  const h=HOLIDAYS[key];
   const [title,sub,color,path]=h?[h[0],h[1],h[2],SEASONS[season][3]]:SEASONS[season];
   const banner=document.createElement("div");banner.id="season-banner";
   banner.style.background=color+"e6";banner.style.color="#fff";
