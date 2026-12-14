@@ -4012,8 +4012,16 @@ body{background:transparent!important}
     orb.style.boxShadow=phase==="night"?"0 0 40px 10px rgba(250,240,190,.45)":"0 0 60px 22px rgba(247,183,49,.5)";
     orb.style.opacity=(mode==="rain"||mode==="cloud")?.25:1;seed();}
   apply(0);draw();
-  fetch("https://api.open-meteo.com/v1/forecast?latitude=36.94&longitude=127.69&current=weather_code")
-    .then(r=>r.json()).then(d=>apply((d.current&&d.current.weather_code)||0)).catch(()=>{});
+  function cuacaDi(lat,lon){
+    fetch("https://api.open-meteo.com/v1/forecast?latitude="+lat+"&longitude="+lon+"&current=weather_code")
+      .then(r=>r.json()).then(d=>apply((d.current&&d.current.weather_code)||0)).catch(()=>{});
+  }
+  if(navigator.geolocation){
+    navigator.geolocation.getCurrentPosition(
+      pos=>cuacaDi(pos.coords.latitude.toFixed(3),pos.coords.longitude.toFixed(3)),
+      ()=>cuacaDi(36.94,127.69),
+      {timeout:6000,maximumAge:600000});
+  }else cuacaDi(36.94,127.69);
   setInterval(()=>apply(mode==="snow"?71:mode==="rain"?61:mode==="cloud"?3:0),600000);
 })();
 </script>
