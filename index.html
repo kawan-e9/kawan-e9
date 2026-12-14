@@ -4167,8 +4167,8 @@ body{background:transparent!important}
 </script>
 
 <style>
-#theme-art{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.16}
-#theme-art svg{position:absolute;bottom:0;left:0;width:100%;height:34vh}
+#theme-art{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.14}
+#theme-art svg{position:absolute;inset:0;width:100%;height:100%}
 </style>
 <script>
 (function(){
@@ -4192,7 +4192,7 @@ body{background:transparent!important}
   var old=document.getElementById("theme-art"); if(old) old.remove();
   if(!k) return;
   var d=document.createElement("div"); d.id="theme-art";
-  d.innerHTML='<svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMax slice">'+ART[k]+'</svg>';
+  d.innerHTML='<svg><defs><pattern id="tp" width="92" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)"><g transform="translate(-154,-94) scale(0.32)">'+ART[k]+'</g></pattern></defs><rect width="100%" height="100%" fill="url(#tp)"/></svg>';
   document.body.prepend(d);
  }
  apply(); setInterval(apply,3600000);
