@@ -1,7 +1,7 @@
 // kawan-e9 service worker
 // HTML & API: network-first (selalu segar, cache hanya cadangan offline).
 // Aset statis same-origin: cache-first. Cross-origin tidak di-cache.
-const CACHE_NAME = 'kawan-e9-cache-v2';
+const CACHE_NAME = 'kawan-e9-cache-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -11,7 +11,16 @@ const ASSETS = [
   './apple-touch-icon.png',
   './favicon.ico',
   './tailwind.min.css',
-  './404.html'
+  './404.html',
+  './lucide.min.js',
+  './js/data.js',
+  './js/util.js',
+  './js/filter.js',
+  './js/render.js',
+  './js/map.js',
+  './js/app.js',
+  './js/effects.js',
+  './data/places.json'
 ];
 
 self.addEventListener('install', (event) => {

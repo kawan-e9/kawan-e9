@@ -1,372 +1,430 @@
 package id.kawane9.app;
 
-import android.Manifest;
 import android.app.Activity;
-import android.content.ActivityNotFoundException;
+import android.app.AlertDialog;
 import android.content.ClipData;
 import android.content.ClipboardManager;
-import android.content.ContentValues;
 import android.content.Context;
 import android.content.Intent;
-import android.content.pm.PackageManager;
 import android.graphics.Color;
+import android.graphics.Typeface;
+import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
-import android.os.Build;
 import android.os.Bundle;
-import android.os.Environment;
-import android.os.Message;
-import android.provider.MediaStore;
-import android.util.Base64;
+import android.text.Editable;
+import android.text.TextWatcher;
 import android.view.View;
-import android.view.Window;
-import android.webkit.JavascriptInterface;
-import android.webkit.ValueCallback;
-import android.webkit.WebChromeClient;
-import android.webkit.WebResourceRequest;
-import android.webkit.WebSettings;
-import android.webkit.WebView;
-import android.webkit.WebViewClient;
+import android.view.ViewGroup;
+import android.widget.BaseAdapter;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.HorizontalScrollView;
+import android.widget.LinearLayout;
+import android.widget.ListView;
+import android.widget.TextView;
 import android.widget.Toast;
 
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+import java.io.ByteArrayOutputStream;
 import java.io.File;
+import java.io.FileInputStream;
 import java.io.FileOutputStream;
-import java.io.OutputStream;
+import java.io.InputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
 
 /**
- * Kawan E9 — offline WebView wrapper around assets/index.html.
- * All app data stays on-device (WebView localStorage).
+ * Kawan E9 v1.2 — layar utama NATIVE (Java), bukan WebView.
+ *
+ * Direktori 125 tempat (62 nodongbu, 18 shelter, 45 masjid) dirender
+ * native dari data/places.json: salinan lokal di assets untuk offline,
+ * disinkronkan online dari GitHub Pages (full online dengan cache
+ * offline). Mode web lengkap (kalkulator, kamus, zonasi) tetap tersedia
+ * lewat WebActivity.
  */
 public class MainActivity extends Activity {
-    private static final int REQ_FILE_CHOOSER = 1001;
-    private static final int REQ_WRITE_STORAGE = 1002;
-    private WebView webView;
-    private ValueCallback<Uri[]> filePathCallback;
-    private String pendingFileName;
-    private String pendingMime;
-    private byte[] pendingBytes;
+
+    private static final String DATA_URL =
+            "https://kawan-e9.github.io/kawan-e9/data/places.json";
+    private static final String CACHE_FILE = "places-cache.json";
+
+    private static final int BG = Color.parseColor("#EAF0F6");
+    private static final int INK = Color.parseColor("#0F172A");
+    private static final int MUTED = Color.parseColor("#475569");
+    private static final int ACCENT = Color.parseColor("#047857");
+
+    static final class Place {
+        String id, type, name, nameKr, region, addr, latin, phone, altPhone, note;
+        String haystack() {
+            return (name + " " + nameKr + " " + region + " " + addr + " " + latin
+                    + " " + phone).toLowerCase(Locale.ROOT);
+        }
+        String typeLabel() {
+            if ("nodongbu".equals(type)) return "Nodongbu";
+            if ("shelter".equals(type)) return "Shelter";
+            return "Masjid";
+        }
+    }
+
+    private final List<Place> all = new ArrayList<>();
+    private final List<Place> shown = new ArrayList<>();
+    private PlaceAdapter adapter;
+    private TextView statusView;
+    private String typeFilter = "semua";
+    private String query = "";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        setContentView(buildUi());
+        loadLocalData();
+        applyFilter();
+        syncOnline(false);
+    }
 
-        webView = new WebView(this);
-        webView.setBackgroundColor(Color.parseColor("#EAF0F6"));
-        setContentView(webView);
+    private int dp(int v) {
+        return Math.round(v * getResources().getDisplayMetrics().density);
+    }
 
-        WebSettings settings = webView.getSettings();
-        settings.setJavaScriptEnabled(true);
-        settings.setDomStorageEnabled(true);
-        settings.setAllowFileAccess(true);
-        settings.setAllowContentAccess(false);
-        settings.setAllowFileAccessFromFileURLs(false);
-        settings.setAllowUniversalAccessFromFileURLs(false);
-        settings.setLoadWithOverviewMode(true);
-        settings.setUseWideViewPort(true);
-        settings.setSupportZoom(true);
-        settings.setBuiltInZoomControls(true);
-        settings.setDisplayZoomControls(false);
-        settings.setMediaPlaybackRequiresUserGesture(true);
-        settings.setJavaScriptCanOpenWindowsAutomatically(true);
-        settings.setSupportMultipleWindows(true);
-        settings.setUserAgentString(settings.getUserAgentString() + " KawanE9App/1.1");
+    private GradientDrawable rounded(int color, int radiusDp) {
+        GradientDrawable d = new GradientDrawable();
+        d.setColor(color);
+        d.setCornerRadius(dp(radiusDp));
+        return d;
+    }
 
-        webView.addJavascriptInterface(new Bridge(), "AndroidBridge");
+    private TextView text(String s, float sp, int color, boolean bold) {
+        TextView t = new TextView(this);
+        t.setText(s);
+        t.setTextSize(sp);
+        t.setTextColor(color);
+        if (bold) t.setTypeface(Typeface.DEFAULT_BOLD);
+        return t;
+    }
 
-        webView.setWebViewClient(new WebViewClient() {
-            @Override
-            public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
-                return handleUrl(request.getUrl());
-            }
+    private Button chip(String label, boolean active, View.OnClickListener click) {
+        Button b = new Button(this);
+        b.setText(label);
+        b.setAllCaps(false);
+        b.setTextSize(13);
+        b.setTextColor(active ? Color.WHITE : INK);
+        b.setBackground(rounded(active ? INK : Color.WHITE, 18));
+        b.setPadding(dp(14), dp(6), dp(14), dp(6));
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lp.setMargins(0, 0, dp(8), 0);
+        b.setLayoutParams(lp);
+        b.setOnClickListener(click);
+        return b;
+    }
 
-            @SuppressWarnings("deprecation")
-            @Override
-            public boolean shouldOverrideUrlLoading(WebView view, String url) {
-                return handleUrl(Uri.parse(url));
-            }
+    private View buildUi() {
+        LinearLayout root = new LinearLayout(this);
+        root.setOrientation(LinearLayout.VERTICAL);
+        root.setBackgroundColor(BG);
+        root.setPadding(dp(16), dp(12), dp(16), dp(8));
+        root.setOnApplyWindowInsetsListener((v, insets) -> {
+            v.setPadding(dp(16), dp(12) + insets.getSystemWindowInsetTop(),
+                    dp(16), dp(8) + insets.getSystemWindowInsetBottom());
+            return insets;
         });
 
-        webView.setWebChromeClient(new WebChromeClient() {
-            @Override
-            public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback,
-                                             FileChooserParams params) {
-                if (filePathCallback != null) filePathCallback.onReceiveValue(null);
-                filePathCallback = callback;
-                Intent intent = new Intent(Intent.ACTION_GET_CONTENT);
-                intent.addCategory(Intent.CATEGORY_OPENABLE);
-                intent.setType("*/*");
-                intent.putExtra(Intent.EXTRA_MIME_TYPES,
-                        new String[]{"image/*", "application/json", "text/plain"});
-                try {
-                    startActivityForResult(Intent.createChooser(intent, "Pilih berkas"),
-                            REQ_FILE_CHOOSER);
-                } catch (ActivityNotFoundException e) {
-                    filePathCallback = null;
-                    toast("Tidak ada aplikasi galeri/file di perangkat ini");
-                    return false;
-                }
-                return true;
-            }
+        root.addView(text("Kawan E9", 26, INK, true));
+        root.addView(text("Solusi di Setiap Situasi · 고용 · 쉼터 · 모스크", 13, MUTED, false));
 
-            @Override
-            public boolean onCreateWindow(WebView view, boolean isDialog,
-                                          boolean isUserGesture, Message resultMsg) {
-                // target="_blank" links (Google Maps, Navitime, ...) open in the
-                // user's real browser / maps app instead of a blank WebView window.
-                WebView.HitTestResult hit = view.getHitTestResult();
-                String url = hit != null ? hit.getExtra() : null;
-                if (url != null) {
-                    openExternal(url);
-                    return false;
-                }
-                WebView transport = new WebView(MainActivity.this);
-                transport.setWebViewClient(new WebViewClient() {
-                    @Override
-                    public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest req) {
-                        openExternal(req.getUrl().toString());
-                        return true;
-                    }
-                });
-                WebView.WebViewTransport t = (WebView.WebViewTransport) resultMsg.obj;
-                t.setWebView(transport);
-                resultMsg.sendToTarget();
-                return true;
+        statusView = text("Memuat data…", 12, MUTED, false);
+        statusView.setPadding(0, dp(4), 0, dp(8));
+        root.addView(statusView);
+
+        LinearLayout emergency = new LinearLayout(this);
+        emergency.setOrientation(LinearLayout.HORIZONTAL);
+        emergency.addView(emergencyButton("112\nPolisi", "112"));
+        emergency.addView(emergencyButton("119\nAmbulans", "119"));
+        emergency.addView(emergencyButton("1577-0071\nKonsultasi", "1577-0071"));
+        root.addView(emergency);
+
+        EditText search = new EditText(this);
+        search.setHint("Cari kota, kantor, masjid, alamat…");
+        search.setSingleLine(true);
+        search.setBackground(rounded(Color.WHITE, 18));
+        search.setPadding(dp(14), dp(10), dp(14), dp(10));
+        LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        slp.setMargins(0, dp(12), 0, dp(10));
+        search.setLayoutParams(slp);
+        search.addTextChangedListener(new TextWatcher() {
+            public void beforeTextChanged(CharSequence s, int a, int b, int c) {}
+            public void onTextChanged(CharSequence s, int a, int b, int c) {
+                query = s.toString().trim().toLowerCase(Locale.ROOT);
+                applyFilter();
             }
+            public void afterTextChanged(Editable s) {}
         });
+        root.addView(search);
 
-        applyBarColors(false);
-        if (savedInstanceState != null) {
-            webView.restoreState(savedInstanceState);
+        HorizontalScrollView chipsScroll = new HorizontalScrollView(this);
+        chipsScroll.setHorizontalScrollBarEnabled(false);
+        LinearLayout chips = new LinearLayout(this);
+        chips.setOrientation(LinearLayout.HORIZONTAL);
+        chipsScroll.addView(chips);
+        root.addView(chipsScroll);
+        rebuildChips(chips);
+
+        ListView list = new ListView(this);
+        list.setDivider(null);
+        list.setDividerHeight(dp(8));
+        list.setClipToPadding(false);
+        list.setPadding(0, dp(10), 0, dp(10));
+        adapter = new PlaceAdapter();
+        list.setAdapter(adapter);
+        list.setOnItemClickListener((parent, view, pos, id) -> showDetail(shown.get(pos)));
+        root.addView(list, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
+
+        LinearLayout bottom = new LinearLayout(this);
+        bottom.setOrientation(LinearLayout.HORIZONTAL);
+        bottom.addView(chip("↻ Sinkron data online", false, v -> syncOnline(true)));
+        bottom.addView(chip("Mode Web Lengkap", false,
+                v -> startActivity(new Intent(this, WebActivity.class))));
+        root.addView(bottom);
+        return root;
+    }
+
+    private Button emergencyButton(String label, String number) {
+        Button b = new Button(this);
+        b.setText(label);
+        b.setAllCaps(false);
+        b.setTextSize(13);
+        b.setTypeface(Typeface.DEFAULT_BOLD);
+        b.setTextColor(Color.WHITE);
+        b.setBackground(rounded(Color.parseColor("#B91C1C"), 18));
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0,
+                ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
+        lp.setMargins(0, 0, dp(8), 0);
+        b.setLayoutParams(lp);
+        b.setOnClickListener(v -> dial(number));
+        return b;
+    }
+
+    private void rebuildChips(LinearLayout chips) {
+        chips.removeAllViews();
+        String[][] defs = {{"semua", "Semua (125)"}, {"nodongbu", "Nodongbu (62)"},
+                {"shelter", "Shelter (18)"}, {"masjid", "Masjid (45)"}};
+        for (String[] d : defs) {
+            chips.addView(chip(d[1], d[0].equals(typeFilter), v -> {
+                typeFilter = d[0];
+                rebuildChips(chips);
+                applyFilter();
+            }));
+        }
+    }
+
+    private void loadLocalData() {
+        String json = readCacheFile();
+        String source = "cache online";
+        if (json == null) {
+            json = readAsset("places.json");
+            source = "data bawaan aplikasi";
+        }
+        if (json != null && parsePlaces(json)) {
+            statusView.setText(all.size() + " tempat · " + source + " · menyinkronkan…");
         } else {
-            webView.loadUrl("file:///android_asset/index.html");
+            statusView.setText("Data tidak terbaca. Ketuk Sinkron data online.");
         }
     }
 
-    private boolean handleUrl(Uri uri) {
-        if (uri == null) return false;
-        String scheme = uri.getScheme() == null ? "" : uri.getScheme().toLowerCase();
-        if ("file".equals(scheme) || "data".equals(scheme) || "blob".equals(scheme)
-                || "about".equals(scheme)) {
-            return false; // app itself
-        }
-        openExternal(uri.toString());
-        return true;
-    }
-
-    /** Skema yang boleh dibuka di luar aplikasi (peta, telepon, web). */
-    private static boolean isAllowedExternalScheme(String scheme) {
-        return "https".equals(scheme) || "http".equals(scheme) || "tel".equals(scheme)
-                || "sms".equals(scheme) || "mailto".equals(scheme) || "geo".equals(scheme)
-                || "kakaomap".equals(scheme) || "nmap".equals(scheme);
-    }
-
-    private void openExternal(final String url) {
-        runOnUiThread(new Runnable() {
-            @Override
-            public void run() {
-                try {
-                    Uri uri = Uri.parse(url);
-                    String scheme = uri.getScheme() == null ? ""
-                            : uri.getScheme().toLowerCase();
-                    if (!isAllowedExternalScheme(scheme)) {
-                        toast("Tautan tidak diizinkan: " + scheme);
-                        return;
-                    }
-                    Intent intent = new Intent(Intent.ACTION_VIEW, uri);
-                    intent.addCategory(Intent.CATEGORY_BROWSABLE);
-                    startActivity(intent);
-                } catch (Exception e) {
-                    toast("Tidak bisa membuka tautan: " + url);
-                }
-            }
-        });
-    }
-
-    private void applyBarColors(boolean dark) {
-        Window window = getWindow();
-        int bg = Color.parseColor(dark ? "#0B1220" : "#EAF0F6");
-        window.setStatusBarColor(bg);
-        window.setNavigationBarColor(bg);
-        View decor = window.getDecorView();
-        int flags = decor.getSystemUiVisibility();
-        if (dark) {
-            flags &= ~View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
-            flags &= ~View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
-        } else {
-            flags |= View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
-            flags |= View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
-        }
-        decor.setSystemUiVisibility(flags);
-        if (webView != null) webView.setBackgroundColor(bg);
-    }
-
-    private void toast(final String msg) {
-        runOnUiThread(new Runnable() {
-            @Override
-            public void run() {
-                Toast.makeText(MainActivity.this, msg, Toast.LENGTH_LONG).show();
-            }
-        });
-    }
-
-    /** Save an exported file (backup JSON / calendar .ics) into Downloads. */
-    private void saveToDownloads(String name, String mime, byte[] bytes) {
-        String safeName = name.replaceAll("[^A-Za-z0-9._-]", "_");
-        if (safeName.isEmpty()) safeName = "kawan-e9-export";
-        try {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                ContentValues values = new ContentValues();
-                values.put(MediaStore.Downloads.DISPLAY_NAME, safeName);
-                values.put(MediaStore.Downloads.MIME_TYPE, mime);
-                values.put(MediaStore.Downloads.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS);
-                values.put(MediaStore.Downloads.IS_PENDING, 1);
-                Uri uri = getContentResolver().insert(
-                        MediaStore.Downloads.EXTERNAL_CONTENT_URI, values);
-                if (uri == null) throw new IllegalStateException("MediaStore insert gagal");
-                OutputStream out = getContentResolver().openOutputStream(uri);
-                if (out == null) throw new IllegalStateException("OutputStream kosong");
-                out.write(bytes);
-                out.close();
-                values.clear();
-                values.put(MediaStore.Downloads.IS_PENDING, 0);
-                getContentResolver().update(uri, values, null, null);
-            } else {
-                if (checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE)
-                        != PackageManager.PERMISSION_GRANTED) {
-                    pendingFileName = safeName;
-                    pendingMime = mime;
-                    pendingBytes = bytes;
-                    requestPermissions(
-                            new String[]{Manifest.permission.WRITE_EXTERNAL_STORAGE},
-                            REQ_WRITE_STORAGE);
-                    return;
-                }
-                File dir = Environment.getExternalStoragePublicDirectory(
-                        Environment.DIRECTORY_DOWNLOADS);
-                if (!dir.exists()) dir.mkdirs();
-                File file = new File(dir, safeName);
-                FileOutputStream out = new FileOutputStream(file);
-                out.write(bytes);
-                out.close();
-            }
-            toast("Tersimpan di folder Download: " + safeName);
+    private String readAsset(String name) {
+        try (InputStream in = getAssets().open(name)) {
+            return readAll(in);
         } catch (Exception e) {
-            toast("Gagal menyimpan file: " + e.getMessage());
+            return null;
         }
     }
 
-    @Override
-    public void onRequestPermissionsResult(int requestCode, String[] permissions,
-                                           int[] grantResults) {
-        super.onRequestPermissionsResult(requestCode, permissions, grantResults);
-        if (requestCode == REQ_WRITE_STORAGE && pendingBytes != null) {
-            if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
-                saveToDownloads(pendingFileName, pendingMime, pendingBytes);
-            } else {
-                toast("Izin penyimpanan ditolak; file tidak disimpan");
+    private String readCacheFile() {
+        File f = new File(getFilesDir(), CACHE_FILE);
+        if (!f.exists()) return null;
+        try (InputStream in = new FileInputStream(f)) {
+            return readAll(in);
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
+    private static String readAll(InputStream in) throws Exception {
+        ByteArrayOutputStream out = new ByteArrayOutputStream();
+        byte[] buf = new byte[8192];
+        int n;
+        while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+        return out.toString(StandardCharsets.UTF_8.name());
+    }
+
+    private boolean parsePlaces(String json) {
+        try {
+            JSONArray arr = new JSONObject(json).getJSONArray("places");
+            List<Place> parsed = new ArrayList<>();
+            for (int i = 0; i < arr.length(); i++) {
+                JSONObject o = arr.getJSONObject(i);
+                Place p = new Place();
+                p.id = o.optString("id");
+                p.type = o.optString("type");
+                p.name = o.optString("name");
+                p.nameKr = o.optString("nameKr");
+                p.region = o.optString("region");
+                p.addr = o.optString("addr");
+                p.latin = o.optString("latin");
+                p.phone = o.optString("phone");
+                p.altPhone = o.optString("altPhone");
+                p.note = o.optString("note");
+                if (!p.name.isEmpty()) parsed.add(p);
             }
-            pendingFileName = null;
-            pendingMime = null;
-            pendingBytes = null;
+            if (parsed.isEmpty()) return false;
+            all.clear();
+            all.addAll(parsed);
+            return true;
+        } catch (Exception e) {
+            return false;
         }
     }
 
-    @Override
-    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        if (requestCode == REQ_FILE_CHOOSER && filePathCallback != null) {
-            Uri[] results = null;
-            if (resultCode == RESULT_OK && data != null && data.getData() != null) {
-                results = new Uri[]{data.getData()};
-            }
-            filePathCallback.onReceiveValue(results);
-            filePathCallback = null;
-        }
-    }
-
-    @Override
-    protected void onSaveInstanceState(Bundle outState) {
-        super.onSaveInstanceState(outState);
-        if (webView != null) webView.saveState(outState);
-    }
-
-    @Override
-    @SuppressWarnings("deprecation")
-    public void onBackPressed() {
-        if (webView == null) {
-            super.onBackPressed();
-            return;
-        }
-        webView.evaluateJavascript(
-                "(window.__androidBack && window.__androidBack()) ? 'handled' : 'exit'",
-                new ValueCallback<String>() {
-                    @Override
-                    public void onReceiveValue(String value) {
-                        if (value == null || !value.contains("handled")) {
-                            finish();
-                        }
-                    }
-                });
-    }
-
-    @Override
-    protected void onDestroy() {
-        if (webView != null) {
-            webView.destroy();
-            webView = null;
-        }
-        super.onDestroy();
-    }
-
-    /** JavaScript bridge used by index.html when running inside the APK. */
-    public class Bridge {
-        @JavascriptInterface
-        public void copyText(String text) {
-            final String value = text == null ? "" : text.substring(0, Math.min(text.length(), 10000));
-            runOnUiThread(new Runnable() {
-                @Override
-                public void run() {
-                    ClipboardManager cm = (ClipboardManager)
-                            getSystemService(Context.CLIPBOARD_SERVICE);
-                    if (cm != null) {
-                        cm.setPrimaryClip(ClipData.newPlainText("Kawan E9", value));
-                    }
-                }
-            });
-        }
-
-        @JavascriptInterface
-        public void openExternal(String url) {
-            if (url != null) MainActivity.this.openExternal(url);
-        }
-
-        @JavascriptInterface
-        public void saveFile(String name, String mime, String base64) {
+    /** Full online: ambil places.json terbaru dari GitHub Pages, simpan cache. */
+    private void syncOnline(boolean manual) {
+        new Thread(() -> {
+            String json = null;
             try {
-                String safeMime = mime == null ? "" : mime.toLowerCase();
-                if (!("application/json".equals(safeMime) || "text/calendar".equals(safeMime)
-                        || "text/plain".equals(safeMime) || "text/csv".equals(safeMime))) {
-                    toast("Jenis berkas ekspor tidak diizinkan");
-                    return;
+                HttpURLConnection conn =
+                        (HttpURLConnection) new URL(DATA_URL).openConnection();
+                conn.setConnectTimeout(8000);
+                conn.setReadTimeout(8000);
+                conn.setRequestProperty("User-Agent", "KawanE9App/1.2");
+                if (conn.getResponseCode() == 200) {
+                    try (InputStream in = conn.getInputStream()) {
+                        json = readAll(in);
+                    }
                 }
-                byte[] bytes = Base64.decode(base64 == null ? "" : base64, Base64.DEFAULT);
-                if (bytes.length > 10 * 1024 * 1024) {
-                    toast("Berkas ekspor terlalu besar");
-                    return;
-                }
-                saveToDownloads(name == null ? "kawan-e9-export" : name, safeMime, bytes);
-            } catch (Exception e) {
-                toast("Gagal menyimpan file: " + e.getMessage());
+                conn.disconnect();
+            } catch (Exception ignored) {
             }
-        }
-
-        @JavascriptInterface
-        public void setDarkMode(final boolean dark) {
-            runOnUiThread(new Runnable() {
-                @Override
-                public void run() {
-                    applyBarColors(dark);
+            final String fetched = json;
+            runOnUiThread(() -> {
+                if (fetched != null && parsePlaces(fetched)) {
+                    try (FileOutputStream out =
+                                 new FileOutputStream(new File(getFilesDir(), CACHE_FILE))) {
+                        out.write(fetched.getBytes(StandardCharsets.UTF_8));
+                    } catch (Exception ignored) {
+                    }
+                    applyFilter();
+                    statusView.setText(all.size()
+                            + " tempat · data online terbaru (tersimpan untuk offline)");
+                    if (manual) toast("Data diperbarui dari online");
+                } else {
+                    statusView.setText(all.size()
+                            + " tempat · offline, memakai data tersimpan");
+                    if (manual) toast("Tidak ada koneksi; data tersimpan tetap dipakai");
                 }
             });
+        }).start();
+    }
+
+    private void applyFilter() {
+        shown.clear();
+        for (Place p : all) {
+            if (!"semua".equals(typeFilter) && !typeFilter.equals(p.type)) continue;
+            if (!query.isEmpty() && !p.haystack().contains(query)) continue;
+            shown.add(p);
         }
+        if (adapter != null) adapter.notifyDataSetChanged();
+    }
+
+    private final class PlaceAdapter extends BaseAdapter {
+        public int getCount() { return shown.size(); }
+        public Object getItem(int pos) { return shown.get(pos); }
+        public long getItemId(int pos) { return pos; }
+
+        public View getView(int pos, View convert, ViewGroup parent) {
+            LinearLayout card;
+            TextView title, sub, addr;
+            if (convert instanceof LinearLayout) {
+                card = (LinearLayout) convert;
+                title = (TextView) card.getChildAt(0);
+                sub = (TextView) card.getChildAt(1);
+                addr = (TextView) card.getChildAt(2);
+            } else {
+                card = new LinearLayout(MainActivity.this);
+                card.setOrientation(LinearLayout.VERTICAL);
+                card.setBackground(rounded(Color.WHITE, 18));
+                card.setPadding(dp(14), dp(12), dp(14), dp(12));
+                title = text("", 15, INK, true);
+                sub = text("", 12, ACCENT, true);
+                addr = text("", 13, MUTED, false);
+                card.addView(title);
+                card.addView(sub);
+                card.addView(addr);
+            }
+            Place p = shown.get(pos);
+            title.setText(p.name);
+            sub.setText(p.typeLabel() + " · " + p.region
+                    + (p.phone.isEmpty() ? "" : " · ☎ " + p.phone));
+            addr.setText(p.addr);
+            return card;
+        }
+    }
+
+    private void showDetail(Place p) {
+        StringBuilder msg = new StringBuilder();
+        if (!p.nameKr.isEmpty()) msg.append(p.nameKr).append("\n\n");
+        msg.append(p.addr);
+        if (!p.latin.isEmpty()) msg.append("\n").append(p.latin);
+        if (!p.phone.isEmpty()) msg.append("\n\n☎ ").append(p.phone);
+        if (!p.altPhone.isEmpty()) msg.append("\n☎ ").append(p.altPhone);
+        if (!p.note.isEmpty()) msg.append("\n\n").append(p.note);
+
+        AlertDialog.Builder b = new AlertDialog.Builder(this)
+                .setTitle(p.name)
+                .setMessage(msg.toString())
+                .setNegativeButton("Tutup", null)
+                .setNeutralButton("KakaoMap", (d, w) -> openUrl(
+                        "https://map.kakao.com/link/search/" + Uri.encode(p.addr)));
+        if (!p.phone.isEmpty()) {
+            b.setPositiveButton("Telepon " + p.phone, (d, w) -> dial(p.phone));
+        } else {
+            b.setPositiveButton("Salin Alamat", (d, w) -> copy(p.addr));
+        }
+        b.show();
+    }
+
+    private void dial(String number) {
+        try {
+            startActivity(new Intent(Intent.ACTION_DIAL,
+                    Uri.parse("tel:" + number.replaceAll("[^0-9+]", ""))));
+        } catch (Exception e) {
+            toast("Tidak bisa membuka dialer");
+        }
+    }
+
+    private void openUrl(String url) {
+        try {
+            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
+        } catch (Exception e) {
+            toast("Tidak bisa membuka tautan");
+        }
+    }
+
+    private void copy(String value) {
+        ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
+        if (cm != null) {
+            cm.setPrimaryClip(ClipData.newPlainText("Kawan E9", value));
+            toast("Alamat disalin");
+        }
+    }
+
+    private void toast(String msg) {
+        Toast.makeText(this, msg, Toast.LENGTH_SHORT).show();
     }
 }

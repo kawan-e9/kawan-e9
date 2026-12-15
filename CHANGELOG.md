@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.2 — 15 Desember 2026
+- Layar utama aplikasi kini NATIVE (Java): direktori 125 tempat,
+  pencarian, filter nodongbu/shelter/masjid, detail, telepon, KakaoMap,
+  tombol darurat — tanpa WebView
+- Data full online: aplikasi menyinkronkan data/places.json dari
+  GitHub Pages dan menyimpannya sebagai cache offline; salinan bawaan
+  di assets untuk pemakaian pertama tanpa koneksi
+- targetSdk 35 (peringatan "versi lama Android" hilang), edge-to-edge
+  dengan insets, hardware acceleration
+- JavaScript situs dipisah modular: js/data.js, js/util.js,
+  js/filter.js, js/render.js, js/map.js, js/app.js, js/effects.js
+- Tailwind kini CSS statis lokal (30 KB) dan Lucide lokal; tidak ada
+  lagi CDN Tailwind Play yang mengompilasi di perangkat (penyebab lemot)
+- Mode aplikasi: blur berat dimatikan, animasi canvas dibatasi ~15 fps
+  dan berhenti saat layar tidak terlihat, geolokasi dilewati
+- Mode Web Lengkap tetap ada untuk kalkulator, kamus, zonasi, dll.
+
 ## 1.1 — 15 Desember 2026
 - Widget layar utama baru: "Kawan E9 — Darurat 2×3" dan 2×2
   (112, 119, 1577-0071 konsultasi pekerja asing, 1345 imigrasi,
