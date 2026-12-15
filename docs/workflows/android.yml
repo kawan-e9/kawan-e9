@@ -12,16 +12,11 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Salin file web ke assets Android
+      - name: Salin data offline ke assets Android
         run: |
           mkdir -p app/src/main/assets
-          cp index.html manifest.json sw.js icon-192.png icon-512.png tailwind.min.css lucide.min.js app/src/main/assets/
-          mkdir -p app/src/main/assets/js app/src/main/assets/data
-          cp js/*.js app/src/main/assets/js/
           cp data/places.json app/src/main/assets/places.json
-          cp data/places.json app/src/main/assets/data/places.json
-          cp kawan-e9-core.js pwa-install-helper.js logo-kawan-e9.png app/src/main/assets/ || true
-          test -s app/src/main/assets/index.html
+          test -s app/src/main/assets/places.json
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'

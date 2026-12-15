@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.3 — 15 Desember 2026
+- SATU tampilan native: navigasi bawah Tempat, Gaji, Kamus, Zona,
+  Dokumen. Tidak ada lagi dua tampilan / "Mode Web Lengkap"
+- Fitur mode web dipindah native: status loket & libur terdekat,
+  kalkulator pesangon, gaji/lembur, kurs KRW→IDR online, kamus frasa
+  Korea dengan suara (TTS) dan salin, zonasi 5 wilayah, cek kuota
+  pindah pabrik, checklist dokumen tersimpan, batas lapor pindah
+  alamat 14 hari, nomor bantuan
+- WebView pensiun dari aplikasi: WebActivity dihapus, APK hanya
+  membawa data/places.json sebagai aset offline
+- Situs GitHub Pages tetap ada untuk web (TypeScript/JavaScript modular)
+
 ## 1.2 — 15 Desember 2026
 - Layar utama aplikasi kini NATIVE (Java): direktori 125 tempat,
   pencarian, filter nodongbu/shelter/masjid, detail, telepon, KakaoMap,

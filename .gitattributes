@@ -1,0 +1,5 @@
+# js/*.js adalah hasil kompilasi TypeScript (npm run build:ts dari src/ts)
+js/*.js linguist-generated=true
+# Pustaka pihak ketiga / CSS hasil generate, bukan kode sumber proyek
+lucide.min.js linguist-vendored=true
+tailwind.min.css linguist-generated=true

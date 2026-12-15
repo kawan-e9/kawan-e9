@@ -30,13 +30,6 @@
             </intent-filter>
         </activity>
 
-        <activity
-            android:name=".WebActivity"
-            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
-            android:enableOnBackInvokedCallback="true"
-            android:exported="false"
-            android:label="Kawan E9 — Mode Web Lengkap"
-            android:windowSoftInputMode="adjustResize" />
 
         <receiver
             android:name=".EmergencyTallWidgetProvider"
