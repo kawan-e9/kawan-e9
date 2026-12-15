@@ -39,7 +39,9 @@ Lihat [LICENSE](LICENSE) dan [CHANGELOG.md](CHANGELOG.md).
   tombol darurat, widget 2×3/2×2. Data dari `data/places.json`:
   disinkronkan online dari GitHub Pages, cache offline di perangkat,
   salinan bawaan di assets.
-- **JavaScript modular** untuk situs & mode web lengkap: `js/data.js`,
+- **TypeScript + JavaScript modular** — sumber di `src/ts/*.ts`
+  (termasuk `types.ts` untuk tipe data tempat), dikompilasi
+  `npm run build:ts` menjadi `js/*.js` yang dimuat situs/APK untuk situs & mode web lengkap: `js/data.js`,
   `js/util.js`, `js/filter.js`, `js/render.js`, `js/map.js`,
   `js/app.js`, `js/effects.js`. HTML tinggal kerangka; Tailwind CSS
   statis lokal dan Lucide lokal, tanpa CDN yang mengompilasi di

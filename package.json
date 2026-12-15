@@ -1,0 +1,13 @@
+{
+  "name": "kawan-e9",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Kawan E9 — direktori nodongbu, shelter, masjid untuk pekerja Indonesia di Korea",
+  "scripts": {
+    "build:ts": "tsc -p tsconfig.json",
+    "check:ts": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

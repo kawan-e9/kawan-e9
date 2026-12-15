@@ -15,6 +15,9 @@
   lagi CDN Tailwind Play yang mengompilasi di perangkat (penyebab lemot)
 - Mode aplikasi: blur berat dimatikan, animasi canvas dibatasi ~15 fps
   dan berhenti saat layar tidak terlihat, geolokasi dilewati
+- TypeScript jadi sumber logika web: src/ts/*.ts (types, data, util,
+  filter, render, map, app, effects) dikompilasi ke js/*.js
+  (npm run build:ts, tsconfig.json); situs GitHub Pages tetap statis
 - Mode Web Lengkap tetap ada untuk kalkulator, kamus, zonasi, dll.
 
 ## 1.1 — 15 Desember 2026
