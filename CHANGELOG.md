@@ -4,8 +4,9 @@
 - Widget layar utama baru: "Kawan E9 — Darurat 2×3" dan 2×2
   (112, 119, 1577-0071 konsultasi pekerja asing, 1345 imigrasi,
   1577-1366 Danuri; ketuk nomor untuk menelepon)
-- Workflow GitHub Actions diaktifkan di `.github/workflows/`
-  (build APK menyalin file web ke assets dan memverifikasinya)
+- Workflow GitHub Actions diperbarui di `docs/workflows/`
+  (build APK menyalin file web ke assets dan memverifikasinya;
+  pindahkan ke `.github/workflows/` untuk mengaktifkan)
 - Sisa copy-paste japantravel dibersihkan (User-Agent, dialog berkas,
   nama ekspor, label clipboard, warna latar tema Kawan E9)
 - Keamanan WebView diperketat: skema tautan eksternal dibatasi

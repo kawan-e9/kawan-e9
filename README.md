@@ -18,13 +18,14 @@
 | `index.html` | Aplikasi web utama |
 | `manifest.json`, `sw.js` | PWA dan cache offline |
 | `app/` | Proyek Android (WebView), paket `id.kawane9.app` |
-| `.github/workflows/` | GitHub Actions build APK dan pemeriksa web (aktif) |
+| `docs/workflows/` | GitHub Actions build APK dan pemeriksa web (pindahkan ke `.github/workflows/` untuk mengaktifkan) |
 
 ## Android
 Salin file web ke `app/src/main/assets/`, lalu `gradle assembleDebug`
-(JDK 17, Android SDK 34). Workflow `.github/workflows/android.yml`
-membangun APK otomatis tiap push ke main dan menyalin file web ke
-assets sebelum build. Aplikasi punya widget layar utama
+(JDK 17, Android SDK 34). Workflow di `docs/workflows/android.yml` membangun APK otomatis
+tiap push ke main dan menyalin file web ke assets sebelum build,
+setelah dipindahkan ke `.github/workflows/` lewat halaman GitHub
+(izin aplikasi Muse tidak mencakup file workflow). Aplikasi punya widget layar utama
 "Kawan E9 — Darurat 2×3" dan 2×2 (112, 119, 1577-0071, 1345,
 1577-1366; ketuk nomor untuk menelepon).
 
