@@ -15,8 +15,9 @@ jobs:
       - name: Salin file web ke assets Android
         run: |
           mkdir -p app/src/main/assets
-          cp index.html manifest.json sw.js icon-192.png icon-512.png app/src/main/assets/ || true
-          cp kawan-e9-core.js pwa-install-helper.js tailwind.min.css app/src/main/assets/ || true
+          cp index.html manifest.json sw.js icon-192.png icon-512.png tailwind.min.css app/src/main/assets/
+          cp kawan-e9-core.js pwa-install-helper.js logo-kawan-e9.png app/src/main/assets/ || true
+          test -s app/src/main/assets/index.html
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
