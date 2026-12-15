@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5 — 15 Desember 2026
+- Kembali ke index backup pemilik apa adanya (desain/markup tidak diubah);
+  APK WebView membungkus index tersebut, widget darurat 2x3/2x2 tetap,
+  targetSdk 35, cache service worker naik ke v5
+
 ## 1.4 — 15 Desember 2026
 - Desain lama kembali ke layar native: latar gradasi langit biru dengan
   matahari kuning dan awan (digambar statis, tanpa animasi/blur berat),
