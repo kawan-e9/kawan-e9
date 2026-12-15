@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Kawan E9</string>
+    <string name="widget_tall_name">Kawan E9 — Darurat 2×3</string>
+    <string name="widget_tall_description">Nomor darurat dan bantuan: 112, 119, konsultasi pekerja asing, imigrasi, Danuri. Ketuk untuk menelepon.</string>
+    <string name="widget_compact_name">Kawan E9 — Darurat 2×2</string>
+    <string name="widget_compact_description">Nomor darurat dan bantuan versi ringkas. Ketuk untuk menelepon.</string>
 </resources>

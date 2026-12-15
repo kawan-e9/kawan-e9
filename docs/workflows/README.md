@@ -1,5 +1,6 @@
 # GitHub Actions
 
-Pindahkan `android.yml` dan `check.yml` ke `.github/workflows/`
-lewat halaman GitHub agar aktif: build APK otomatis tiap push
-dan pemeriksa file inti.
+Workflow sudah aktif di `.github/workflows/` sejak v1.1:
+`android.yml` membangun APK otomatis tiap push ke main,
+`check.yml` memeriksa file inti, manifest, dan layout widget.
+Salinan lama di folder ini hanya arsip.

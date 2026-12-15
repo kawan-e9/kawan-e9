@@ -50,24 +50,25 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
 
         webView = new WebView(this);
-        webView.setBackgroundColor(Color.parseColor("#F3EFE6"));
+        webView.setBackgroundColor(Color.parseColor("#EAF0F6"));
         setContentView(webView);
 
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
-        settings.setDatabaseEnabled(true);
         settings.setAllowFileAccess(true);
-        settings.setAllowContentAccess(true);
+        settings.setAllowContentAccess(false);
+        settings.setAllowFileAccessFromFileURLs(false);
+        settings.setAllowUniversalAccessFromFileURLs(false);
         settings.setLoadWithOverviewMode(true);
         settings.setUseWideViewPort(true);
         settings.setSupportZoom(true);
         settings.setBuiltInZoomControls(true);
         settings.setDisplayZoomControls(false);
-        settings.setMediaPlaybackRequiresUserGesture(false);
+        settings.setMediaPlaybackRequiresUserGesture(true);
         settings.setJavaScriptCanOpenWindowsAutomatically(true);
         settings.setSupportMultipleWindows(true);
-        settings.setUserAgentString(settings.getUserAgentString() + " JapanWinterGuideApp/1.0");
+        settings.setUserAgentString(settings.getUserAgentString() + " KawanE9App/1.1");
 
         webView.addJavascriptInterface(new Bridge(), "AndroidBridge");
 
@@ -92,9 +93,11 @@ public class MainActivity extends Activity {
                 filePathCallback = callback;
                 Intent intent = new Intent(Intent.ACTION_GET_CONTENT);
                 intent.addCategory(Intent.CATEGORY_OPENABLE);
-                intent.setType("image/*");
+                intent.setType("*/*");
+                intent.putExtra(Intent.EXTRA_MIME_TYPES,
+                        new String[]{"image/*", "application/json", "text/plain"});
                 try {
-                    startActivityForResult(Intent.createChooser(intent, "Pilih foto voucher"),
+                    startActivityForResult(Intent.createChooser(intent, "Pilih berkas"),
                             REQ_FILE_CHOOSER);
                 } catch (ActivityNotFoundException e) {
                     filePathCallback = null;
@@ -149,17 +152,26 @@ public class MainActivity extends Activity {
         return true;
     }
 
+    /** Skema yang boleh dibuka di luar aplikasi (peta, telepon, web). */
+    private static boolean isAllowedExternalScheme(String scheme) {
+        return "https".equals(scheme) || "http".equals(scheme) || "tel".equals(scheme)
+                || "sms".equals(scheme) || "mailto".equals(scheme) || "geo".equals(scheme)
+                || "kakaomap".equals(scheme) || "nmap".equals(scheme);
+    }
+
     private void openExternal(final String url) {
         runOnUiThread(new Runnable() {
             @Override
             public void run() {
                 try {
-                    Intent intent;
-                    if (url.startsWith("intent:")) {
-                        intent = Intent.parseUri(url, Intent.URI_INTENT_SCHEME);
-                    } else {
-                        intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+                    Uri uri = Uri.parse(url);
+                    String scheme = uri.getScheme() == null ? ""
+                            : uri.getScheme().toLowerCase();
+                    if (!isAllowedExternalScheme(scheme)) {
+                        toast("Tautan tidak diizinkan: " + scheme);
+                        return;
                     }
+                    Intent intent = new Intent(Intent.ACTION_VIEW, uri);
                     intent.addCategory(Intent.CATEGORY_BROWSABLE);
                     startActivity(intent);
                 } catch (Exception e) {
@@ -171,7 +183,7 @@ public class MainActivity extends Activity {
 
     private void applyBarColors(boolean dark) {
         Window window = getWindow();
-        int bg = Color.parseColor(dark ? "#121210" : "#F3EFE6");
+        int bg = Color.parseColor(dark ? "#0B1220" : "#EAF0F6");
         window.setStatusBarColor(bg);
         window.setNavigationBarColor(bg);
         View decor = window.getDecorView();
@@ -199,7 +211,7 @@ public class MainActivity extends Activity {
     /** Save an exported file (backup JSON / calendar .ics) into Downloads. */
     private void saveToDownloads(String name, String mime, byte[] bytes) {
         String safeName = name.replaceAll("[^A-Za-z0-9._-]", "_");
-        if (safeName.isEmpty()) safeName = "japan-winter-export";
+        if (safeName.isEmpty()) safeName = "kawan-e9-export";
         try {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 ContentValues values = new ContentValues();
@@ -309,14 +321,14 @@ public class MainActivity extends Activity {
     public class Bridge {
         @JavascriptInterface
         public void copyText(String text) {
-            final String value = text == null ? "" : text;
+            final String value = text == null ? "" : text.substring(0, Math.min(text.length(), 10000));
             runOnUiThread(new Runnable() {
                 @Override
                 public void run() {
                     ClipboardManager cm = (ClipboardManager)
                             getSystemService(Context.CLIPBOARD_SERVICE);
                     if (cm != null) {
-                        cm.setPrimaryClip(ClipData.newPlainText("Japan Winter Guide", value));
+                        cm.setPrimaryClip(ClipData.newPlainText("Kawan E9", value));
                     }
                 }
             });
@@ -330,9 +342,18 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void saveFile(String name, String mime, String base64) {
             try {
+                String safeMime = mime == null ? "" : mime.toLowerCase();
+                if (!("application/json".equals(safeMime) || "text/calendar".equals(safeMime)
+                        || "text/plain".equals(safeMime) || "text/csv".equals(safeMime))) {
+                    toast("Jenis berkas ekspor tidak diizinkan");
+                    return;
+                }
                 byte[] bytes = Base64.decode(base64 == null ? "" : base64, Base64.DEFAULT);
-                saveToDownloads(name == null ? "export" : name,
-                        mime == null ? "application/octet-stream" : mime, bytes);
+                if (bytes.length > 10 * 1024 * 1024) {
+                    toast("Berkas ekspor terlalu besar");
+                    return;
+                }
+                saveToDownloads(name == null ? "kawan-e9-export" : name, safeMime, bytes);
             } catch (Exception e) {
                 toast("Gagal menyimpan file: " + e.getMessage());
             }
