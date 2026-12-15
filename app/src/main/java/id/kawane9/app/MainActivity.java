@@ -14,7 +14,8 @@ import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 
 /**
- * Kawan E9 v1.5 — kembali ke index backup pengguna apa adanya.
+ * Kawan E9 v1.6 — index backup pengguna diperkuat tanpa mengubah desain:
+ * Tailwind/Lucide lokal (tanpa CDN), WebView hardware-accelerated, bridge dibatasi.
  * WebView membungkus assets/index.html (salinan persis index backup),
  * widget darurat 2x3/2x2 tetap native.
  */
@@ -33,13 +34,18 @@ public class MainActivity extends Activity {
         s.setCacheMode(WebSettings.LOAD_DEFAULT);
         s.setAllowFileAccess(true);
         s.setAllowContentAccess(false);
+        s.setAllowFileAccessFromFileURLs(false);
+        s.setAllowUniversalAccessFromFileURLs(false);
+        s.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
+        s.setSafeBrowsingEnabled(true);
+        web.setLayerType(android.view.View.LAYER_TYPE_HARDWARE, null);
         s.setMediaPlaybackRequiresUserGesture(false);
-        s.setUserAgentString(s.getUserAgentString() + " KawanE9App/1.5");
+        s.setUserAgentString(s.getUserAgentString() + " KawanE9App/1.6");
         web.setWebChromeClient(new WebChromeClient() {
             @Override
             public void onGeolocationPermissionsShowPrompt(String origin,
                     GeolocationPermissions.Callback callback) {
-                callback.invoke(origin, true, false);
+                callback.invoke(origin, origin != null && origin.startsWith("file://"), false);
             }
         });
         web.setWebViewClient(new WebViewClient() {

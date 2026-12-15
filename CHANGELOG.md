@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.6 — 15 Desember 2026
+- Diperkuat tanpa mengubah wajah/desain index backup pemilik: Tailwind
+  Play CDN dan Lucide unpkg diganti aset lokal setara
+  (tailwind.min.css + lucide.min.js 0.469.0), satu utility yang kurang
+  (bg-slate-950/88) ditambahkan ke CSS lokal; markup lain tidak diubah
+- Cache service worker naik ke v6, aset lokal ikut ter-cache (offline)
+- WebView APK: hardware acceleration, mixed content dilarang, akses
+  file/universal dari file URL dimatikan, safe browsing aktif,
+  geolokasi hanya untuk origin file; widget darurat 2x3/2x2 dan
+  targetSdk 35 tetap
+
 ## 1.5 — 15 Desember 2026
 - Kembali ke index backup pemilik apa adanya (desain/markup tidak diubah);
   APK WebView membungkus index tersebut, widget darurat 2x3/2x2 tetap,
