@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4 — 15 Desember 2026
+- Desain lama kembali ke layar native: latar gradasi langit biru dengan
+  matahari kuning dan awan (digambar statis, tanpa animasi/blur berat),
+  hero biru tua dengan badge kuning 고용·쉼터·모스크 dan judul besar,
+  kartu kaca semi-transparan sudut besar, tombol darurat/filter/search
+  bergaya lama, navigasi bawah kaca melayang
+- Tetap native penuh tanpa WebView dan tetap kencang: tidak ada canvas
+  60fps, tidak ada backdrop-blur; semua fitur v1.3 dipertahankan
+  (5 tab, data online + cache offline, widget darurat 2x3/2x2)
+
 ## 1.3 — 15 Desember 2026
 - SATU tampilan native: navigasi bawah Tempat, Gaji, Kamus, Zona,
   Dokumen. Tidak ada lagi dua tampilan / "Mode Web Lengkap"

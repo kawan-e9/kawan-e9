@@ -7,7 +7,12 @@ import android.content.ClipboardManager;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.graphics.Canvas;
 import android.graphics.Color;
+import android.graphics.LinearGradient;
+import android.graphics.Paint;
+import android.graphics.RadialGradient;
+import android.graphics.Shader;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
@@ -53,7 +58,7 @@ import java.util.List;
 import java.util.Locale;
 
 /**
- * Kawan E9 v1.3 — SATU pengalaman native, WebView pensiun.
+ * Kawan E9 v1.4 — desain lama (langit/kaca/kuning) kembali, tetap native.
  *
  * Satu navigasi bawah: Tempat (125 direktori + status loket/libur +
  * darurat), Gaji (pesangon, lembur, kurs KRW→IDR), Kamus (frasa Korea
@@ -102,6 +107,9 @@ public class MainActivity extends Activity {
     private static final String[] TAB_LABELS =
             {"Tempat", "Gaji", "Kamus", "Zona", "Dokumen"};
     private TextToSpeech tts;
+    private static float fontScale = 1f;
+    private static boolean glassOn = true;
+    private static boolean contrastOn = false;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -134,10 +142,68 @@ public class MainActivity extends Activity {
         return d;
     }
 
+    /** Kartu kaca lama: putih semi-transparan + tepi terang, tanpa blur. */
+    private GradientDrawable glass(int radiusDp) {
+        GradientDrawable d = new GradientDrawable(
+                GradientDrawable.Orientation.TL_BR,
+                glassOn ? new int[]{Color.argb(165,255,255,255), Color.argb(105,224,242,254)} : new int[]{Color.WHITE, Color.parseColor("#EFF6FF")});
+        d.setCornerRadius(dp(radiusDp));
+        d.setStroke(dp(1), Color.argb(190, 255, 255, 255));
+        return d;
+    }
+
+    private GradientDrawable gradient(int[] colors, int radiusDp) {
+        GradientDrawable d = new GradientDrawable(
+                GradientDrawable.Orientation.TL_BR, colors);
+        d.setCornerRadius(dp(radiusDp));
+        return d;
+    }
+
+    /** Latar langit lama digambar sekali (statis): gradasi biru, matahari
+     *  kuning kanan atas, awan putih lembut. Bukan canvas animasi. */
+    private final class SkyView extends View {
+        private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
+        SkyView(Context c) { super(c); }
+        @Override protected void onDraw(Canvas cv) {
+            int w = getWidth(), h = getHeight();
+            paint.setShader(new LinearGradient(0, 0, w, h,
+                    new int[]{Color.parseColor("#7DD3FC"),
+                            Color.parseColor("#BAE6FD"),
+                            Color.parseColor("#E0F2FE"),
+                            Color.parseColor("#FEF9C3")},
+                    new float[]{0f, 0.38f, 0.72f, 1f}, Shader.TileMode.CLAMP));
+            cv.drawRect(0, 0, w, h, paint);
+            // matahari
+            float sx = w * 0.86f, sy = h * 0.10f, sr = dp(52);
+            paint.setShader(new RadialGradient(sx, sy, sr * 1.9f,
+                    new int[]{Color.argb(235, 253, 224, 71),
+                            Color.argb(120, 253, 224, 71),
+                            Color.argb(0, 253, 224, 71)},
+                    null, Shader.TileMode.CLAMP));
+            cv.drawCircle(sx, sy, sr * 1.9f, paint);
+            paint.setShader(null);
+            paint.setColor(Color.parseColor("#FDE047"));
+            cv.drawCircle(sx, sy, sr * 0.62f, paint);
+            // awan
+            paint.setColor(Color.argb(150, 255, 255, 255));
+            cloud(cv, w * 0.16f, h * 0.07f, dp(30));
+            cloud(cv, w * 0.62f, h * 0.20f, dp(22));
+            cloud(cv, w * 0.10f, h * 0.86f, dp(26));
+            cloud(cv, w * 0.88f, h * 0.78f, dp(20));
+        }
+        private void cloud(Canvas cv, float x, float y, float r) {
+            cv.drawCircle(x, y, r, paint);
+            cv.drawCircle(x + r * 0.9f, y + r * 0.15f, r * 0.75f, paint);
+            cv.drawCircle(x - r * 0.9f, y + r * 0.2f, r * 0.65f, paint);
+            cv.drawRoundRect(x - r * 1.4f, y, x + r * 1.6f, y + r * 0.75f,
+                    r * 0.4f, r * 0.4f, paint);
+        }
+    }
+
     private TextView text(String s, float sp, int color, boolean bold) {
         TextView t = new TextView(this);
         t.setText(s);
-        t.setTextSize(sp);
+        t.setTextSize(sp * fontScale);
         t.setTextColor(color);
         if (bold) t.setTypeface(Typeface.DEFAULT_BOLD);
         return t;
@@ -149,7 +215,7 @@ public class MainActivity extends Activity {
         b.setAllCaps(false);
         b.setTextSize(13);
         b.setTextColor(active ? Color.WHITE : INK);
-        b.setBackground(rounded(active ? INK : Color.WHITE, 18));
+        b.setBackground(active ? gradient(new int[]{Color.parseColor("#0F2A52"),Color.parseColor("#1D4ED8")}, 20) : glass(20));
         b.setPadding(dp(14), dp(6), dp(14), dp(6));
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -162,8 +228,8 @@ public class MainActivity extends Activity {
     private LinearLayout card() {
         LinearLayout c = new LinearLayout(this);
         c.setOrientation(LinearLayout.VERTICAL);
-        c.setBackground(rounded(Color.WHITE, 18));
-        c.setPadding(dp(14), dp(12), dp(14), dp(12));
+        c.setBackground(glass(24));
+        c.setPadding(dp(16), dp(14), dp(16), dp(14));
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         lp.setMargins(0, 0, 0, dp(10));
@@ -177,7 +243,7 @@ public class MainActivity extends Activity {
         e.setText(preset);
         e.setSingleLine(true);
         e.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_FLAG_DECIMAL);
-        e.setBackground(rounded(Color.parseColor("#F1F5F9"), 12));
+        e.setBackground(glass(16));
         e.setPadding(dp(12), dp(10), dp(12), dp(10));
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -202,21 +268,46 @@ public class MainActivity extends Activity {
     // ---------------------------------------------------------------- UI
 
     private View buildUi() {
+        FrameLayout frame = new FrameLayout(this);
+        frame.addView(new SkyView(this), new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT));
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
-        root.setBackgroundColor(BG);
         root.setOnApplyWindowInsetsListener((v, insets) -> {
             v.setPadding(0, insets.getSystemWindowInsetTop(), 0,
                     insets.getSystemWindowInsetBottom());
             return insets;
         });
 
+        // Hero lama: kartu biru tua kaca, badge kuning, judul besar putih
         LinearLayout header = new LinearLayout(this);
         header.setOrientation(LinearLayout.VERTICAL);
-        header.setPadding(dp(16), dp(12), dp(16), dp(4));
-        header.addView(text("Kawan E9", 26, INK, true));
-        header.addView(text("Solusi di Setiap Situasi · 고용 · 쉼터 · 모스크",
-                13, MUTED, false));
+        header.setBackground(gradient(new int[]{
+                Color.argb(235, 7, 27, 58), Color.argb(220, 17, 52, 110),
+                Color.argb(225, 12, 74, 110)}, 28));
+        header.setPadding(dp(18), dp(14), dp(18), dp(16));
+        LinearLayout.LayoutParams hlp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT);
+        hlp.setMargins(dp(14), dp(10), dp(14), dp(8));
+        header.setLayoutParams(hlp);
+        TextView badge = text("◎  고용 · 쉼터 · 모스크", 12,
+                Color.parseColor("#713F12"), true);
+        badge.setBackground(rounded(Color.parseColor("#FACC15"), 16));
+        badge.setPadding(dp(12), dp(5), dp(12), dp(5));
+        LinearLayout.LayoutParams blp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT);
+        badge.setLayoutParams(blp);
+        header.addView(badge);
+        TextView title = text("Kawan E9 : Solusi di\nSetiap Situasi", 27,
+                Color.WHITE, true);
+        title.setPadding(0, dp(8), 0, dp(2));
+        header.addView(title);
+        header.addView(text("Referensi kontak darurat, Nodongbu, shelter & "
+                + "masjid di Korea Selatan · 100% gratis & non-komersial",
+                12, Color.argb(220, 224, 242, 254), false));
         root.addView(header);
 
         content = new FrameLayout(this);
@@ -225,12 +316,20 @@ public class MainActivity extends Activity {
 
         navBar = new LinearLayout(this);
         navBar.setOrientation(LinearLayout.HORIZONTAL);
-        navBar.setBackgroundColor(Color.WHITE);
-        navBar.setPadding(dp(8), dp(6), dp(8), dp(8));
+        navBar.setBackground(glass(28));
+        navBar.setPadding(dp(8), dp(6), dp(8), dp(6));
+        LinearLayout.LayoutParams nlp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT);
+        nlp.setMargins(dp(12), dp(4), dp(12), dp(10));
+        navBar.setLayoutParams(nlp);
         root.addView(navBar);
         rebuildNav();
         showTab(0);
-        return root;
+        frame.addView(root, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT));
+        return frame;
     }
 
     private void rebuildNav() {
@@ -240,11 +339,12 @@ public class MainActivity extends Activity {
             Button b = new Button(this);
             b.setText(TAB_LABELS[i]);
             b.setAllCaps(false);
-            b.setTextSize(13);
+            b.setTextSize(12);
+            b.setSingleLine(true);
             b.setTypeface(tab == currentTab
                     ? Typeface.DEFAULT_BOLD : Typeface.DEFAULT);
             b.setTextColor(tab == currentTab ? Color.WHITE : MUTED);
-            b.setBackground(rounded(tab == currentTab ? INK : Color.WHITE, 16));
+            b.setBackground(tab == currentTab ? gradient(new int[]{Color.parseColor("#0F2A52"),Color.parseColor("#1D4ED8")}, 20) : rounded(Color.TRANSPARENT, 20));
             b.setPadding(dp(4), dp(8), dp(4), dp(8));
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0,
                     ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
@@ -288,11 +388,80 @@ public class MainActivity extends Activity {
         page.setOrientation(LinearLayout.VERTICAL);
         page.setPadding(dp(16), dp(4), dp(16), dp(8));
 
+        // Tombol lama di hero: Kaca / Full Screen / A+ / Kontras / Bagikan
+        HorizontalScrollView actScroll = new HorizontalScrollView(this);
+        actScroll.setHorizontalScrollBarEnabled(false);
+        LinearLayout actions = new LinearLayout(this);
+        actions.setOrientation(LinearLayout.HORIZONTAL);
+        actions.addView(chip("✦ Kaca", glassOn, v -> { glassOn = !glassOn; showTab(currentTab); }));
+        actions.addView(chip("⛶ Full Screen", false, v -> toggleFullscreen()));
+        actions.addView(chip("T A+", fontScale > 1f, v -> {
+            fontScale = fontScale > 1f ? 1f : 1.18f; showTab(currentTab); }));
+        actions.addView(chip("◐ Kontras", contrastOn, v -> {
+            contrastOn = !contrastOn; glassOn = !contrastOn; showTab(currentTab); }));
+        Button share = chip("↗ Bagikan", true, v -> shareApp());
+        actions.addView(share);
+        actScroll.addView(actions);
+        page.addView(actScroll);
+
+        // Kartu cakupan lama
+        LinearLayout cov = card();
+        cov.addView(text("Cakupan Direktori Mandiri", 11, MUTED, true));
+        cov.addView(text("62 Nodongbu · 18 Shelter · 45 Masjid", 17, INK, true));
+        int marked = 0;
+        SharedPreferences mp = getSharedPreferences("kawan", MODE_PRIVATE);
+        for (Place pl : all) if (mp.getBoolean("mark_" + pl.id, false)) marked++;
+        TextView ditandai = text("Ditandai: " + marked + "/62", 13,
+                Color.parseColor("#713F12"), true);
+        ditandai.setBackground(rounded(Color.parseColor("#FDE68A"), 14));
+        ditandai.setPadding(dp(12), dp(6), dp(12), dp(6));
+        LinearLayout.LayoutParams dlp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        dlp.setMargins(0, dp(8), 0, 0); ditandai.setLayoutParams(dlp);
+        cov.addView(ditandai);
+        cov.addView(text("Ketuk tempat lalu pilih Tandai untuk menandainya.", 11, MUTED, false));
+        page.addView(cov);
+
+        // Geser Kartu Sorotan (geser horizontal, 4 kartu)
+        page.addView(text("↔ Geser Kartu Sorotan", 13, INK, true));
+        HorizontalScrollView sorScroll = new HorizontalScrollView(this);
+        sorScroll.setHorizontalScrollBarEnabled(false);
+        LinearLayout sor = new LinearLayout(this);
+        sor.setOrientation(LinearLayout.HORIZONTAL);
+        String[][] sorotan = {
+            {"LOKET NODONGBU", "Jam loket & libur terdekat", "0"},
+            {"REFERENSI WILAYAH · 5 ZONA", "Referensi 5 Zona & Dokumen", "3"},
+            {"GAJI & PESANGON", "Kalkulator pesangon, lembur, kurs", "1"},
+            {"KAMUS KOREA", "Frasa praktis dengan suara", "2"}};
+        for (String[] so : sorotan) {
+            LinearLayout sc = new LinearLayout(this);
+            sc.setOrientation(LinearLayout.VERTICAL);
+            sc.setBackground(gradient(new int[]{Color.argb(235,10,25,55),
+                    Color.argb(225,30,64,175)}, 24));
+            sc.setPadding(dp(16), dp(14), dp(16), dp(14));
+            LinearLayout.LayoutParams slp2 = new LinearLayout.LayoutParams(dp(240),
+                    ViewGroup.LayoutParams.WRAP_CONTENT);
+            slp2.setMargins(0, dp(6), dp(10), dp(10)); sc.setLayoutParams(slp2);
+            sc.addView(text(so[0], 10, Color.parseColor("#FDE047"), true));
+            sc.addView(text(so[1], 16, Color.WHITE, true));
+            final int target = Integer.parseInt(so[2]);
+            sc.setOnClickListener(v -> showTab(target));
+            sor.addView(sc);
+        }
+        sorScroll.addView(sor);
+        page.addView(sorScroll);
+
         loketView = text("", 13, INK, true);
-        loketView.setBackground(rounded(Color.WHITE, 14));
+        loketView.setBackground(glass(20));
         loketView.setPadding(dp(12), dp(10), dp(12), dp(10));
         page.addView(loketView);
         refreshLoket();
+        LinearLayout loketActions = new LinearLayout(this);
+        loketActions.setOrientation(LinearLayout.HORIZONTAL);
+        loketActions.addView(chip("⧉ Salin", true, v -> copy(loketView.getText().toString())));
+        loketActions.addView(chip("Mode APK · Native", false, v ->
+                toast("Sudah mode aplikasi native, tanpa WebView")));
+        page.addView(loketActions);
 
         statusView = text(all.isEmpty() ? "Memuat data…"
                 : all.size() + " tempat", 12, MUTED, false);
@@ -310,7 +479,7 @@ public class MainActivity extends Activity {
         search.setHint("Cari kota, kantor, masjid, alamat…");
         search.setText(query);
         search.setSingleLine(true);
-        search.setBackground(rounded(Color.WHITE, 18));
+        search.setBackground(glass(22));
         search.setPadding(dp(14), dp(10), dp(14), dp(10));
         LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -376,7 +545,7 @@ public class MainActivity extends Activity {
         else status = "⚪ Di Luar Jam Loket";
         String clock = String.format(Locale.ROOT, "%02d:%02d KST",
                 now.getHour(), now.getMinute());
-        loketView.setText(status + " · " + clock
+        loketView.setText(clock + "\n" + status
                 + "\nJam loket Sen–Jum 09.00–18.00 (istirahat 12.00–13.00)"
                 + (nextHol != null ? "\nLibur terdekat: " + nextHol
                         : "\nData libur perlu diperbarui"));
@@ -389,7 +558,7 @@ public class MainActivity extends Activity {
         b.setTextSize(13);
         b.setTypeface(Typeface.DEFAULT_BOLD);
         b.setTextColor(Color.WHITE);
-        b.setBackground(rounded(RED, 18));
+        b.setBackground(gradient(new int[]{Color.parseColor("#DC2626"),Color.parseColor("#991B1B")}, 22));
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0,
                 ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
         lp.setMargins(0, 0, dp(8), 0);
@@ -583,7 +752,7 @@ public class MainActivity extends Activity {
         EditText search = new EditText(this);
         search.setHint("Cari frasa: mesin, lembur, gaji, terluka…");
         search.setSingleLine(true);
-        search.setBackground(rounded(Color.WHITE, 18));
+        search.setBackground(glass(22));
         search.setPadding(dp(14), dp(10), dp(14), dp(10));
         LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -689,7 +858,7 @@ public class MainActivity extends Activity {
         ArrayAdapter<String> ad = new ArrayAdapter<>(this,
                 android.R.layout.simple_spinner_dropdown_item, items);
         sp.setAdapter(ad);
-        sp.setBackground(rounded(Color.parseColor("#F1F5F9"), 12));
+        sp.setBackground(glass(16));
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         lp.setMargins(0, dp(4), 0, dp(8));
@@ -835,7 +1004,7 @@ public class MainActivity extends Activity {
         EditText moveDate = new EditText(this);
         moveDate.setText(LocalDate.now(SEOUL).toString());
         moveDate.setSingleLine(true);
-        moveDate.setBackground(rounded(Color.parseColor("#F1F5F9"), 12));
+        moveDate.setBackground(glass(16));
         moveDate.setPadding(dp(12), dp(10), dp(12), dp(10));
         move.addView(moveDate);
         TextView moveResult = text("", 14, INK, false);
@@ -956,7 +1125,7 @@ public class MainActivity extends Activity {
                         (HttpURLConnection) new URL(DATA_URL).openConnection();
                 conn.setConnectTimeout(8000);
                 conn.setReadTimeout(8000);
-                conn.setRequestProperty("User-Agent", "KawanE9App/1.3");
+                conn.setRequestProperty("User-Agent", "KawanE9App/1.4");
                 if (conn.getResponseCode() == 200) {
                     try (InputStream in = conn.getInputStream()) {
                         json = readAll(in);
@@ -1016,7 +1185,7 @@ public class MainActivity extends Activity {
             } else {
                 card = new LinearLayout(MainActivity.this);
                 card.setOrientation(LinearLayout.VERTICAL);
-                card.setBackground(rounded(Color.WHITE, 18));
+                card.setBackground(glass(24));
                 card.setPadding(dp(14), dp(12), dp(14), dp(12));
                 title = text("", 15, INK, true);
                 sub = text("", 12, ACCENT, true);
@@ -1043,18 +1212,51 @@ public class MainActivity extends Activity {
         if (!p.altPhone.isEmpty()) msg.append("\n☎ ").append(p.altPhone);
         if (!p.note.isEmpty()) msg.append("\n\n").append(p.note);
 
-        AlertDialog.Builder b = new AlertDialog.Builder(this)
+        java.util.List<String> acts = new ArrayList<>();
+        if (!p.phone.isEmpty()) acts.add("☎ Telepon " + p.phone);
+        acts.add("KakaoMap");
+        acts.add("Salin Alamat");
+        boolean marked = getSharedPreferences("kawan", MODE_PRIVATE)
+                .getBoolean("mark_" + p.id, false);
+        acts.add(marked ? "☆ Hapus Tanda" : "★ Tandai");
+        new AlertDialog.Builder(this)
                 .setTitle(p.name)
                 .setMessage(msg.toString())
+                .setItems(acts.toArray(new String[0]), (d, which) -> {
+                    String a = acts.get(which);
+                    if (a.startsWith("☎")) dial(p.phone);
+                    else if (a.equals("KakaoMap")) openUrl(
+                            "https://map.kakao.com/link/search/" + Uri.encode(p.addr));
+                    else if (a.equals("Salin Alamat")) copy(p.addr);
+                    else {
+                        getSharedPreferences("kawan", MODE_PRIVATE).edit()
+                                .putBoolean("mark_" + p.id, !marked).apply();
+                        toast(marked ? "Tanda dihapus" : "Ditandai");
+                        if (currentTab == 0) showTab(0);
+                    }
+                })
                 .setNegativeButton("Tutup", null)
-                .setNeutralButton("KakaoMap", (d, w) -> openUrl(
-                        "https://map.kakao.com/link/search/" + Uri.encode(p.addr)));
-        if (!p.phone.isEmpty()) {
-            b.setPositiveButton("Telepon " + p.phone, (d, w) -> dial(p.phone));
-        } else {
-            b.setPositiveButton("Salin Alamat", (d, w) -> copy(p.addr));
-        }
-        b.show();
+                .show();
+    }
+
+    private void toggleFullscreen() {
+        View decor = getWindow().getDecorView();
+        int vis = decor.getSystemUiVisibility();
+        boolean immersive = (vis & View.SYSTEM_UI_FLAG_FULLSCREEN) != 0;
+        decor.setSystemUiVisibility(immersive ? View.SYSTEM_UI_FLAG_VISIBLE
+                : View.SYSTEM_UI_FLAG_FULLSCREEN
+                | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
+                | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY);
+        toast(immersive ? "Full Screen mati" : "Full Screen aktif");
+    }
+
+    private void shareApp() {
+        Intent i = new Intent(Intent.ACTION_SEND);
+        i.setType("text/plain");
+        i.putExtra(Intent.EXTRA_TEXT, "Kawan E9 : Solusi di Setiap Situasi — "
+                + "62 Nodongbu, 18 shelter, 45 masjid di Korea Selatan. "
+                + "https://kawan-e9.github.io/kawan-e9/");
+        startActivity(Intent.createChooser(i, "Bagikan Kawan E9"));
     }
 
     private void dial(String number) {
