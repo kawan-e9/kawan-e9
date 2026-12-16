@@ -1,7 +1,7 @@
 // kawan-e9 service worker
 // HTML & API: network-first (selalu segar, cache hanya cadangan offline).
 // Aset statis same-origin: cache-first. Cross-origin tidak di-cache.
-const CACHE_NAME = 'kawan-e9-cache-v6';
+const CACHE_NAME = 'kawan-e9-cache-v7';
 const ASSETS = [
   './',
   './index.html',

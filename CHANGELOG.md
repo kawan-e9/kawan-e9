@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.7 — 16 Desember 2026
+- Animasi cuaca diperhalus subtil gaya iPhone (seperti Bus Radar v3.22):
+  di dalam kartu hero gradasi kini tembus pandang di atas kartu asli
+  (tidak lagi menimpa desain), matahari/bulan kecil redup, awan tipis
+  alpha 0,12–0,16, hujan 34 rintik kecil (garis 1px, alpha 0,38),
+  salju/bintang lebih sedikit dan halus, lapisan peredup menjaga teks
+  terbaca; cuaca latar juga diredupkan (orb 86→54px, partikel separuh)
+- Padding atas kartu teratas ditambah (min 40px, mengikuti
+  safe-area-inset-top) agar tidak kena punch hole kamera/status bar
+- Wajah/desain/index asli tidak diganti: hanya blok animasi cuaca dan
+  satu baris padding header yang berubah; cache service worker v7
+- Ditandatangani kunci tetap yang sama dengan v1.5/v1.6, bisa ditimpa
+  langsung tanpa uninstall
+
 ## 1.6 — 15 Desember 2026
 - Diperkuat tanpa mengubah wajah/desain index backup pemilik: Tailwind
   Play CDN dan Lucide unpkg diganti aset lokal setara
