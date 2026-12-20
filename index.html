@@ -1103,7 +1103,12 @@
           <span id="mosqueActiveFilterText" class="font-bold text-amber-950 truncate">Filter aktif</span>
           <button id="btnResetMosqueFilter" type="button" class="motion-120 shrink-0 px-2.5 py-1 rounded-lg bg-slate-900 text-white text-[11px] font-extrabold cursor-pointer">Reset Filter</button>
         </div>
-        <div id="mosquesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs"></div>
+                <div id="mosquesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs"></div>
+        <div class="pt-4">
+          <h3 class="text-sm sm:text-base font-extrabold text-slate-900">Gereja Indonesia &amp; Agama Lain</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Komunitas publik Kristen dan Katolik Indonesia, Hindu, Buddha, dan Konghucu. Nama dan alamat saja, tanpa nomor telepon.</p>
+          <div id="worshipOthersGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs mt-3"></div>
+        </div>
       </section>
     </div>
 
@@ -2573,7 +2578,27 @@
       return Array.from(set);
     }
 
+
+    const WORSHIP_OTHERS = [{"category": "Kristen Indonesia", "city": "Seoul", "name": "GBI Seoul (Gereja Bethel Indonesia)", "addr": "서울특별시 마포구 숭문6길 22"}, {"category": "Kristen Indonesia", "city": "Seoul", "name": "GPdI Hati Elok Seoul", "addr": "서울특별시 금천구 가산동 146-37"}, {"category": "Kristen Indonesia", "city": "Seoul", "name": "IFGF Korea (GISI Korea)", "addr": "서울특별시 구로구 구로5동 1267"}, {"category": "Kristen Indonesia", "city": "Seoul", "name": "Oryun Church — Ibadah Bahasa Indonesia", "addr": "서울특별시 강동구 강동대로 235"}, {"category": "Kristen Indonesia", "city": "Seoul", "name": "Yoido Full Gospel Church — Ibadah Bahasa Indonesia", "addr": "서울특별시 영등포구 국회대로76길 15"}, {"category": "Kristen Indonesia", "city": "Gyeonggi · Ansan", "name": "AIC Ansan (Antioch Indonesia Community)", "addr": "경기도 안산시 상록구 예술대학로 213-1"}, {"category": "Kristen Indonesia", "city": "Gyeonggi · Ansan", "name": "Onnuri NFC — Ibadah Indonesia Ansan", "addr": "경기도 안산시 단원구 원곡동 61"}, {"category": "Kristen Indonesia", "city": "Incheon", "name": "AIC Incheon (Antioch Indonesia Community)", "addr": "인천광역시"}, {"category": "Kristen Indonesia", "city": "Gyeonggi · Suwon", "name": "AIC Suwon (Antioch Indonesia Community)", "addr": "경기도 수원시 팔달구"}, {"category": "Kristen Indonesia", "city": "Gyeonggi · Pyeongtaek", "name": "AIC Pyeongtaek (Antioch Indonesia Community)", "addr": "경기도 평택시"}, {"category": "Kristen Indonesia", "city": "Daegu", "name": "GBI KIM Daegu", "addr": "대구광역시 달서구 새방로 61"}, {"category": "Kristen Indonesia", "city": "Busan", "name": "SIS Busan (Sooyoungro Indonesia Service)", "addr": "부산광역시 해운대구 해운대로 402 수영로교회 비전센터 9층"}, {"category": "Katolik Indonesia", "city": "Seoul", "name": "Komunitas Katolik Indonesia Seoul (Pastoral Center for Labor)", "addr": "서울특별시 성북구 보문로 95 노동사목회관"}, {"category": "Hindu", "city": "Seoul", "name": "Sri Radha Shyamasundar Mandir (ISKCON Seoul)", "addr": "서울특별시 용산구 용산동2가 44-8"}, {"category": "Hindu", "city": "Gyeonggi · Pocheon", "name": "Sri Sri Radha Krishna Temple", "addr": "경기도 포천시 소흘읍 아랫용상2길 17-19"}, {"category": "Buddha", "city": "Seoul", "name": "Jogyesa Temple", "addr": "서울특별시 종로구 우정국로 55"}, {"category": "Buddha", "city": "Seoul", "name": "Bongeunsa Temple", "addr": "서울특별시 강남구 봉은사로 531"}, {"category": "Konghucu", "city": "Seoul", "name": "Seonggyungwan Munmyo (Kuil Konfusius)", "addr": "서울특별시 종로구 성균관로 25-1"}];
+    function renderWorshipOthers() {
+      const grid=document.getElementById("worshipOthersGrid"); if(!grid) return;
+      grid.innerHTML=WORSHIP_OTHERS.map(m=>{ const enc=encodeURIComponent(m.addr); return `
+          <div class="liquid-subglass motion-120 rounded-[24px] p-3.5 flex flex-col justify-between gap-2.5">
+            <div>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-teal-100 text-teal-900">${m.category} · ${m.city}</span>
+              <div class="font-extrabold text-sm text-slate-900 mt-1.5">${m.name}</div>
+              <div class="text-xs text-slate-700 font-semibold mt-0.5 select-all">${m.addr}</div>
+            </div>
+            <div class="grid grid-cols-3 gap-1.5 pt-1">
+              <a href="https://map.kakao.com/link/search/${enc}" target="_blank" rel="noopener noreferrer" class="kakao-btn tactile-press motion-120 py-2 px-1.5 rounded-[18px] text-[11px] font-black text-center">KakaoMap</a>
+              <a href="https://m.map.naver.com/search2/search.naver?query=${enc}" target="_blank" rel="noopener noreferrer" class="naver-btn tactile-press motion-120 py-2 px-1.5 rounded-[18px] text-[11px] font-bold text-center">Naver Map</a>
+              <button type="button" data-action="copy-text" data-copy="${m.name} - ${m.addr}" class="motion-120 py-2 px-1.5 rounded-[18px] text-[11px] font-bold bg-slate-900 text-white cursor-pointer">Salin</button>
+            </div>
+          </div>`; }).join("");
+    }
+
     function renderMosques() {
+      renderWorshipOthers();
       const totalMosques = MOSQUES.length;
       const scBadge = document.getElementById("showcaseMosqueBadge");
       const scSub = document.getElementById("showcaseMosqueSub");
