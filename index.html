@@ -839,8 +839,8 @@
       <div id="regionMatcherOutput" class="grid grid-cols-1 md:grid-cols-3 gap-2.5"></div>
     </section>
 
-    <!-- 8 Main Navigation Tabs (Compact Horizontal Strip on Mobile, Grid on Desktop) -->
-    <nav aria-label="Menu Utama" class="flex overflow-x-auto flex-nowrap lg:grid lg:grid-cols-8 gap-1.5 pb-1 lg:pb-0" style="scrollbar-width:none;">
+    <!-- 9 Main Navigation Tabs (Compact Horizontal Strip on Mobile, Grid on Desktop) -->
+    <nav aria-label="Menu Utama" class="flex overflow-x-auto flex-nowrap lg:grid lg:grid-cols-9 gap-1.5 pb-1 lg:pb-0" style="scrollbar-width:none;">
       <button type="button" data-main-tab="TAB_DIREKTORI" class="main-nav-tab motion-120 tab-pill-active shrink-0 lg:shrink px-3 py-2 lg:p-2.5 squircle-sm text-[11px] lg:text-xs font-extrabold flex items-center lg:flex-col justify-center gap-1.5 lg:gap-1 text-center cursor-pointer whitespace-nowrap">
         <i data-lucide="building-2" class="w-3.5 h-3.5 lg:w-4 lg:h-4"></i>
         <span>Alamat Nodongbu</span>
@@ -855,6 +855,11 @@
         <i data-lucide="moon-star" class="w-3.5 h-3.5 lg:w-4 lg:h-4 text-teal-600"></i>
         <span>Alamat Masjid</span>
         <span class="hidden lg:inline text-[10px] font-medium opacity-75">모스크</span>
+      </button>
+      <button type="button" data-main-tab="TAB_GEREJA" class="main-nav-tab motion-120 tab-pill-inactive shrink-0 lg:shrink px-3 py-2 lg:p-2.5 squircle-sm text-[11px] lg:text-xs font-bold flex items-center lg:flex-col justify-center gap-1.5 lg:gap-1 text-center cursor-pointer whitespace-nowrap">
+        <i data-lucide="church" class="w-3.5 h-3.5 lg:w-4 lg:h-4 text-amber-700"></i>
+        <span>Gereja &amp; Agama Lain</span>
+        <span class="hidden lg:inline text-[10px] font-medium opacity-75">교회·종교</span>
       </button>
       <button type="button" data-main-tab="TAB_KALKULATOR" class="main-nav-tab motion-120 tab-pill-inactive shrink-0 lg:shrink px-3 py-2 lg:p-2.5 squircle-sm text-[11px] lg:text-xs font-bold flex items-center lg:flex-col justify-center gap-1.5 lg:gap-1 text-center cursor-pointer whitespace-nowrap">
         <i data-lucide="timer" class="w-3.5 h-3.5 lg:w-4 lg:h-4 text-blue-600"></i>
@@ -1104,6 +1109,38 @@
           <button id="btnResetMosqueFilter" type="button" class="motion-120 shrink-0 px-2.5 py-1 rounded-lg bg-slate-900 text-white text-[11px] font-extrabold cursor-pointer">Reset Filter</button>
         </div>
         <div id="mosquesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs"></div>
+      </section>
+    </div>
+
+    <!-- TAB: GEREJA INDONESIA & AGAMA LAIN (18 KOMUNITAS) -->
+    <div id="view_TAB_GEREJA" class="tab-panel-enter hidden space-y-4">
+      <section class="liquid-glass squircle p-4 sm:p-5 space-y-4">
+        <div class="pb-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-amber-100 text-amber-900">
+              <i data-lucide="church" class="w-3.5 h-3.5"></i>
+              <span>교회 · SELURUH KOREA</span>
+            </span>
+            <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mt-1">Gereja Indonesia &amp; Agama Lain di Korea Selatan</h2>
+            <p class="text-xs text-slate-600 mt-0.5">Komunitas Kristen &amp; Katolik Indonesia, Hindu, Buddha, dan Konghucu. Nama dan alamat saja, lengkap dengan KakaoMap &amp; Naver Map. Periksa peta sebelum berangkat, alamat bisa berubah.</p>
+          </div>
+          <span id="gerejaSummary" class="text-xs font-extrabold text-amber-900 bg-amber-50/90 px-3 py-1.5 rounded-[18px] shrink-0">18 Komunitas</span>
+        </div>
+        <div class="relative">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3"></i>
+          <input id="gerejaSearchInput" aria-label="Cari gereja dan agama lain" type="text" placeholder="Cari kota, nama, atau agama (Seoul, Ansan, GBI, Katolik, Hindu, Buddha)..." class="w-full pl-10 pr-16 py-2.5 text-sm rounded-[18px] bg-white/30 focus:outline-none focus:ring-2 focus:ring-blue-500/60">
+          <button id="btnClearGerejaSearch" type="button" class="hidden absolute right-2.5 top-2 text-xs font-bold px-2 py-1 rounded-lg bg-slate-200 text-slate-700 hover:bg-slate-300 cursor-pointer">Hapus</button>
+        </div>
+        <div class="flex items-center gap-1.5 overflow-x-auto flex-nowrap sm:flex-wrap pb-1 sm:pb-0 text-xs" style="scrollbar-width:none;">
+          <span class="text-[11px] font-extrabold text-slate-700 mr-1 py-1.5 shrink-0">Agama:</span>
+          <button type="button" data-gereja-cat="" class="gereja-cat-btn motion-120 shrink-0 px-2.5 py-1 rounded-full font-bold bg-amber-700 text-white cursor-pointer">Semua</button>
+          <button type="button" data-gereja-cat="Kristen" class="gereja-cat-btn motion-120 shrink-0 px-2.5 py-1 rounded-full font-semibold bg-white/25 text-slate-700 hover:bg-white cursor-pointer">Kristen Indonesia</button>
+          <button type="button" data-gereja-cat="Katolik" class="gereja-cat-btn motion-120 shrink-0 px-2.5 py-1 rounded-full font-semibold bg-white/25 text-slate-700 hover:bg-white cursor-pointer">Katolik</button>
+          <button type="button" data-gereja-cat="Hindu" class="gereja-cat-btn motion-120 shrink-0 px-2.5 py-1 rounded-full font-semibold bg-white/25 text-slate-700 hover:bg-white cursor-pointer">Hindu</button>
+          <button type="button" data-gereja-cat="Buddha" class="gereja-cat-btn motion-120 shrink-0 px-2.5 py-1 rounded-full font-semibold bg-white/25 text-slate-700 hover:bg-white cursor-pointer">Buddha</button>
+          <button type="button" data-gereja-cat="Konghucu" class="gereja-cat-btn motion-120 shrink-0 px-2.5 py-1 rounded-full font-semibold bg-white/25 text-slate-700 hover:bg-white cursor-pointer">Konghucu</button>
+        </div>
+        <div id="gerejaGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs"></div>
       </section>
     </div>
 
@@ -1560,6 +1597,10 @@
             <button type="button" data-main-tab="TAB_MASJID" class="motion-120 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white/75 hover:bg-white text-teal-950 border border-slate-900/15 text-[11px] font-extrabold cursor-pointer">
               <i data-lucide="moon-star" class="w-3 h-3 text-teal-700"></i>
               <span id="countMasjidDir">Masjid</span>
+            </button>
+            <button type="button" data-main-tab="TAB_GEREJA" class="motion-120 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white/75 hover:bg-white text-amber-950 border border-slate-900/15 text-[11px] font-extrabold cursor-pointer">
+              <i data-lucide="church" class="w-3 h-3 text-amber-700"></i>
+              <span id="countGerejaDir">Gereja &amp; Agama Lain</span>
             </button>
             <button type="button" data-main-tab="TAB_KAMUS" class="motion-120 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white text-[11px] font-extrabold cursor-pointer">
               <i data-lucide="languages" class="w-3 h-3 text-amber-300"></i>
@@ -2657,6 +2698,10 @@
       return Array.from(set);
     }
 
+    const GEREJA_AGAMA_LAIN = [{"category": "Kristen Indonesia", "city": "Seoul", "name": "GBI Seoul (Gereja Bethel Indonesia)", "addr": "서울특별시 마포구 숭문6길 22"}, {"category": "Kristen Indonesia", "city": "Seoul", "name": "GPdI Hati Elok Seoul", "addr": "서울특별시 금천구 가산동 146-37"}, {"category": "Kristen Indonesia", "city": "Seoul", "name": "IFGF Korea (GISI Korea)", "addr": "서울특별시 구로구 구로5동 1267"}, {"category": "Kristen Indonesia", "city": "Seoul", "name": "Oryun Church — Ibadah Bahasa Indonesia", "addr": "서울특별시 강동구 강동대로 235"}, {"category": "Kristen Indonesia", "city": "Seoul", "name": "Yoido Full Gospel Church — Ibadah Bahasa Indonesia", "addr": "서울특별시 영등포구 국회대로76길 15"}, {"category": "Kristen Indonesia", "city": "Gyeonggi · Ansan", "name": "AIC Ansan (Antioch Indonesia Community)", "addr": "경기도 안산시 상록구 예술대학로 213-1"}, {"category": "Kristen Indonesia", "city": "Gyeonggi · Ansan", "name": "Onnuri NFC — Ibadah Indonesia Ansan", "addr": "경기도 안산시 단원구 원곡동 61"}, {"category": "Kristen Indonesia", "city": "Incheon", "name": "AIC Incheon (Antioch Indonesia Community)", "addr": "인천광역시"}, {"category": "Kristen Indonesia", "city": "Gyeonggi · Suwon", "name": "AIC Suwon (Antioch Indonesia Community)", "addr": "경기도 수원시 팔달구"}, {"category": "Kristen Indonesia", "city": "Gyeonggi · Pyeongtaek", "name": "AIC Pyeongtaek (Antioch Indonesia Community)", "addr": "경기도 평택시"}, {"category": "Kristen Indonesia", "city": "Daegu", "name": "GBI KIM Daegu", "addr": "대구광역시 달서구 새방로 61"}, {"category": "Kristen Indonesia", "city": "Busan", "name": "SIS Busan (Sooyoungro Indonesia Service)", "addr": "부산광역시 해운대구 해운대로 402 수영로교회 비전센터 9층"}, {"category": "Katolik Indonesia", "city": "Seoul", "name": "Komunitas Katolik Indonesia Seoul (Pastoral Center for Labor)", "addr": "서울특별시 성북구 보문로 95 노동사목회관"}, {"category": "Hindu", "city": "Seoul", "name": "Sri Radha Shyamasundar Mandir (ISKCON Seoul)", "addr": "서울특별시 용산구 용산동2가 44-8"}, {"category": "Hindu", "city": "Gyeonggi · Pocheon", "name": "Sri Sri Radha Krishna Temple", "addr": "경기도 포천시 소흘읍 아랫용상2길 17-19"}, {"category": "Buddha", "city": "Seoul", "name": "Jogyesa Temple", "addr": "서울특별시 종로구 우정국로 55"}, {"category": "Buddha", "city": "Seoul", "name": "Bongeunsa Temple", "addr": "서울특별시 강남구 봉은사로 531"}, {"category": "Konghucu", "city": "Seoul", "name": "Seonggyungwan Munmyo (Kuil Konfusius)", "addr": "서울특별시 종로구 성균관로 25-1"}];
+    let gerejaQuery = "";
+    let gerejaCat = "";
+
     function renderMosques() {
       const totalMosques = MOSQUES.length;
       const scBadge = document.getElementById("showcaseMosqueBadge");
@@ -2729,6 +2774,45 @@
             </div>
           </div>
         `;
+      }).join("");
+      refreshIcons();
+    }
+
+    function renderGereja() {
+      const grid = document.getElementById("gerejaGrid");
+      const summary = document.getElementById("gerejaSummary");
+      const list = GEREJA_AGAMA_LAIN.filter(g => {
+        if (gerejaCat && !g.category.toLowerCase().includes(gerejaCat.toLowerCase())) return false;
+        if (!gerejaQuery.trim()) return true;
+        const hay = (g.category + " " + g.city + " " + g.name + " " + g.addr).toLowerCase();
+        return gerejaQuery.toLowerCase().trim().split(/\s+/).every(t => hay.includes(t));
+      });
+      if (summary) summary.textContent = list.length + " dari " + GEREJA_AGAMA_LAIN.length + " Komunitas";
+      const dirBtn = document.getElementById("countGerejaDir");
+      if (dirBtn) dirBtn.textContent = "Gereja & Agama Lain (" + GEREJA_AGAMA_LAIN.length + ")";
+      if (!grid) return;
+      if (list.length === 0) {
+        grid.innerHTML = '<div class="col-span-full liquid-subglass rounded-[24px] p-8 text-center space-y-1"><p class="text-sm font-bold text-slate-800">Tidak ditemukan komunitas yang sesuai.</p><p class="text-xs text-slate-600">Coba kata kunci Seoul, Ansan, GBI, Katolik, Hindu, atau Buddha.</p></div>';
+        return;
+      }
+      grid.innerHTML = list.map(g => {
+        const enc = encodeURIComponent(g.addr);
+        return `
+          <div class="liquid-subglass motion-120 rounded-[24px] p-3.5 flex flex-col justify-between gap-2.5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-amber-100 text-amber-900">${g.city}</span>
+                <span class="text-[10px] font-extrabold text-amber-800">${g.category}</span>
+              </div>
+              <div class="font-extrabold text-sm text-slate-900 mt-1.5">${g.name}</div>
+              <div class="text-xs text-slate-700 font-semibold mt-0.5 select-all">${g.addr}</div>
+            </div>
+            <div class="grid grid-cols-3 gap-1.5 pt-1">
+              <a href="https://map.kakao.com/link/search/${enc}" target="_blank" rel="noopener noreferrer" class="kakao-btn tactile-press motion-120 py-2 px-1.5 rounded-[18px] text-[11px] font-black text-center inline-flex items-center justify-center gap-1 whitespace-nowrap"><span>KakaoMap</span></a>
+              <a href="https://m.map.naver.com/search2/search.naver?query=${enc}" target="_blank" rel="noopener noreferrer" class="naver-btn tactile-press motion-120 py-2 px-1.5 rounded-[18px] text-[11px] font-bold text-center inline-flex items-center justify-center gap-1 whitespace-nowrap"><span>Naver Map</span></a>
+              <button type="button" data-action="copy-text" data-copy="${g.name} - ${g.addr}" class="motion-120 py-2 px-1.5 rounded-[18px] text-[11px] font-bold bg-slate-900 text-white inline-flex items-center justify-center gap-1 cursor-pointer whitespace-nowrap"><span>Salin</span></button>
+            </div>
+          </div>`;
       }).join("");
       refreshIcons();
     }
@@ -3232,6 +3316,7 @@
         renderRecentSearchChips,
         renderShelters,
         renderMosques,
+        renderGereja,
         renderMfg,
         renderKamus,
         renderDocChecklist,
@@ -3342,6 +3427,27 @@
           });
           renderCenters();
           switchMainTab("TAB_DIREKTORI");
+          return;
+        }
+
+        const gerejaCatBtn = e.target.closest("[data-gereja-cat]");
+        if (gerejaCatBtn) {
+          gerejaCat = gerejaCatBtn.getAttribute("data-gereja-cat") || "";
+          document.querySelectorAll(".gereja-cat-btn").forEach(b => {
+            const active = b === gerejaCatBtn;
+            b.className = active
+              ? "gereja-cat-btn motion-120 shrink-0 px-2.5 py-1 rounded-full font-bold bg-amber-700 text-white cursor-pointer"
+              : "gereja-cat-btn motion-120 shrink-0 px-2.5 py-1 rounded-full font-semibold bg-white/25 text-slate-700 hover:bg-white cursor-pointer";
+          });
+          renderGereja();
+          return;
+        }
+        if (e.target.closest("#btnClearGerejaSearch")) {
+          gerejaQuery = "";
+          const ginp = document.getElementById("gerejaSearchInput");
+          if (ginp) ginp.value = "";
+          document.getElementById("btnClearGerejaSearch")?.classList.add("hidden");
+          renderGereja();
           return;
         }
 
@@ -3830,6 +3936,11 @@
         syncAllCityFilterPills();
         renderMosques();
       });
+      document.getElementById("gerejaSearchInput")?.addEventListener("input", (e) => {
+        gerejaQuery = e.target.value || "";
+        document.getElementById("btnClearGerejaSearch")?.classList.toggle("hidden", !gerejaQuery.trim());
+        renderGereja();
+      });
       document.getElementById("kamusSearchInput")?.addEventListener("input", (e) => {
         kamusQuery = e.target.value;
         renderKamus();
@@ -4071,6 +4182,12 @@
           <i data-lucide="moon-star" class="w-4 h-4"></i>
         </span>
         <span>Masjid</span>
+      </button>
+      <button type="button" data-main-tab="TAB_GEREJA" class="ig-nav-btn motion-120 flex-1 flex flex-col items-center justify-center py-1 rounded-full text-[10px] cursor-pointer">
+        <span class="ig-icon-pill motion-120 w-8 h-7 rounded-full flex items-center justify-center mb-0.5">
+          <i data-lucide="church" class="w-4 h-4"></i>
+        </span>
+        <span>Gereja</span>
       </button>
       <button type="button" data-main-tab="TAB_KAMUS" class="ig-nav-btn motion-120 flex-1 flex flex-col items-center justify-center py-1 rounded-full text-[10px] cursor-pointer">
         <span class="ig-icon-pill motion-120 w-8 h-7 rounded-full flex items-center justify-center mb-0.5">
