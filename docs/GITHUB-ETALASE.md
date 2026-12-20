@@ -9,7 +9,7 @@ halaman GitHub ditulis persis nilai isinya, tinggal salin-tempel.
 
 | Fungsi | Keadaan |
 |---|---|
-| GitHub Pages | Hidup di https://kawan-e9.github.io/kawan-e9/ |
+| GitHub Pages | Hidup di https://wonfarming.github.io/kawan-e9/ |
 | Homepage repo | Sudah mengarah ke Pages |
 | Issues | Aktif, template bug / koreksi data / usulan / pertanyaan (`.github/ISSUE_TEMPLATE/`) |
 | Label bawaan | bug, enhancement, documentation, question, dll. |
@@ -31,7 +31,7 @@ Repo → ikon ⚙️ di kanan "About" → **Description**, tempel:
 Kawan E9 — Solusi di Setiap Situasi. Direktori nodongbu, shelter, masjid, kalkulator pesangon, dan kamus Korea untuk pekerja migran Indonesia (E-9) di Korea Selatan. Gratis, oleh perantau untuk perantau.
 ```
 
-**Website:** `https://kawan-e9.github.io/kawan-e9/` (sudah terpasang)
+**Website:** `https://wonfarming.github.io/kawan-e9/` (sudah terpasang)
 
 ### 2. Topics (sekarang kosong)
 Masih di ⚙️ About → **Topics**, tambahkan satu-satu:
@@ -94,7 +94,7 @@ Repo → **Projects → New project → Board**, nama:
 - Release v1.8 + catatan rilis
 - Aktifkan Discussions dan sambut anggota pertama
 
-### 7. Profil GitHub @kawan-e9
+### 7. Profil GitHub @wonfarming
 Profil → **Edit profile**:
 
 - **Name:** `Wahyu Rizki · Kawan E9`
@@ -104,7 +104,7 @@ Profil → **Edit profile**:
 Perantau Indonesia di Korea Selatan 🇮🇩🇰🇷 Membangun aplikasi untuk sesama perantau: Kawan E9, Teman Saenghwal, Sailfish Live Wallpaper. Kerja keras itu penting, tapi kerja yang dimanusiakan itu lebih penting.
 ```
 
-- **URL:** `https://kawan-e9.github.io/kawan-e9/`
+- **URL:** `https://wonfarming.github.io/kawan-e9/`
 - **Pin repo:** kawan-e9, teman-saenghwal, sailfishlivewallpaper
   (Customize your pins di profil).
 - Catatan: repo profil khusus `kawan-e9/kawan-e9` adalah repo ini

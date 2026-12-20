@@ -16,14 +16,14 @@ lapangan:
 - Ada masjid atau pusat bantuan baru di kotamu
 
 Sampaikan lewat template
-[**Koreksi Data**](https://github.com/kawan-e9/kawan-e9/issues/new?template=koreksi-data.yml)
+[**Koreksi Data**](https://github.com/wonfarming/kawan-e9/issues/new?template=koreksi-data.yml)
 dengan data lama, data baru, dan sumbernya (baru berkunjung, papan
 pengumuman, situs resmi, tautan KakaoMap/Naver Map).
 
 ## Melaporkan bug 🐛
 
 Pakai template
-[**Laporan Bug**](https://github.com/kawan-e9/kawan-e9/issues/new?template=bug.yml).
+[**Laporan Bug**](https://github.com/wonfarming/kawan-e9/issues/new?template=bug.yml).
 Sertakan perangkat, browser, versi, langkah sampai masalah muncul,
 dan screenshot bila bisa. **Jangan** sertakan data pribadi: nomor
 ARC, alamat asrama, nomor telepon pribadi, atau foto dokumen.
@@ -31,7 +31,7 @@ ARC, alamat asrama, nomor telepon pribadi, atau foto dokumen.
 ## Mengusulkan fitur 💡
 
 Pakai template
-[**Usulan Fitur**](https://github.com/kawan-e9/kawan-e9/issues/new?template=usulan-fitur.yml).
+[**Usulan Fitur**](https://github.com/wonfarming/kawan-e9/issues/new?template=usulan-fitur.yml).
 Ceritakan dulu kesulitan nyatanya, baru idenya. Fitur yang lahir dari
 masalah lapangan selalu didahulukan.
 

@@ -9,7 +9,7 @@
 **Direktori dan panduan praktis untuk pekerja migran Indonesia (E-9)
 di Korea Selatan — dibuat oleh perantau, untuk perantau.**
 
-[![Buka Aplikasi](https://img.shields.io/badge/🌐_Buka_Aplikasi-kawan--e9.github.io-2563eb?style=for-the-badge)](https://kawan-e9.github.io/kawan-e9/)
+[![Buka Aplikasi](https://img.shields.io/badge/🌐_Buka_Aplikasi-wonfarming.github.io-2563eb?style=for-the-badge)](https://wonfarming.github.io/kawan-e9/)
 [![Versi](https://img.shields.io/badge/Versi-1.7-f59e0b?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Platform-Web_PWA_%2B_Android-16a34a?style=for-the-badge)](#-cara-memakai)
 [![Gratis](https://img.shields.io/badge/100%25-Gratis_%26_Non--Komersial-ec4899?style=for-the-badge)](#-tentang-proyek-ini)
@@ -28,9 +28,9 @@ di Korea Selatan — dibuat oleh perantau, untuk perantau.**
 
 | Cara | Tautan | Keterangan |
 |---|---|---|
-| 🌐 **Web / PWA** | **https://kawan-e9.github.io/kawan-e9/** | Langsung buka dari browser HP, tanpa instal. Bisa ditambahkan ke layar utama sebagai aplikasi (PWA) dan dipakai layar penuh. |
-| 🤖 **Android** | Lihat [Releases](https://github.com/kawan-e9/kawan-e9/releases) | APK `id.kawane9.app` (Android 8.0 ke atas) lengkap dengan widget darurat di layar utama. |
-| 🐛 **Lapor masalah** | [Issues](https://github.com/kawan-e9/kawan-e9/issues/new/choose) | Alamat berubah, nomor tidak aktif, atau tampilan error? Kabari kami di sini. |
+| 🌐 **Web / PWA** | **https://wonfarming.github.io/kawan-e9/** | Langsung buka dari browser HP, tanpa instal. Bisa ditambahkan ke layar utama sebagai aplikasi (PWA) dan dipakai layar penuh. |
+| 🤖 **Android** | Lihat [Releases](https://github.com/wonfarming/kawan-e9/releases) | APK `id.kawane9.app` (Android 8.0 ke atas) lengkap dengan widget darurat di layar utama. |
+| 🐛 **Lapor masalah** | [Issues](https://github.com/wonfarming/kawan-e9/issues/new/choose) | Alamat berubah, nomor tidak aktif, atau tampilan error? Kabari kami di sini. |
 
 ## ✨ Fitur Utama
 
@@ -80,11 +80,11 @@ di Korea Selatan — dibuat oleh perantau, untuk perantau.**
 
 ## 🚀 Cara Memakai
 
-1. Buka **https://kawan-e9.github.io/kawan-e9/** dari HP.
+1. Buka **https://wonfarming.github.io/kawan-e9/** dari HP.
 2. Untuk rasa aplikasi: menu browser → **“Tambahkan ke Layar Utama”**
    (PWA), lalu buka dari ikon Kawan E9 dan pakai tombol **Full Screen**.
 3. Pengguna Android bisa memasang APK dari halaman
-   [Releases](https://github.com/kawan-e9/kawan-e9/releases) dan
+   [Releases](https://github.com/wonfarming/kawan-e9/releases) dan
    menambahkan **widget darurat** ke layar utama.
 4. Simpan tautannya dan bagikan ke teman satu pabrik atau satu
    asrama — siapa tahu suatu hari ia yang membutuhkannya.
@@ -116,10 +116,10 @@ Catatan rilis tiap versi ada di [`docs/releases/`](docs/releases/).
 Kawan E9 hidup dari kabar teman-teman di lapangan. Bantuan paling
 berharga bukan kode, melainkan **data yang benar**:
 
-- 📍 Alamat atau nomor telepon berubah → [Koreksi data](https://github.com/kawan-e9/kawan-e9/issues/new?template=koreksi-data.yml)
-- 🐛 Tampilan error atau tombol tidak jalan → [Laporan bug](https://github.com/kawan-e9/kawan-e9/issues/new?template=bug.yml)
-- 💡 Usulan fitur → [Usulan fitur](https://github.com/kawan-e9/kawan-e9/issues/new?template=usulan-fitur.yml)
-- ❓ Pertanyaan pemakaian → [Pertanyaan](https://github.com/kawan-e9/kawan-e9/issues/new?template=pertanyaan.yml)
+- 📍 Alamat atau nomor telepon berubah → [Koreksi data](https://github.com/wonfarming/kawan-e9/issues/new?template=koreksi-data.yml)
+- 🐛 Tampilan error atau tombol tidak jalan → [Laporan bug](https://github.com/wonfarming/kawan-e9/issues/new?template=bug.yml)
+- 💡 Usulan fitur → [Usulan fitur](https://github.com/wonfarming/kawan-e9/issues/new?template=usulan-fitur.yml)
+- ❓ Pertanyaan pemakaian → [Pertanyaan](https://github.com/wonfarming/kawan-e9/issues/new?template=pertanyaan.yml)
 
 Panduan lengkapnya di [CONTRIBUTING.md](CONTRIBUTING.md).
 Menemukan celah keamanan? Baca [SECURITY.md](SECURITY.md) —

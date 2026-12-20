@@ -11,7 +11,7 @@ kebenaran data adalah amanah.
 | 1.7 (terbaru) | ✅ |
 | < 1.7 | ❌ Perbarui ke versi terbaru |
 
-Situs web di https://kawan-e9.github.io/kawan-e9/ selalu versi
+Situs web di https://wonfarming.github.io/kawan-e9/ selalu versi
 terbaru.
 
 ## Melaporkan celah keamanan
@@ -21,7 +21,7 @@ terbaru.
 Gunakan fitur GitHub **Security → Report a vulnerability**
 (Private vulnerability reporting) di repo ini, atau hubungi
 pemilik lewat kanal yang tertera di profil
-[@kawan-e9](https://github.com/kawan-e9).
+[@wonfarming](https://github.com/wonfarming).
 
 Sertakan:
 
@@ -49,5 +49,5 @@ pabrik, terima kasih atas kesabarannya. 🙏
 
 Nomor darurat atau alamat yang keliru bisa membahayakan teman
 yang sedang panik. Koreksi data sampaikan lewat template
-[Koreksi Data](https://github.com/kawan-e9/kawan-e9/issues/new?template=koreksi-data.yml)
+[Koreksi Data](https://github.com/wonfarming/kawan-e9/issues/new?template=koreksi-data.yml)
 — itu bukan celah keamanan, boleh publik, dan sangat dihargai.

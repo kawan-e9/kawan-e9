@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: 🌐 Buka Aplikasi Kawan E9
-    url: https://kawan-e9.github.io/kawan-e9/
+    url: https://wonfarming.github.io/kawan-e9/
     about: Direktori nodongbu, shelter, masjid, kalkulator, dan kamus Korea untuk perantau E-9.
   - name: 🚨 Urusan Mendesak di Korea
-    url: https://kawan-e9.github.io/kawan-e9/
+    url: https://wonfarming.github.io/kawan-e9/
     about: Kecelakaan, tidak digaji, atau masalah imigrasi — telepon 1577-0071 (Indonesia #7), 1345, atau darurat 112/119. Jangan menunggu jawaban issue.
   - name: 📖 Riwayat Perubahan
-    url: https://github.com/kawan-e9/kawan-e9/blob/main/CHANGELOG.md
+    url: https://github.com/wonfarming/kawan-e9/blob/main/CHANGELOG.md
     about: Lihat apa yang berubah di tiap versi sebelum melapor bug.
