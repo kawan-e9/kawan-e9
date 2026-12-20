@@ -1574,9 +1574,9 @@
         <div class="flex items-center justify-between sm:justify-start gap-2 text-[11px] font-extrabold text-slate-800">
           <div class="flex items-center gap-1.5">
             <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 text-blue-700"></i>
-            <span>Statistik Kunjungan (Perangkat Ini):</span>
+            <span>Statistik Pengunjung Web (Semua Negara):</span>
           </div>
-          <button id="btnResetVisitStats" type="button" class="motion-120 px-2 py-0.5 rounded-full bg-white/55 hover:bg-white border border-slate-900/15 text-[10px] font-bold text-slate-700 cursor-pointer">Reset</button>
+          <button id="btnResetVisitStats" type="button" class="motion-120 px-2 py-0.5 rounded-full bg-white/55 hover:bg-white border border-slate-900/15 text-[10px] font-bold text-slate-700 cursor-pointer">Muat Ulang</button>
         </div>
         <div class="grid grid-cols-3 gap-2 text-[11px] sm:w-auto w-full">
           <div class="bg-white/65 border border-slate-900/10 rounded-[18px] px-3 py-1.5 text-center">
@@ -3800,11 +3800,10 @@
           renderMosques();
         } else if (e.target.closest("#btnResetVisitStats")) {
           try {
-            localStorage.removeItem(VISIT_KEY);
             sessionStorage.removeItem(VISIT_SESSION_KEY);
           } catch (err) {}
           updateVisitCounters();
-          showToast("Statistik kunjungan perangkat ini direset");
+          showToast("Statistik pengunjung web dimuat ulang");
         } else if (e.target.closest("#btnBackToTop")) {
           window.scrollTo({ top: 0, behavior: "smooth" });
         }
@@ -3996,52 +3995,26 @@
     const VISIT_KEY = "direktori_umum_visit_stats_v1";
     const VISIT_SESSION_KEY = "direktori_umum_visit_counted_session_v1";
 
-    function updateVisitCounters() {
+    async function updateVisitCounters() {
       const { isoToday } = getSeoulTimeParts();
       const [yy, mm] = isoToday.split("-");
       const ym = yy + "-" + mm;
-      const stats = safeGetStorage(VISIT_KEY, {
-        dayKey: isoToday,
-        daily: 0,
-        monthKey: ym,
-        monthly: 0,
-        yearKey: yy,
-        yearly: 0
-      });
-      if (!stats || typeof stats !== "object" || Array.isArray(stats)) return;
-
-      if (stats.dayKey !== isoToday) {
-        stats.dayKey = isoToday;
-        stats.daily = 0;
-      }
-      if (stats.monthKey !== ym) {
-        stats.monthKey = ym;
-        stats.monthly = 0;
-      }
-      if (stats.yearKey !== yy) {
-        stats.yearKey = yy;
-        stats.yearly = 0;
-      }
-
-      let countedThisLoad = false;
-      try {
-        countedThisLoad = sessionStorage.getItem(VISIT_SESSION_KEY) === "1";
-      } catch (e) {}
-
-      if (!countedThisLoad) {
-        stats.daily = Number(stats.daily || 0) + 1;
-        stats.monthly = Number(stats.monthly || 0) + 1;
-        stats.yearly = Number(stats.yearly || 0) + 1;
-        safeSetStorage(VISIT_KEY, stats);
-        try { sessionStorage.setItem(VISIT_SESSION_KEY, "1"); } catch (e) {}
-      }
-
-      const dEl = document.getElementById("visitDailyCount");
-      const mEl = document.getElementById("visitMonthlyCount");
-      const yEl = document.getElementById("visitYearlyCount");
-      if (dEl) dEl.textContent = Number(stats.daily || 0).toLocaleString("id-ID");
-      if (mEl) mEl.textContent = Number(stats.monthly || 0).toLocaleString("id-ID");
-      if (yEl) yEl.textContent = Number(stats.yearly || 0).toLocaleString("id-ID");
+      const ns = "kawan-e9.github.io";
+      const keys = { daily: "visits-" + isoToday, monthly: "visits-" + ym, yearly: "visits-" + yy };
+      let counted = false;
+      try { counted = sessionStorage.getItem(VISIT_SESSION_KEY) === isoToday; } catch (e) {}
+      const action = counted ? "get" : "hit";
+      const ids = { daily: "visitDailyCount", monthly: "visitMonthlyCount", yearly: "visitYearlyCount" };
+      await Promise.all(Object.keys(keys).map(async (k) => {
+        const el = document.getElementById(ids[k]);
+        try {
+          const r = await fetch("https://abacus.jasoncameron.dev/" + action + "/" + ns + "/" + keys[k], { cache: "no-store" });
+          if (!r.ok) throw new Error("counter");
+          const j = await r.json();
+          if (el) el.textContent = Number(j.value || 0).toLocaleString("id-ID");
+        } catch (e) { if (el && el.textContent === "1") el.textContent = "–"; }
+      }));
+      if (!counted) { try { sessionStorage.setItem(VISIT_SESSION_KEY, isoToday); } catch (e) {} }
     }
 
     if (document.readyState === "loading") {
