@@ -1,23 +1,45 @@
-name: Periksa Web
+name: 🔍 Periksa Web & Widget
+
+# Pemeriksa otomatis Kawan E9 tiap push ke main dan pull request:
+# file inti, manifest PWA, data tempat, sisa copy-paste aplikasi
+# lain, layout widget RemoteViews, dan simulasi lebar teks widget.
+
 on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
 jobs:
   check:
+    name: Periksa
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Periksa file inti ada
+      - name: Ambil source
+        uses: actions/checkout@v4
+
+      - name: File inti web ada
         run: test -f index.html && test -f manifest.json && test -f sw.js
-      - name: Manifest PWA valid
-        run: python3 -m json.tool manifest.json > /dev/null
+
+      - name: Manifest PWA dan data tempat valid JSON
+        run: |
+          python3 -m json.tool manifest.json > /dev/null
+          python3 -m json.tool data/places.json > /dev/null
+
       - name: Tidak ada sisa copy-paste aplikasi lain
         run: |
           ! grep -ri 'japanwinter\|japan-winter\|foto voucher' app/src/main/java/
+
       - name: Layout widget valid RemoteViews (tanpa plain View)
         run: |
           ! grep -rn '<View ' app/src/main/res/layout/
           python3 -c "import glob,xml.etree.ElementTree as ET; [ET.parse(f) for f in glob.glob('app/src/main/res/**/*.xml', recursive=True)]"
+
       - name: Simulasi lebar teks widget
         run: python3 tools/cek_widget.py
+
+      - name: Ringkasan
+        run: echo "✅ Pemeriksaan Kawan E9 lolos semua."

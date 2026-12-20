@@ -1,0 +1,82 @@
+name: 🐛 Laporan Bug
+description: Tampilan error, tombol tidak jalan, atau aplikasi bermasalah
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih sudah melapor, kawan. 🙏
+        Ceritakan sejujurnya dan sedetail yang kamu bisa — laporan yang
+        jelas membuat perbaikan jauh lebih cepat. Jangan sertakan data
+        pribadi seperti nomor ARC, alamat asrama, atau nomor telepon
+        pribadi di laporan ini.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Kamu membuka Kawan E9 dari mana?
+      options:
+        - Web / PWA (browser HP)
+        - Aplikasi Android (APK)
+        - Widget darurat
+        - Lainnya
+    validations:
+      required: true
+  - type: input
+    id: versi
+    attributes:
+      label: Versi aplikasi / tanggal membuka web
+      description: Contoh v1.7, atau tanggal kamu membuka situsnya.
+      placeholder: "v1.7"
+  - type: input
+    id: perangkat
+    attributes:
+      label: Perangkat dan browser
+      placeholder: "Contoh: Samsung Galaxy S24, Chrome; vivo, browser bawaan"
+    validations:
+      required: true
+  - type: input
+    id: halaman
+    attributes:
+      label: Halaman / fitur yang bermasalah
+      placeholder: "Contoh: Direktori Nodongbu, Kalkulator Pesangon, Kamus"
+    validations:
+      required: true
+  - type: textarea
+    id: langkah
+    attributes:
+      label: Langkah sampai masalah muncul
+      description: Urutkan dari membuka aplikasi sampai masalahnya terlihat.
+      placeholder: |
+        1. Buka Kawan E9
+        2. Ketuk ...
+        3. Muncul ...
+    validations:
+      required: true
+  - type: textarea
+    id: terjadi
+    attributes:
+      label: Yang terjadi
+      placeholder: "Tulis persis yang kamu lihat, termasuk bunyi pesan error bila ada."
+    validations:
+      required: true
+  - type: textarea
+    id: diharapkan
+    attributes:
+      label: Yang kamu harapkan
+      placeholder: "Seharusnya bagaimana?"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot / video (sangat membantu)
+      description: Seret gambar ke kotak ini. Tutup dulu data pribadi yang terlihat.
+  - type: checkboxes
+    id: cek
+    attributes:
+      label: Sebelum kirim, sudah dicek?
+      options:
+        - label: Sudah mencoba muat ulang / tutup dan buka lagi aplikasinya
+        - label: Tidak ada data pribadi (ARC, alamat, nomor pribadi) di laporan dan screenshot
+          required: true

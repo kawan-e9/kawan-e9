@@ -1,0 +1,64 @@
+name: 📍 Koreksi Data Alamat / Nomor
+description: Alamat nodongbu, shelter, masjid, atau nomor telepon berubah / salah
+title: "[Data] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ini bantuan paling berharga untuk Kawan E9. 🤲
+        Data yang benar bisa menyelamatkan teman yang sedang bingung di
+        jalan. Tulis data lama dan data barunya, dan dari mana kamu tahu
+        (baru datang sendiri, papan pengumuman, situs resmi, dll).
+  - type: dropdown
+    id: kategori
+    attributes:
+      label: Kategori data
+      options:
+        - Kantor Nodongbu (고용복지+센터)
+        - Shelter / Pusat Bantuan Pekerja Asing
+        - Masjid / Komunitas Muslim
+        - Nomor call center / darurat
+        - Lainnya
+    validations:
+      required: true
+  - type: input
+    id: nama
+    attributes:
+      label: Nama tempat persis seperti di aplikasi
+      placeholder: "Contoh: Nodongbu Cheonan, Masjid ... di kota ..."
+    validations:
+      required: true
+  - type: textarea
+    id: data-lama
+    attributes:
+      label: Data yang sekarang tampil (yang salah / sudah berubah)
+      placeholder: "Salin alamat / nomor yang tampil di Kawan E9 saat ini."
+    validations:
+      required: true
+  - type: textarea
+    id: data-baru
+    attributes:
+      label: Data yang benar / terbaru
+      description: Alamat jalan Korea lengkap dan nomor telepon bila ada.
+      placeholder: |
+        Alamat Korea:
+        Nomor telepon:
+        Jam layanan:
+    validations:
+      required: true
+  - type: textarea
+    id: sumber
+    attributes:
+      label: Sumber kebenaran data baru
+      description: Contoh baru berkunjung tanggal ..., foto papan nama, tautan situs resmi / KakaoMap / Naver Map.
+      placeholder: "Saya datang sendiri pada ... / tautan: ..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: cek
+    attributes:
+      label: Konfirmasi
+      options:
+        - label: Data ini data publik tempat layanan, bukan alamat / nomor pribadi seseorang
+          required: true

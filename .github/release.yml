@@ -1,0 +1,25 @@
+# Pengaturan catatan rilis otomatis GitHub untuk Kawan E9.
+# Dipakai tombol "Generate release notes" di halaman Releases:
+# perubahan dikelompokkan per label, bahasa tetap hangat.
+changelog:
+  exclude:
+    labels:
+      - "duplicate"
+      - "invalid"
+      - "wontfix"
+  categories:
+    - title: "✨ Fitur Baru untuk Perantau"
+      labels:
+        - "enhancement"
+    - title: "📍 Koreksi & Pembaruan Data Tempat"
+      labels:
+        - "documentation"
+    - title: "🐛 Perbaikan Bug"
+      labels:
+        - "bug"
+    - title: "❓ Pertanyaan yang Terjawab"
+      labels:
+        - "question"
+    - title: "🌱 Perubahan Lainnya"
+      labels:
+        - "*"

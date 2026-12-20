@@ -1,0 +1,24 @@
+name: ❓ Pertanyaan
+description: Tanya cara memakai Kawan E9
+title: "[Tanya] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Silakan bertanya, tidak ada pertanyaan yang terlalu sepele. 🙏
+        Untuk urusan mendesak (kecelakaan, ditahan, tidak digaji),
+        jangan menunggu jawaban di sini — telepon **1577-0071**
+        (Bahasa Indonesia #7) atau **1345** untuk imigrasi.
+  - type: textarea
+    id: pertanyaan
+    attributes:
+      label: Pertanyaanmu
+      placeholder: "Tulis pertanyaanmu di sini..."
+    validations:
+      required: true
+  - type: textarea
+    id: sudah-dicoba
+    attributes:
+      label: Sudah mencoba apa?
+      placeholder: "Opsional, supaya jawabannya tidak mengulang yang sudah kamu coba."

@@ -1,28 +1,73 @@
-name: Build Android APK
+name: 🤖 Build APK Android
+
+# Membangun APK Kawan E9 otomatis:
+# - tiap push ke main dan pull request -> APK jadi artifact
+# - tombol "Run workflow" manual di tab Actions
+# - tag versi (mis. v1.8) -> APK dilampirkan ke GitHub Release
+#
+# Catatan tanda tangan: APK dari Actions ditandatangani kunci debug
+# bawaan Android, BUKAN kunci rilis pemilik. Untuk rilis resmi yang
+# bisa menimpa instalasi lama, pemilik tetap menandatangani sendiri
+# di luar repo (keystore tidak pernah masuk repo).
+
 on:
   push:
     branches: [main]
+    tags: ["v*"]
+  pull_request:
   workflow_dispatch:
+
+permissions:
+  contents: write
+
 jobs:
   build:
+    name: Build APK
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - name: Ambil source
+        uses: actions/checkout@v4
+
+      - name: Siapkan JDK 17
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: "17"
+
       - name: Salin data offline ke assets Android
         run: |
           mkdir -p app/src/main/assets
           cp data/places.json app/src/main/assets/places.json
           test -s app/src/main/assets/places.json
-      - uses: gradle/actions/setup-gradle@v4
+          python3 -m json.tool app/src/main/assets/places.json > /dev/null
+
+      - name: Siapkan Gradle 8.7
+        uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.7'
+          gradle-version: "8.7"
+
       - name: Build APK debug
         run: gradle assembleDebug --stacktrace
-      - uses: actions/upload-artifact@v4
+
+      - name: Tampilkan hasil APK
+        run: ls -lh app/build/outputs/apk/debug/
+
+      - name: Unggah APK sebagai artifact
+        uses: actions/upload-artifact@v4
         with:
           name: kawan-e9-apk
           path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Lampirkan APK ke Release (khusus tag versi)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            app/build/outputs/apk/debug/*.apk \
+            --title "Kawan E9 ${GITHUB_REF_NAME}" \
+            --generate-notes \
+          || gh release upload "${GITHUB_REF_NAME}" \
+            app/build/outputs/apk/debug/*.apk --clobber

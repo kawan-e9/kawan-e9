@@ -1,0 +1,40 @@
+name: 💡 Usulan Fitur
+description: Ide fitur atau data baru yang membantu perantau E-9
+title: "[Usulan] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ide dari lapangan selalu didengar. 🌱
+        Ceritakan masalah nyatanya dulu, baru idenya — fitur terbaik
+        lahir dari kesulitan yang benar-benar dialami perantau.
+  - type: textarea
+    id: masalah
+    attributes:
+      label: Masalah / kesulitan yang kamu alami
+      placeholder: "Contoh: waktu mau pindah pabrik, saya bingung menghitung sisa kuota dan batas lapornya..."
+    validations:
+      required: true
+  - type: textarea
+    id: ide
+    attributes:
+      label: Ide fiturnya
+      placeholder: "Kalau ada tombol / halaman yang ..., akan sangat membantu karena ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: untuk-siapa
+    attributes:
+      label: Paling membantu siapa?
+      options:
+        - Pekerja E-9 baru datang
+        - Pekerja E-9 yang mau pindah pabrik
+        - Pekerja yang sakit / kecelakaan kerja (Sanjae)
+        - Semua perantau Indonesia di Korea
+        - Lainnya
+  - type: textarea
+    id: contoh
+    attributes:
+      label: Contoh tampilan / alur (bila ada bayangan)
+      placeholder: "Opsional. Boleh coretan alur sederhana."

@@ -1,0 +1,49 @@
+# Dependabot — penjaga otomatis dependensi Kawan E9.
+# Memeriksa pembaruan tiap Senin pagi (KST) dan membuka PR kecil
+# yang rapi, dikelompokkan agar tidak membanjiri pemilik.
+version: 2
+updates:
+  # GitHub Actions (workflow build APK & pemeriksa web)
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Seoul"
+    commit-message:
+      prefix: "ci"
+    labels:
+      - "documentation"
+    groups:
+      actions:
+        patterns:
+          - "*"
+
+  # npm — TypeScript untuk logika web (src/ts -> js)
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Seoul"
+    commit-message:
+      prefix: "deps"
+    labels:
+      - "documentation"
+    open-pull-requests-limit: 3
+
+  # Gradle — proyek Android di app/
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Seoul"
+    commit-message:
+      prefix: "deps"
+    labels:
+      - "documentation"
+    open-pull-requests-limit: 3
