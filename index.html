@@ -4162,7 +4162,7 @@ body{background:transparent!important}
 })();
 </script>
 <style>
-#fs-btn{position:fixed;right:14px;bottom:150px;z-index:9999;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(15,23,42,.72);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(4px);box-shadow:0 6px 18px rgba(0,0,0,.3)}
+#fs-btn{position:fixed;right:14px;bottom:150px;z-index:40;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(15,23,42,.72);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(4px);box-shadow:0 6px 18px rgba(0,0,0,.3)}
 #fs-btn svg{width:22px;height:22px}
 </style>
 <script>
@@ -4173,6 +4173,9 @@ body{background:transparent!important}
   function fsOn(){const el=document.documentElement;const req=el.requestFullscreen||el.webkitRequestFullscreen;if(req&&!document.fullscreenElement)req.call(el).catch(()=>{});}
   if(/KawanE9App|ColdWmsApp|wv/i.test(navigator.userAgent))btn.style.display="none";
   btn.addEventListener("click",e=>{e.stopPropagation();if(document.fullscreenElement)document.exitFullscreen();else fsOn();});
+  const menu=document.getElementById("moreMenuPopover");
+  function syncFsBtn(){if(menu)btn.style.display=menu.classList.contains("hidden")?"flex":"none";}
+  if(menu){new MutationObserver(syncFsBtn).observe(menu,{attributes:true,attributeFilter:["class"]});syncFsBtn();}
   
 })();
 </script>
