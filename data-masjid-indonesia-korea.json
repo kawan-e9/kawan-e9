@@ -1,0 +1,398 @@
+[
+  {
+    "nama": "Seoul Central Mosque (Masjid Pusat Seoul)",
+    "alamat": "서울특별시 용산구 우사단로10길 39"
+  },
+  {
+    "nama": "Masjid Ansan",
+    "alamat": "경기도 안산시 단원구 원곡공원로 16-1"
+  },
+  {
+    "nama": "Masjid Al-Barokah Hwaseong (Baran)",
+    "alamat": "경기도 화성시 향남읍 발안만세길 14"
+  },
+  {
+    "nama": "Masjid Al-Ikhlas Pyeongtaek (Poseung)",
+    "alamat": "경기도 평택시 포승읍 여술1길 45"
+  },
+  {
+    "nama": "Masjid Al-Muhajirin Pyeongtaek",
+    "alamat": "경기도 평택시 평택 1로20번길 32 3층"
+  },
+  {
+    "nama": "Masjid Al-Muhajirin Siheung (Jeongwang)",
+    "alamat": "경기도 시흥시 정왕대로 233번길 19"
+  },
+  {
+    "nama": "Masjid Darussalam Pocheon",
+    "alamat": "경기도 포천시 소흘읍 솔모루로 58"
+  },
+  {
+    "nama": "Masjid Al-Munawwarah Gwangju Gyeonggi",
+    "alamat": "경기도 광주시 곤지암읍 경충대로 731"
+  },
+  {
+    "nama": "Anyang Islamic Center",
+    "alamat": "경기도 안양시 만안구 안양로 314"
+  },
+  {
+    "nama": "Incheon Islamic Center (Bupyeong)",
+    "alamat": "인천광역시 부평구 부평대로 32"
+  },
+  {
+    "nama": "Incheon Islamic Center (Michuhol-gu)",
+    "alamat": "인천광역시 미추홀구 경인로 177"
+  },
+  {
+    "nama": "Masjid Ar-Royyan Mugeuk",
+    "alamat": "충청북도 음성군 금왕읍 무극리 105-1"
+  },
+  {
+    "nama": "Mushola Nurul Jadid (Chungju)",
+    "alamat": "충청북도 충주시 지현동 362"
+  },
+  {
+    "nama": "Cheongju Islamic Center (Ochang)",
+    "alamat": "충청북도 청주시 청원구 오창읍 중심상업로 32"
+  },
+  {
+    "nama": "Masjid Al-Ittihad Cheonan (Seongjeong)",
+    "alamat": "충청남도 천안시 서북구 성정중7길 12"
+  },
+  {
+    "nama": "Masjid Al-Falah Asan (Sinchang)",
+    "alamat": "충청남도 아산시 신창면 온천대로 785"
+  },
+  {
+    "nama": "Masjid An Noor Daejeon (Dong-gu)",
+    "alamat": "대전광역시 동구 대전로 770"
+  },
+  {
+    "nama": "Jeonju Abu Bakr Al-Seddiq Mosque",
+    "alamat": "전북특별자치도 전주시 덕진구 백제대로 567"
+  },
+  {
+    "nama": "Gwangju Islamic Center (Wolgok / Hanam)",
+    "alamat": "광주광역시 광산구 사암로 216번길 18"
+  },
+  {
+    "nama": "Masjid AL-Ishlah Pyeongdong",
+    "alamat": "광주광역시 광산구 평동로 851, 선양빌딩, 5층"
+  },
+  {
+    "nama": "Daegu Islamic Center (Seongseo)",
+    "alamat": "대구광역시 달서구 성서공단로 217"
+  },
+  {
+    "nama": "Masjid Al-Amin Gumi (Indong)",
+    "alamat": "경상북도 구미시 인동중앙로 3길 22"
+  },
+  {
+    "nama": "Masjid Ar-Rahman Pohang",
+    "alamat": "경북 포항시 북구 신흥동 823-21"
+  },
+  {
+    "nama": "Masjid Al-Barokah Gimhae",
+    "alamat": "경상남도 김해시 분성로 317번길 7 1층"
+  },
+  {
+    "nama": "Masjid Sunan Kalijogo",
+    "alamat": "경상남도 창원시 진해구 남의로98 (두동1층)"
+  },
+  {
+    "nama": "Masjid Baitussalam Haman",
+    "alamat": "경상남도 함안군 가야읍 말산리 601-4"
+  },
+  {
+    "nama": "Masjid Hidayatullah Jangnim Busan",
+    "alamat": "부산광역시 사하구 장림번영로 6 3층"
+  },
+  {
+    "nama": "Masjid Bahrul Hidayah Nampo",
+    "alamat": "부산시 중구 중구로 6번길 6-1, 2층"
+  },
+  {
+    "nama": "Busan Al-Fatah Mosque (Namsan-dong)",
+    "alamat": "부산광역시 금정구 금단로 113번길 30-1"
+  },
+  {
+    "nama": "Masjid Al Anwar (Incheon Seogu)",
+    "alamat": "인천광역시 서구 거북로119번길 4"
+  },
+  {
+    "nama": "Masjid Al Khaliq Gimcheon",
+    "alamat": "경상북도 김천시 자산로 93-2"
+  },
+  {
+    "nama": "Masjid Al Ikhlas Yongin",
+    "alamat": "경기도 용인시 처인구 백옥대로 1137, (김량장동) 3층"
+  },
+  {
+    "nama": "Masjid Al-Kautsar Gyeongju",
+    "alamat": "경상북도 경주시 원화로281번길 22 2층"
+  },
+  {
+    "nama": "Boryeong Islamic Center",
+    "alamat": "충청남도 보령시 상설시장길 29"
+  },
+  {
+    "nama": "Masjid Al Kautsar Noksan",
+    "alamat": "부산광역시 강서구 송정길 180"
+  },
+  {
+    "nama": "Masjid Sayyidina Bilal",
+    "alamat": "경상남도 창원시 성산구 중앙동 31-15"
+  },
+  {
+    "nama": "Masjid Mubarok Jinju",
+    "alamat": "경상남도 진주시 일반성면 동부로 1946, CU 2층"
+  },
+  {
+    "nama": "Masjid Uwais Al-Qorni",
+    "alamat": "경상남도 양산시 서창로 98 (면동)"
+  },
+  {
+    "nama": "Masjid An-Nur Samcheonpo",
+    "alamat": "경상남도 사천시 동금동 새시장길 10 (3층)"
+  },
+  {
+    "nama": "Masjid Babussalam Jeonggwan",
+    "alamat": "부산광역시 기장군 정관읍 정관로 829"
+  },
+  {
+    "nama": "Masjid Al-Huda Gumi",
+    "alamat": "경북 구미시 원평동 1037-30"
+  },
+  {
+    "nama": "Masjid At-Taqwa Cheonan",
+    "alamat": "충청남도 천안시 동남구 은행길 18"
+  },
+  {
+    "nama": "Masjid Darussalam Baran",
+    "alamat": "경기도 화성시 향남읍 평리 89-15 4층 404호"
+  },
+  {
+    "nama": "Masjid Abdurrahman Bin Auf",
+    "alamat": "경기도 김포시 통진읍 조강로 30 3층"
+  },
+  {
+    "nama": "Masjid Al Ikhlas Uijeongbu",
+    "alamat": "경기도 의정부시 서민로132번길 19, 2층"
+  },
+  {
+    "nama": "Masjid Al-Falah IKMI (Masjid Indonesia Seoul)",
+    "alamat": "21 Singil-ro 60da-gil, Yeongdeungpo-gu, Seoul"
+  },
+  {
+    "nama": "Pocheon Songwoori Masjid",
+    "alamat": "10-1 Solmoru-ro 98beon-gil, Sohol-eup, Pocheon-si, Gyeonggi-do"
+  },
+  {
+    "nama": "Gyeonggi Gwangju Masjid",
+    "alamat": "10 Yeokdong-ro 34beon-gil, Yeok-dong, Gwangju-si, Gyeonggi-do"
+  },
+  {
+    "nama": "Paju Masjid",
+    "alamat": "89-52 Tongil-ro 620beon-gil, Wollong-myeon, Paju-si, Gyeonggi-do"
+  },
+  {
+    "nama": "Gimpo Masjid",
+    "alamat": "329 Wolha-ro, Tongjin-eup, Gimpo-si, Gyeonggi-do"
+  },
+  {
+    "nama": "Daejeon Masjid",
+    "alamat": "2nd floor, 193 Daehak-ro, Eoeun-dong, Yuseong-gu, Daejeon"
+  },
+  {
+    "nama": "Jeonju Masjid",
+    "alamat": "31 Baek-dong 6-gil, Inhu 2-dong, Deokjin-gu, Jeonju, Jeollabuk-do"
+  },
+  {
+    "nama": "Islam Usman Daegu Masjid",
+    "alamat": "3 Waryong-ro 54-gil, Jukjeon-dong, Dalseo-gu, Daegu"
+  },
+  {
+    "nama": "Gimhae Masjid",
+    "alamat": "1st floor, 7 Bunseong-ro 317beon-gil, Seosang-dong, Gimhae, Gyeongsangnam-do"
+  },
+  {
+    "nama": "Changwon Masjid",
+    "alamat": "8-1 Oedongballim-ro 80beon-gil, Jungang-dong, Seongsan-gu, Changwon, Gyeongsangnam-do"
+  },
+  {
+    "nama": "Jeonnam Gwangju Masjid",
+    "alamat": "2-12 Yangsanje-ro 137beon-gil, Yangsan-dong, Buk-gu, Gwangju"
+  },
+  {
+    "nama": "Jeju Masjid",
+    "alamat": "Unit 1208, 17-2 Wonnohyeong 6-gil, Nohyeong-dong, Jeju-si, Jeju-do"
+  },
+  {
+    "nama": "Namyang Masjid",
+    "alamat": "4th Floor, 83 Namyangsijang-ro, Namyang-eup, Hwaseong-si, Gyeonggi-do"
+  },
+  {
+    "nama": "Al-Madina Siheung",
+    "alamat": "B1, 146 Gyeonggigwagidae-ro, Jeongwang 1-dong, Siheung-si, Gyeonggi-do"
+  },
+  {
+    "nama": "Al-Hidayah Gimhae",
+    "alamat": "2nd Floor, 10 Saman-ro 77beon-gil, Saman-dong, Gimhae, Gyeongsangnam-do"
+  },
+  {
+    "nama": "At-Taqwa Okpo Geoje",
+    "alamat": "2nd Floor, 54 Okpojungang-ro, Okpo 2-dong, Geoje-si, Gyeongsangnam-do"
+  },
+  {
+    "nama": "Bahrul Islah Mosque Tongyeong",
+    "alamat": "2nd Floor, 390 Tongyeonghaean-ro, Jeongryang-dong, Tongyeong-si, Gyeongsangnam-do"
+  },
+  {
+    "nama": "Islam Haman Center",
+    "alamat": "2nd Floor, 54 Namgyeong-gil, Gaya-eup, Haman, Gyeongsangnam-do"
+  },
+  {
+    "nama": "Al-Amin Daegu",
+    "alamat": "4th Floor, 1238 Dalgubeol-daero, Igok-dong, Dalseo-gu, Daegu"
+  },
+  {
+    "nama": "Permata Islamic Center Daegu",
+    "alamat": "B1, 194 Seongseoseo-ro, Igok-dong, Dalseo-gu, Daegu"
+  },
+  {
+    "nama": "At-Taubah Mosque Guji",
+    "alamat": "2nd Floor, 38 Dalseong2cha-dong 2-ro, Guji-myeon, Dalseong-gun, Daegu"
+  },
+  {
+    "nama": "Al-Azhar Islamic Center Gyeongsan",
+    "alamat": "2nd Floor, 25 Gongdan 6-ro 24-gil, Jillyang-eup, Gyeongsan, Gyeongsangbuk-do"
+  },
+  {
+    "nama": "Baitul Noor Gyeongju",
+    "alamat": "2208-60 Saneom-ro, Oedong-eup, Gyeongju, Gyeongsangbuk-do"
+  },
+  {
+    "nama": "Al-Mu'min Goryeong",
+    "alamat": "2nd Floor, 1283 Daegaya-ro, Goryeong-eup, Goryeong, Gyeongsangbuk-do"
+  },
+  {
+    "nama": "An-Nur Seonnam Seongju",
+    "alamat": "2nd Floor, 1027 Naseon-ro, Seonnam-myeon, Seongju, Gyeongsangbuk-do"
+  },
+  {
+    "nama": "Al-Ihsan Waegwan",
+    "alamat": "2nd Floor, 198-17 Gongdan-ro, Waegwan, Chilgok-gun, Gyeongsangbuk-do"
+  },
+  {
+    "nama": "Pohang Islamic Center",
+    "alamat": "3rd Floor, 1032 Jenae-ri, Daesong-myeon, Nam-gu, Pohang, Gyeongsangbuk-do"
+  },
+  {
+    "nama": "Musholla Ar-Iman Yeongcheon",
+    "alamat": "2nd Floor, 19 Gangnam-gil, Wansan-dong, Yeongcheon, Gyeongsangbuk-do"
+  },
+  {
+    "nama": "Masjid Nurhidayah Anseong",
+    "alamat": "2nd Floor, 20 Sungin-dong, Anseong, Gyeonggi-do"
+  },
+  {
+    "nama": "Masjid Al-Mujahidin Incheon",
+    "alamat": "Unit 201, 444-1 Nonhyeon-dong, Namdong-gu, Incheon"
+  },
+  {
+    "nama": "Musholla At-Taubah Seosan",
+    "alamat": "2nd Floor, 16 Sijang 4-gil, Dongmun-dong, Seosan, Chungcheongnam-do"
+  },
+  {
+    "nama": "Mushola Al-Ikhlas Yeongam",
+    "alamat": "1651-1 Yongang-ri, Samho-eup, Yeongam, Jeollanam-do"
+  },
+  {
+    "nama": "At-Taubah Masjid Gwangju",
+    "alamat": "B1, 166 Hanamsandan 8beon-ro, Docheon-dong, Gwangsan-gu, Gwangju"
+  },
+  {
+    "nama": "Mushola Wali Songo Yeosu",
+    "alamat": "Unit 202, 33 Daegyo-ro, Daegyo-dong, Yeosu, Jeollanam-do"
+  },
+  {
+    "nama": "Masjid Anas Bin Malik Gunsan",
+    "alamat": "1st Floor, 47 Yojugan 1-gil, Osikdo-dong, Gunsan, Jeollabuk-do"
+  },
+  {
+    "nama": "Mushola Al-Hasan Jeongeup",
+    "alamat": "3rd Floor, 544-28 Sigi-dong, Jeongeup, Jeollabuk-do"
+  },
+  {
+    "nama": "Masjid Abu Bakar Jeonju",
+    "alamat": "1567-10 Inhu 2-dong, Deokjin-gu, Jeonju-si, Jeollabuk-do"
+  },
+  {
+    "nama": "Masjid Amar Bin Yaser Iksan",
+    "alamat": "3rd Floor, 140 Inbuk-ro, Jungang-dong, Iksan, Jeollabuk-do"
+  },
+  {
+    "nama": "Mushola Abu Huroiroh Wanju",
+    "alamat": "134-10 Bongdongdongseo-ro, Bongdong-eup, Wanju-gun, Jeollabuk-do"
+  },
+  {
+    "nama": "Surau Al-Hijrah Nonsan",
+    "alamat": "3rd Floor, 1039-17 Chwiam-dong, Nonsan, Chungcheongnam-do"
+  },
+  {
+    "nama": "Baburrahmah Masjid Ulsan",
+    "alamat": "2nd Floor, 1603-5 Samsan-dong, Nam-gu, Ulsan"
+  },
+  {
+    "nama": "Mushola Baiturrahman Jeju (Masjid Indonesia Jeju)",
+    "alamat": "22 Gwandeong-ro 15-gil, Ildoil-dong, Jeju-si, Jeju-do"
+  },
+  {
+    "nama": "Miftahul Jannah Masjid Yangsan",
+    "alamat": "3rd Floor, 11 Jangteo 1-gil, Jungang-dong, Yangsan, Gyeongsangnam-do"
+  },
+  {
+    "nama": "Al-Misbah Masjid Busan",
+    "alamat": "B1, Gwangjang-ro 37beon-gil, Gwaebeop-dong, Sasang-gu, Busan"
+  },
+  {
+    "nama": "Al-Pukyong Musholla Busan",
+    "alamat": "Unit 906, Yongso-ro, Daeyeon 3-dong, Nam-gu, Busan"
+  },
+  {
+    "nama": "Ulsan Islamic Center",
+    "alamat": "2nd Floor, 12 Sinbong-ro 21beon-gil, Mugeo-dong, Nam-gu, Ulsan"
+  },
+  {
+    "nama": "Al Jawahir Musholla Angang",
+    "alamat": "2nd Floor, 82 Bihwawon-ro, Angang-eup, Gyeongju, Gyeongsangbuk-do"
+  },
+  {
+    "nama": "Ezen Baitul Aman Masjid Gimpo",
+    "alamat": "92-38 Yuhyeonsaksi-ro, Yangchon-eup, Gimpo-si, Gyeonggi-do"
+  },
+  {
+    "nama": "Masjid Al Hikmah Gwangju",
+    "alamat": "8-15 Bia-ro 34beon-gil, Gwangsan-gu, Gwangju"
+  },
+  {
+    "nama": "Masjid Agung Baitul Ma'mur Daegu",
+    "alamat": "1340 Dalgubeol-daero, Dalseo-gu, Daegu"
+  },
+  {
+    "nama": "Masjid Al Hikmah Nonggong",
+    "alamat": "803-32 Buk-ri, Nonggong-eup, Dalseong-gun, Daegu"
+  },
+  {
+    "nama": "Masjid Al Mujahidin Jindong Masan",
+    "alamat": "3F, 664 Samjin-uigeo-daero, Masanhappo-gu, Changwon, Gyeongsangnam-do"
+  },
+  {
+    "nama": "Mushola Al Muttaqin Dasan",
+    "alamat": "74 Dasan-ro, Dasan-myeon, Goryeong-gun, Gyeongsangbuk-do"
+  },
+  {
+    "nama": "Masjid At-Taqwa Cheonan (Munhwa-dong)",
+    "alamat": "156-1 Munhwa-dong, Dongnam-gu, Cheonan, Chungcheongnam-do"
+  }
+]
