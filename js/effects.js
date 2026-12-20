@@ -92,6 +92,8 @@
     setInterval(() => apply(mode === "snow" ? 71 : mode === "rain" ? 61 : mode === "cloud" ? 3 : 0), 600000);
 })();
 (function () {
+    if (document.getElementById("fs-btn"))
+        return;
     const btn = document.createElement("button");
     btn.id = "fs-btn";
     btn.type = "button";
@@ -106,6 +108,16 @@
         document.exitFullscreen();
     else
         fsOn(); });
+    const menu = document.getElementById("moreMenuPopover");
+    const modal = document.getElementById("consultSheetModal");
+    let lastY = window.scrollY, scrollTimer = null;
+    function overlayOpen() { return (menu && !menu.classList.contains("hidden")) || (modal && !modal.classList.contains("hidden")); }
+    function syncFsBtn() { btn.classList.toggle("fs-hidden", overlayOpen()); }
+    [menu, modal].forEach(el => { if (el)
+        new MutationObserver(syncFsBtn).observe(el, { attributes: true, attributeFilter: ["class"] }); });
+    syncFsBtn();
+    window.addEventListener("scroll", () => { const y = window.scrollY; if (Math.abs(y - lastY) > 8)
+        btn.classList.add("fs-hidden"); lastY = y; clearTimeout(scrollTimer); scrollTimer = setTimeout(syncFsBtn, 700); }, { passive: true });
 })();
 (function () {
     const heads = [document.getElementById("jp-masthead") || document.querySelector("h1,h2")].filter(Boolean);
