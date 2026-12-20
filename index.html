@@ -1555,11 +1555,11 @@
           <div class="flex flex-wrap items-center gap-1.5 shrink-0">
             <button type="button" data-main-tab="TAB_SHELTER" class="motion-120 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white/75 hover:bg-white text-emerald-950 border border-slate-900/15 text-[11px] font-extrabold cursor-pointer">
               <i data-lucide="home" class="w-3 h-3 text-emerald-700"></i>
-              <span>Shelter (101)</span>
+              <span id="countShelterDir">Shelter</span>
             </button>
             <button type="button" data-main-tab="TAB_MASJID" class="motion-120 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white/75 hover:bg-white text-teal-950 border border-slate-900/15 text-[11px] font-extrabold cursor-pointer">
               <i data-lucide="moon-star" class="w-3 h-3 text-teal-700"></i>
-              <span>Masjid (45)</span>
+              <span id="countMasjidDir">Masjid</span>
             </button>
             <button type="button" data-main-tab="TAB_KAMUS" class="motion-120 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white text-[11px] font-extrabold cursor-pointer">
               <i data-lucide="languages" class="w-3 h-3 text-amber-300"></i>
@@ -1642,7 +1642,7 @@
       </div>
 
       <div class="flex items-center justify-between gap-2 pt-1">
-        <button id="btnGoAllSheltersFromConsult" type="button" class="motion-120 flex-1 py-2.5 px-3 rounded-[18px] bg-slate-900 hover:bg-slate-800 text-white text-xs font-extrabold cursor-pointer">Lihat Semua Shelter (101)</button>
+        <button id="btnGoAllSheltersFromConsult" type="button" class="motion-120 flex-1 py-2.5 px-3 rounded-[18px] bg-slate-900 hover:bg-slate-800 text-white text-xs font-extrabold cursor-pointer">Lihat Semua Shelter</button>
         <button id="btnCopyCommonShelters" type="button" class="motion-120 py-2.5 px-3.5 rounded-[18px] bg-white/45 hover:bg-white text-slate-800 text-xs font-bold cursor-pointer">Salin Nomor</button>
       </div>
     </div>
@@ -4338,5 +4338,6 @@ body{background:transparent!important}
  apply(); setInterval(apply,3600000);
 })();
 </script>
+<script>document.addEventListener("DOMContentLoaded",()=>{try{const s=document.getElementById("countShelterDir"),m=document.getElementById("countMasjidDir"),b=document.getElementById("btnGoAllSheltersFromConsult");if(s&&typeof SHELTER_CENTERS!=="undefined")s.textContent=`Shelter (${SHELTER_CENTERS.length})`;if(m&&typeof MOSQUES!=="undefined")m.textContent=`Masjid (${MOSQUES.length})`;if(b&&typeof SHELTER_CENTERS!=="undefined")b.textContent=`Lihat Semua Shelter (${SHELTER_CENTERS.length})`;}catch(e){}});</script>
 </body>
 </html>
