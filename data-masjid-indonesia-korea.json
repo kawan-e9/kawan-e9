@@ -1,394 +1,590 @@
 [
   {
     "nama": "Seoul Central Mosque (Masjid Pusat Seoul)",
-    "alamat": "서울특별시 용산구 우사단로10길 39"
+    "alamat": "서울특별시 용산구 우사단로10길 39",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9A%B0%EC%82%AC%EB%8B%A8%EB%A1%9C10%EA%B8%B8%2039",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9A%B0%EC%82%AC%EB%8B%A8%EB%A1%9C10%EA%B8%B8%2039"
   },
   {
     "nama": "Masjid Ansan",
-    "alamat": "경기도 안산시 단원구 원곡공원로 16-1"
+    "alamat": "경기도 안산시 단원구 원곡공원로 16-1",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EB%8B%A8%EC%9B%90%EA%B5%AC%20%EC%9B%90%EA%B3%A1%EA%B3%B5%EC%9B%90%EB%A1%9C%2016-1",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EB%8B%A8%EC%9B%90%EA%B5%AC%20%EC%9B%90%EA%B3%A1%EA%B3%B5%EC%9B%90%EB%A1%9C%2016-1"
   },
   {
     "nama": "Masjid Al-Barokah Hwaseong (Baran)",
-    "alamat": "경기도 화성시 향남읍 발안만세길 14"
+    "alamat": "경기도 화성시 향남읍 발안만세길 14",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%ED%96%A5%EB%82%A8%EC%9D%8D%20%EB%B0%9C%EC%95%88%EB%A7%8C%EC%84%B8%EA%B8%B8%2014",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%ED%96%A5%EB%82%A8%EC%9D%8D%20%EB%B0%9C%EC%95%88%EB%A7%8C%EC%84%B8%EA%B8%B8%2014"
   },
   {
     "nama": "Masjid Al-Ikhlas Pyeongtaek (Poseung)",
-    "alamat": "경기도 평택시 포승읍 여술1길 45"
+    "alamat": "경기도 평택시 포승읍 여술1길 45",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%89%ED%83%9D%EC%8B%9C%20%ED%8F%AC%EC%8A%B9%EC%9D%8D%20%EC%97%AC%EC%88%A01%EA%B8%B8%2045",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%89%ED%83%9D%EC%8B%9C%20%ED%8F%AC%EC%8A%B9%EC%9D%8D%20%EC%97%AC%EC%88%A01%EA%B8%B8%2045"
   },
   {
     "nama": "Masjid Al-Muhajirin Pyeongtaek",
-    "alamat": "경기도 평택시 평택 1로20번길 32 3층"
+    "alamat": "경기도 평택시 평택 1로20번길 32 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%89%ED%83%9D%EC%8B%9C%20%ED%8F%89%ED%83%9D%201%EB%A1%9C20%EB%B2%88%EA%B8%B8%2032%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%89%ED%83%9D%EC%8B%9C%20%ED%8F%89%ED%83%9D%201%EB%A1%9C20%EB%B2%88%EA%B8%B8%2032%203%EC%B8%B5"
   },
   {
     "nama": "Masjid Al-Muhajirin Siheung (Jeongwang)",
-    "alamat": "경기도 시흥시 정왕대로 233번길 19"
+    "alamat": "경기도 시흥시 정왕대로 233번길 19",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%8B%9C%ED%9D%A5%EC%8B%9C%20%EC%A0%95%EC%99%95%EB%8C%80%EB%A1%9C%20233%EB%B2%88%EA%B8%B8%2019",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%8B%9C%ED%9D%A5%EC%8B%9C%20%EC%A0%95%EC%99%95%EB%8C%80%EB%A1%9C%20233%EB%B2%88%EA%B8%B8%2019"
   },
   {
     "nama": "Masjid Darussalam Pocheon",
-    "alamat": "경기도 포천시 소흘읍 솔모루로 58"
+    "alamat": "경기도 포천시 소흘읍 솔모루로 58",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%AC%EC%B2%9C%EC%8B%9C%20%EC%86%8C%ED%9D%98%EC%9D%8D%20%EC%86%94%EB%AA%A8%EB%A3%A8%EB%A1%9C%2058",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%AC%EC%B2%9C%EC%8B%9C%20%EC%86%8C%ED%9D%98%EC%9D%8D%20%EC%86%94%EB%AA%A8%EB%A3%A8%EB%A1%9C%2058"
   },
   {
     "nama": "Masjid Al-Munawwarah Gwangju Gyeonggi",
-    "alamat": "경기도 광주시 곤지암읍 경충대로 731"
+    "alamat": "경기도 광주시 곤지암읍 경충대로 731",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B4%91%EC%A3%BC%EC%8B%9C%20%EA%B3%A4%EC%A7%80%EC%95%94%EC%9D%8D%20%EA%B2%BD%EC%B6%A9%EB%8C%80%EB%A1%9C%20731",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B4%91%EC%A3%BC%EC%8B%9C%20%EA%B3%A4%EC%A7%80%EC%95%94%EC%9D%8D%20%EA%B2%BD%EC%B6%A9%EB%8C%80%EB%A1%9C%20731"
   },
   {
     "nama": "Anyang Islamic Center",
-    "alamat": "경기도 안양시 만안구 안양로 314"
+    "alamat": "경기도 안양시 만안구 안양로 314",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%96%91%EC%8B%9C%20%EB%A7%8C%EC%95%88%EA%B5%AC%20%EC%95%88%EC%96%91%EB%A1%9C%20314",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%96%91%EC%8B%9C%20%EB%A7%8C%EC%95%88%EA%B5%AC%20%EC%95%88%EC%96%91%EB%A1%9C%20314"
   },
   {
     "nama": "Incheon Islamic Center (Bupyeong)",
-    "alamat": "인천광역시 부평구 부평대로 32"
+    "alamat": "인천광역시 부평구 부평대로 32",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%80%ED%8F%89%EA%B5%AC%20%EB%B6%80%ED%8F%89%EB%8C%80%EB%A1%9C%2032",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%80%ED%8F%89%EA%B5%AC%20%EB%B6%80%ED%8F%89%EB%8C%80%EB%A1%9C%2032"
   },
   {
     "nama": "Incheon Islamic Center (Michuhol-gu)",
-    "alamat": "인천광역시 미추홀구 경인로 177"
+    "alamat": "인천광역시 미추홀구 경인로 177",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%AF%B8%EC%B6%94%ED%99%80%EA%B5%AC%20%EA%B2%BD%EC%9D%B8%EB%A1%9C%20177",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%AF%B8%EC%B6%94%ED%99%80%EA%B5%AC%20%EA%B2%BD%EC%9D%B8%EB%A1%9C%20177"
   },
   {
     "nama": "Masjid Ar-Royyan Mugeuk",
-    "alamat": "충청북도 음성군 금왕읍 무극리 105-1"
+    "alamat": "충청북도 음성군 금왕읍 무극리 105-1",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%9D%8C%EC%84%B1%EA%B5%B0%20%EA%B8%88%EC%99%95%EC%9D%8D%20%EB%AC%B4%EA%B7%B9%EB%A6%AC%20105-1",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%9D%8C%EC%84%B1%EA%B5%B0%20%EA%B8%88%EC%99%95%EC%9D%8D%20%EB%AC%B4%EA%B7%B9%EB%A6%AC%20105-1"
   },
   {
     "nama": "Mushola Nurul Jadid (Chungju)",
-    "alamat": "충청북도 충주시 지현동 362"
+    "alamat": "충청북도 충주시 지현동 362",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B6%A9%EC%A3%BC%EC%8B%9C%20%EC%A7%80%ED%98%84%EB%8F%99%20362",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B6%A9%EC%A3%BC%EC%8B%9C%20%EC%A7%80%ED%98%84%EB%8F%99%20362"
   },
   {
     "nama": "Cheongju Islamic Center (Ochang)",
-    "alamat": "충청북도 청주시 청원구 오창읍 중심상업로 32"
+    "alamat": "충청북도 청주시 청원구 오창읍 중심상업로 32",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%B2%AD%EC%9B%90%EA%B5%AC%20%EC%98%A4%EC%B0%BD%EC%9D%8D%20%EC%A4%91%EC%8B%AC%EC%83%81%EC%97%85%EB%A1%9C%2032",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%B2%AD%EC%9B%90%EA%B5%AC%20%EC%98%A4%EC%B0%BD%EC%9D%8D%20%EC%A4%91%EC%8B%AC%EC%83%81%EC%97%85%EB%A1%9C%2032"
   },
   {
     "nama": "Masjid Al-Ittihad Cheonan (Seongjeong)",
-    "alamat": "충청남도 천안시 서북구 성정중7길 12"
+    "alamat": "충청남도 천안시 서북구 성정중7길 12",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EC%84%B1%EC%A0%95%EC%A4%917%EA%B8%B8%2012",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EC%84%B1%EC%A0%95%EC%A4%917%EA%B8%B8%2012"
   },
   {
     "nama": "Masjid Al-Falah Asan (Sinchang)",
-    "alamat": "충청남도 아산시 신창면 온천대로 785"
+    "alamat": "충청남도 아산시 신창면 온천대로 785",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%95%84%EC%82%B0%EC%8B%9C%20%EC%8B%A0%EC%B0%BD%EB%A9%B4%20%EC%98%A8%EC%B2%9C%EB%8C%80%EB%A1%9C%20785",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%95%84%EC%82%B0%EC%8B%9C%20%EC%8B%A0%EC%B0%BD%EB%A9%B4%20%EC%98%A8%EC%B2%9C%EB%8C%80%EB%A1%9C%20785"
   },
   {
     "nama": "Masjid An Noor Daejeon (Dong-gu)",
-    "alamat": "대전광역시 동구 대전로 770"
+    "alamat": "대전광역시 동구 대전로 770",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC%20%EB%8C%80%EC%A0%84%EB%A1%9C%20770",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC%20%EB%8C%80%EC%A0%84%EB%A1%9C%20770"
   },
   {
     "nama": "Jeonju Abu Bakr Al-Seddiq Mosque",
-    "alamat": "전북특별자치도 전주시 덕진구 백제대로 567"
+    "alamat": "전북특별자치도 전주시 덕진구 백제대로 567",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%84%EC%A3%BC%EC%8B%9C%20%EB%8D%95%EC%A7%84%EA%B5%AC%20%EB%B0%B1%EC%A0%9C%EB%8C%80%EB%A1%9C%20567",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%84%EC%A3%BC%EC%8B%9C%20%EB%8D%95%EC%A7%84%EA%B5%AC%20%EB%B0%B1%EC%A0%9C%EB%8C%80%EB%A1%9C%20567"
   },
   {
     "nama": "Gwangju Islamic Center (Wolgok / Hanam)",
-    "alamat": "광주광역시 광산구 사암로 216번길 18"
+    "alamat": "광주광역시 광산구 사암로 216번길 18",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%EC%82%AC%EC%95%94%EB%A1%9C%20216%EB%B2%88%EA%B8%B8%2018",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%EC%82%AC%EC%95%94%EB%A1%9C%20216%EB%B2%88%EA%B8%B8%2018"
   },
   {
     "nama": "Masjid AL-Ishlah Pyeongdong",
-    "alamat": "광주광역시 광산구 평동로 851, 선양빌딩, 5층"
+    "alamat": "광주광역시 광산구 평동로 851, 선양빌딩, 5층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%ED%8F%89%EB%8F%99%EB%A1%9C%20851%2C%20%EC%84%A0%EC%96%91%EB%B9%8C%EB%94%A9%2C%205%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%ED%8F%89%EB%8F%99%EB%A1%9C%20851%2C%20%EC%84%A0%EC%96%91%EB%B9%8C%EB%94%A9%2C%205%EC%B8%B5"
   },
   {
     "nama": "Daegu Islamic Center (Seongseo)",
-    "alamat": "대구광역시 달서구 성서공단로 217"
+    "alamat": "대구광역시 달서구 성서공단로 217",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC%20%EC%84%B1%EC%84%9C%EA%B3%B5%EB%8B%A8%EB%A1%9C%20217",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC%20%EC%84%B1%EC%84%9C%EA%B3%B5%EB%8B%A8%EB%A1%9C%20217"
   },
   {
     "nama": "Masjid Al-Amin Gumi (Indong)",
-    "alamat": "경상북도 구미시 인동중앙로 3길 22"
+    "alamat": "경상북도 구미시 인동중앙로 3길 22",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EC%9D%B8%EB%8F%99%EC%A4%91%EC%95%99%EB%A1%9C%203%EA%B8%B8%2022",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EC%9D%B8%EB%8F%99%EC%A4%91%EC%95%99%EB%A1%9C%203%EA%B8%B8%2022"
   },
   {
     "nama": "Masjid Ar-Rahman Pohang",
-    "alamat": "경북 포항시 북구 신흥동 823-21"
+    "alamat": "경북 포항시 북구 신흥동 823-21",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EB%B6%81%20%ED%8F%AC%ED%95%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC%20%EC%8B%A0%ED%9D%A5%EB%8F%99%20823-21",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EB%B6%81%20%ED%8F%AC%ED%95%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC%20%EC%8B%A0%ED%9D%A5%EB%8F%99%20823-21"
   },
   {
     "nama": "Masjid Al-Barokah Gimhae",
-    "alamat": "경상남도 김해시 분성로 317번길 7 1층"
+    "alamat": "경상남도 김해시 분성로 317번길 7 1층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EA%B9%80%ED%95%B4%EC%8B%9C%20%EB%B6%84%EC%84%B1%EB%A1%9C%20317%EB%B2%88%EA%B8%B8%207%201%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EA%B9%80%ED%95%B4%EC%8B%9C%20%EB%B6%84%EC%84%B1%EB%A1%9C%20317%EB%B2%88%EA%B8%B8%207%201%EC%B8%B5"
   },
   {
     "nama": "Masjid Sunan Kalijogo",
-    "alamat": "경상남도 창원시 진해구 남의로98 (두동1층)"
+    "alamat": "경상남도 창원시 진해구 남의로98 (두동1층)",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EC%A7%84%ED%95%B4%EA%B5%AC%20%EB%82%A8%EC%9D%98%EB%A1%9C98%20%28%EB%91%90%EB%8F%991%EC%B8%B5%29",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EC%A7%84%ED%95%B4%EA%B5%AC%20%EB%82%A8%EC%9D%98%EB%A1%9C98%20%28%EB%91%90%EB%8F%991%EC%B8%B5%29"
   },
   {
     "nama": "Masjid Baitussalam Haman",
-    "alamat": "경상남도 함안군 가야읍 말산리 601-4"
+    "alamat": "경상남도 함안군 가야읍 말산리 601-4",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%ED%95%A8%EC%95%88%EA%B5%B0%20%EA%B0%80%EC%95%BC%EC%9D%8D%20%EB%A7%90%EC%82%B0%EB%A6%AC%20601-4",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%ED%95%A8%EC%95%88%EA%B5%B0%20%EA%B0%80%EC%95%BC%EC%9D%8D%20%EB%A7%90%EC%82%B0%EB%A6%AC%20601-4"
   },
   {
     "nama": "Masjid Hidayatullah Jangnim Busan",
-    "alamat": "부산광역시 사하구 장림번영로 6 3층"
+    "alamat": "부산광역시 사하구 장림번영로 6 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%82%AC%ED%95%98%EA%B5%AC%20%EC%9E%A5%EB%A6%BC%EB%B2%88%EC%98%81%EB%A1%9C%206%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%82%AC%ED%95%98%EA%B5%AC%20%EC%9E%A5%EB%A6%BC%EB%B2%88%EC%98%81%EB%A1%9C%206%203%EC%B8%B5"
   },
   {
     "nama": "Masjid Bahrul Hidayah Nampo",
-    "alamat": "부산시 중구 중구로 6번길 6-1, 2층"
+    "alamat": "부산시 중구 중구로 6번길 6-1, 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%A4%91%EA%B5%AC%EB%A1%9C%206%EB%B2%88%EA%B8%B8%206-1%2C%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%A4%91%EA%B5%AC%EB%A1%9C%206%EB%B2%88%EA%B8%B8%206-1%2C%202%EC%B8%B5"
   },
   {
     "nama": "Busan Al-Fatah Mosque (Namsan-dong)",
-    "alamat": "부산광역시 금정구 금단로 113번길 30-1"
+    "alamat": "부산광역시 금정구 금단로 113번길 30-1",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EA%B8%88%EB%8B%A8%EB%A1%9C%20113%EB%B2%88%EA%B8%B8%2030-1",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%EA%B8%88%EB%8B%A8%EB%A1%9C%20113%EB%B2%88%EA%B8%B8%2030-1"
   },
   {
     "nama": "Masjid Al Anwar (Incheon Seogu)",
-    "alamat": "인천광역시 서구 거북로119번길 4"
+    "alamat": "인천광역시 서구 거북로119번길 4",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC%20%EA%B1%B0%EB%B6%81%EB%A1%9C119%EB%B2%88%EA%B8%B8%204",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC%20%EA%B1%B0%EB%B6%81%EB%A1%9C119%EB%B2%88%EA%B8%B8%204"
   },
   {
     "nama": "Masjid Al Khaliq Gimcheon",
-    "alamat": "경상북도 김천시 자산로 93-2"
+    "alamat": "경상북도 김천시 자산로 93-2",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B9%80%EC%B2%9C%EC%8B%9C%20%EC%9E%90%EC%82%B0%EB%A1%9C%2093-2",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B9%80%EC%B2%9C%EC%8B%9C%20%EC%9E%90%EC%82%B0%EB%A1%9C%2093-2"
   },
   {
     "nama": "Masjid Al Ikhlas Yongin",
-    "alamat": "경기도 용인시 처인구 백옥대로 1137, (김량장동) 3층"
+    "alamat": "경기도 용인시 처인구 백옥대로 1137, (김량장동) 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC%20%EB%B0%B1%EC%98%A5%EB%8C%80%EB%A1%9C%201137%2C%20%28%EA%B9%80%EB%9F%89%EC%9E%A5%EB%8F%99%29%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC%20%EB%B0%B1%EC%98%A5%EB%8C%80%EB%A1%9C%201137%2C%20%28%EA%B9%80%EB%9F%89%EC%9E%A5%EB%8F%99%29%203%EC%B8%B5"
   },
   {
     "nama": "Masjid Al-Kautsar Gyeongju",
-    "alamat": "경상북도 경주시 원화로281번길 22 2층"
+    "alamat": "경상북도 경주시 원화로281번길 22 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B2%BD%EC%A3%BC%EC%8B%9C%20%EC%9B%90%ED%99%94%EB%A1%9C281%EB%B2%88%EA%B8%B8%2022%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B2%BD%EC%A3%BC%EC%8B%9C%20%EC%9B%90%ED%99%94%EB%A1%9C281%EB%B2%88%EA%B8%B8%2022%202%EC%B8%B5"
   },
   {
     "nama": "Boryeong Islamic Center",
-    "alamat": "충청남도 보령시 상설시장길 29"
+    "alamat": "충청남도 보령시 상설시장길 29",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EB%B3%B4%EB%A0%B9%EC%8B%9C%20%EC%83%81%EC%84%A4%EC%8B%9C%EC%9E%A5%EA%B8%B8%2029",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EB%B3%B4%EB%A0%B9%EC%8B%9C%20%EC%83%81%EC%84%A4%EC%8B%9C%EC%9E%A5%EA%B8%B8%2029"
   },
   {
     "nama": "Masjid Al Kautsar Noksan",
-    "alamat": "부산광역시 강서구 송정길 180"
+    "alamat": "부산광역시 강서구 송정길 180",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B0%95%EC%84%9C%EA%B5%AC%20%EC%86%A1%EC%A0%95%EA%B8%B8%20180",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B0%95%EC%84%9C%EA%B5%AC%20%EC%86%A1%EC%A0%95%EA%B8%B8%20180"
   },
   {
     "nama": "Masjid Sayyidina Bilal",
-    "alamat": "경상남도 창원시 성산구 중앙동 31-15"
+    "alamat": "경상남도 창원시 성산구 중앙동 31-15",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EC%84%B1%EC%82%B0%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8F%99%2031-15",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EC%84%B1%EC%82%B0%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8F%99%2031-15"
   },
   {
     "nama": "Masjid Mubarok Jinju",
-    "alamat": "경상남도 진주시 일반성면 동부로 1946, CU 2층"
+    "alamat": "경상남도 진주시 일반성면 동부로 1946, CU 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%A7%84%EC%A3%BC%EC%8B%9C%20%EC%9D%BC%EB%B0%98%EC%84%B1%EB%A9%B4%20%EB%8F%99%EB%B6%80%EB%A1%9C%201946%2C%20CU%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%A7%84%EC%A3%BC%EC%8B%9C%20%EC%9D%BC%EB%B0%98%EC%84%B1%EB%A9%B4%20%EB%8F%99%EB%B6%80%EB%A1%9C%201946%2C%20CU%202%EC%B8%B5"
   },
   {
     "nama": "Masjid Uwais Al-Qorni",
-    "alamat": "경상남도 양산시 서창로 98 (면동)"
+    "alamat": "경상남도 양산시 서창로 98 (면동)",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%96%91%EC%82%B0%EC%8B%9C%20%EC%84%9C%EC%B0%BD%EB%A1%9C%2098%20%28%EB%A9%B4%EB%8F%99%29",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%96%91%EC%82%B0%EC%8B%9C%20%EC%84%9C%EC%B0%BD%EB%A1%9C%2098%20%28%EB%A9%B4%EB%8F%99%29"
   },
   {
     "nama": "Masjid An-Nur Samcheonpo",
-    "alamat": "경상남도 사천시 동금동 새시장길 10 (3층)"
+    "alamat": "경상남도 사천시 동금동 새시장길 10 (3층)",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%82%AC%EC%B2%9C%EC%8B%9C%20%EB%8F%99%EA%B8%88%EB%8F%99%20%EC%83%88%EC%8B%9C%EC%9E%A5%EA%B8%B8%2010%20%283%EC%B8%B5%29",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%82%AC%EC%B2%9C%EC%8B%9C%20%EB%8F%99%EA%B8%88%EB%8F%99%20%EC%83%88%EC%8B%9C%EC%9E%A5%EA%B8%B8%2010%20%283%EC%B8%B5%29"
   },
   {
     "nama": "Masjid Babussalam Jeonggwan",
-    "alamat": "부산광역시 기장군 정관읍 정관로 829"
+    "alamat": "부산광역시 기장군 정관읍 정관로 829",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B8%B0%EC%9E%A5%EA%B5%B0%20%EC%A0%95%EA%B4%80%EC%9D%8D%20%EC%A0%95%EA%B4%80%EB%A1%9C%20829",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B8%B0%EC%9E%A5%EA%B5%B0%20%EC%A0%95%EA%B4%80%EC%9D%8D%20%EC%A0%95%EA%B4%80%EB%A1%9C%20829"
   },
   {
     "nama": "Masjid Al-Huda Gumi",
-    "alamat": "경북 구미시 원평동 1037-30"
+    "alamat": "경북 구미시 원평동 1037-30",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EB%B6%81%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EC%9B%90%ED%8F%89%EB%8F%99%201037-30",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EB%B6%81%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EC%9B%90%ED%8F%89%EB%8F%99%201037-30"
   },
   {
     "nama": "Masjid At-Taqwa Cheonan",
-    "alamat": "충청남도 천안시 동남구 은행길 18"
+    "alamat": "충청남도 천안시 동남구 은행길 18",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EB%8F%99%EB%82%A8%EA%B5%AC%20%EC%9D%80%ED%96%89%EA%B8%B8%2018",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EB%8F%99%EB%82%A8%EA%B5%AC%20%EC%9D%80%ED%96%89%EA%B8%B8%2018"
   },
   {
     "nama": "Masjid Darussalam Baran",
-    "alamat": "경기도 화성시 향남읍 평리 89-15 4층 404호"
+    "alamat": "경기도 화성시 향남읍 평리 89-15 4층 404호",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%ED%96%A5%EB%82%A8%EC%9D%8D%20%ED%8F%89%EB%A6%AC%2089-15%204%EC%B8%B5%20404%ED%98%B8",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%ED%96%A5%EB%82%A8%EC%9D%8D%20%ED%8F%89%EB%A6%AC%2089-15%204%EC%B8%B5%20404%ED%98%B8"
   },
   {
     "nama": "Masjid Abdurrahman Bin Auf",
-    "alamat": "경기도 김포시 통진읍 조강로 30 3층"
+    "alamat": "경기도 김포시 통진읍 조강로 30 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B9%80%ED%8F%AC%EC%8B%9C%20%ED%86%B5%EC%A7%84%EC%9D%8D%20%EC%A1%B0%EA%B0%95%EB%A1%9C%2030%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B9%80%ED%8F%AC%EC%8B%9C%20%ED%86%B5%EC%A7%84%EC%9D%8D%20%EC%A1%B0%EA%B0%95%EB%A1%9C%2030%203%EC%B8%B5"
   },
   {
     "nama": "Masjid Al Ikhlas Uijeongbu",
-    "alamat": "경기도 의정부시 서민로132번길 19, 2층"
+    "alamat": "경기도 의정부시 서민로132번길 19, 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C%20%EC%84%9C%EB%AF%BC%EB%A1%9C132%EB%B2%88%EA%B8%B8%2019%2C%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C%20%EC%84%9C%EB%AF%BC%EB%A1%9C132%EB%B2%88%EA%B8%B8%2019%2C%202%EC%B8%B5"
   },
   {
     "nama": "Masjid Al-Falah IKMI (Masjid Indonesia Seoul)",
-    "alamat": "21 Singil-ro 60da-gil, Yeongdeungpo-gu, Seoul"
+    "alamat": "21 Singil-ro 60da-gil, Yeongdeungpo-gu, Seoul",
+    "kakao_map": "https://map.kakao.com/link/search/21%20Singil-ro%2060da-gil%2C%20Yeongdeungpo-gu%2C%20Seoul",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=21%20Singil-ro%2060da-gil%2C%20Yeongdeungpo-gu%2C%20Seoul"
   },
   {
     "nama": "Pocheon Songwoori Masjid",
-    "alamat": "10-1 Solmoru-ro 98beon-gil, Sohol-eup, Pocheon-si, Gyeonggi-do"
+    "alamat": "10-1 Solmoru-ro 98beon-gil, Sohol-eup, Pocheon-si, Gyeonggi-do",
+    "kakao_map": "https://map.kakao.com/link/search/10-1%20Solmoru-ro%2098beon-gil%2C%20Sohol-eup%2C%20Pocheon-si%2C%20Gyeonggi-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=10-1%20Solmoru-ro%2098beon-gil%2C%20Sohol-eup%2C%20Pocheon-si%2C%20Gyeonggi-do"
   },
   {
     "nama": "Gyeonggi Gwangju Masjid",
-    "alamat": "10 Yeokdong-ro 34beon-gil, Yeok-dong, Gwangju-si, Gyeonggi-do"
+    "alamat": "10 Yeokdong-ro 34beon-gil, Yeok-dong, Gwangju-si, Gyeonggi-do",
+    "kakao_map": "https://map.kakao.com/link/search/10%20Yeokdong-ro%2034beon-gil%2C%20Yeok-dong%2C%20Gwangju-si%2C%20Gyeonggi-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=10%20Yeokdong-ro%2034beon-gil%2C%20Yeok-dong%2C%20Gwangju-si%2C%20Gyeonggi-do"
   },
   {
     "nama": "Paju Masjid",
-    "alamat": "89-52 Tongil-ro 620beon-gil, Wollong-myeon, Paju-si, Gyeonggi-do"
+    "alamat": "89-52 Tongil-ro 620beon-gil, Wollong-myeon, Paju-si, Gyeonggi-do",
+    "kakao_map": "https://map.kakao.com/link/search/89-52%20Tongil-ro%20620beon-gil%2C%20Wollong-myeon%2C%20Paju-si%2C%20Gyeonggi-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=89-52%20Tongil-ro%20620beon-gil%2C%20Wollong-myeon%2C%20Paju-si%2C%20Gyeonggi-do"
   },
   {
     "nama": "Gimpo Masjid",
-    "alamat": "329 Wolha-ro, Tongjin-eup, Gimpo-si, Gyeonggi-do"
+    "alamat": "329 Wolha-ro, Tongjin-eup, Gimpo-si, Gyeonggi-do",
+    "kakao_map": "https://map.kakao.com/link/search/329%20Wolha-ro%2C%20Tongjin-eup%2C%20Gimpo-si%2C%20Gyeonggi-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=329%20Wolha-ro%2C%20Tongjin-eup%2C%20Gimpo-si%2C%20Gyeonggi-do"
   },
   {
     "nama": "Daejeon Masjid",
-    "alamat": "2nd floor, 193 Daehak-ro, Eoeun-dong, Yuseong-gu, Daejeon"
+    "alamat": "2nd floor, 193 Daehak-ro, Eoeun-dong, Yuseong-gu, Daejeon",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20floor%2C%20193%20Daehak-ro%2C%20Eoeun-dong%2C%20Yuseong-gu%2C%20Daejeon",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20floor%2C%20193%20Daehak-ro%2C%20Eoeun-dong%2C%20Yuseong-gu%2C%20Daejeon"
   },
   {
     "nama": "Jeonju Masjid",
-    "alamat": "31 Baek-dong 6-gil, Inhu 2-dong, Deokjin-gu, Jeonju, Jeollabuk-do"
+    "alamat": "31 Baek-dong 6-gil, Inhu 2-dong, Deokjin-gu, Jeonju, Jeollabuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/31%20Baek-dong%206-gil%2C%20Inhu%202-dong%2C%20Deokjin-gu%2C%20Jeonju%2C%20Jeollabuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=31%20Baek-dong%206-gil%2C%20Inhu%202-dong%2C%20Deokjin-gu%2C%20Jeonju%2C%20Jeollabuk-do"
   },
   {
     "nama": "Islam Usman Daegu Masjid",
-    "alamat": "3 Waryong-ro 54-gil, Jukjeon-dong, Dalseo-gu, Daegu"
+    "alamat": "3 Waryong-ro 54-gil, Jukjeon-dong, Dalseo-gu, Daegu",
+    "kakao_map": "https://map.kakao.com/link/search/3%20Waryong-ro%2054-gil%2C%20Jukjeon-dong%2C%20Dalseo-gu%2C%20Daegu",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=3%20Waryong-ro%2054-gil%2C%20Jukjeon-dong%2C%20Dalseo-gu%2C%20Daegu"
   },
   {
     "nama": "Gimhae Masjid",
-    "alamat": "1st floor, 7 Bunseong-ro 317beon-gil, Seosang-dong, Gimhae, Gyeongsangnam-do"
+    "alamat": "1st floor, 7 Bunseong-ro 317beon-gil, Seosang-dong, Gimhae, Gyeongsangnam-do",
+    "kakao_map": "https://map.kakao.com/link/search/1st%20floor%2C%207%20Bunseong-ro%20317beon-gil%2C%20Seosang-dong%2C%20Gimhae%2C%20Gyeongsangnam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=1st%20floor%2C%207%20Bunseong-ro%20317beon-gil%2C%20Seosang-dong%2C%20Gimhae%2C%20Gyeongsangnam-do"
   },
   {
     "nama": "Changwon Masjid",
-    "alamat": "8-1 Oedongballim-ro 80beon-gil, Jungang-dong, Seongsan-gu, Changwon, Gyeongsangnam-do"
+    "alamat": "8-1 Oedongballim-ro 80beon-gil, Jungang-dong, Seongsan-gu, Changwon, Gyeongsangnam-do",
+    "kakao_map": "https://map.kakao.com/link/search/8-1%20Oedongballim-ro%2080beon-gil%2C%20Jungang-dong%2C%20Seongsan-gu%2C%20Changwon%2C%20Gyeongsangnam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=8-1%20Oedongballim-ro%2080beon-gil%2C%20Jungang-dong%2C%20Seongsan-gu%2C%20Changwon%2C%20Gyeongsangnam-do"
   },
   {
     "nama": "Jeonnam Gwangju Masjid",
-    "alamat": "2-12 Yangsanje-ro 137beon-gil, Yangsan-dong, Buk-gu, Gwangju"
+    "alamat": "2-12 Yangsanje-ro 137beon-gil, Yangsan-dong, Buk-gu, Gwangju",
+    "kakao_map": "https://map.kakao.com/link/search/2-12%20Yangsanje-ro%20137beon-gil%2C%20Yangsan-dong%2C%20Buk-gu%2C%20Gwangju",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2-12%20Yangsanje-ro%20137beon-gil%2C%20Yangsan-dong%2C%20Buk-gu%2C%20Gwangju"
   },
   {
     "nama": "Jeju Masjid",
-    "alamat": "Unit 1208, 17-2 Wonnohyeong 6-gil, Nohyeong-dong, Jeju-si, Jeju-do"
+    "alamat": "Unit 1208, 17-2 Wonnohyeong 6-gil, Nohyeong-dong, Jeju-si, Jeju-do",
+    "kakao_map": "https://map.kakao.com/link/search/Unit%201208%2C%2017-2%20Wonnohyeong%206-gil%2C%20Nohyeong-dong%2C%20Jeju-si%2C%20Jeju-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=Unit%201208%2C%2017-2%20Wonnohyeong%206-gil%2C%20Nohyeong-dong%2C%20Jeju-si%2C%20Jeju-do"
   },
   {
     "nama": "Namyang Masjid",
-    "alamat": "4th Floor, 83 Namyangsijang-ro, Namyang-eup, Hwaseong-si, Gyeonggi-do"
+    "alamat": "4th Floor, 83 Namyangsijang-ro, Namyang-eup, Hwaseong-si, Gyeonggi-do",
+    "kakao_map": "https://map.kakao.com/link/search/4th%20Floor%2C%2083%20Namyangsijang-ro%2C%20Namyang-eup%2C%20Hwaseong-si%2C%20Gyeonggi-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=4th%20Floor%2C%2083%20Namyangsijang-ro%2C%20Namyang-eup%2C%20Hwaseong-si%2C%20Gyeonggi-do"
   },
   {
     "nama": "Al-Madina Siheung",
-    "alamat": "B1, 146 Gyeonggigwagidae-ro, Jeongwang 1-dong, Siheung-si, Gyeonggi-do"
+    "alamat": "B1, 146 Gyeonggigwagidae-ro, Jeongwang 1-dong, Siheung-si, Gyeonggi-do",
+    "kakao_map": "https://map.kakao.com/link/search/B1%2C%20146%20Gyeonggigwagidae-ro%2C%20Jeongwang%201-dong%2C%20Siheung-si%2C%20Gyeonggi-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=B1%2C%20146%20Gyeonggigwagidae-ro%2C%20Jeongwang%201-dong%2C%20Siheung-si%2C%20Gyeonggi-do"
   },
   {
     "nama": "Al-Hidayah Gimhae",
-    "alamat": "2nd Floor, 10 Saman-ro 77beon-gil, Saman-dong, Gimhae, Gyeongsangnam-do"
+    "alamat": "2nd Floor, 10 Saman-ro 77beon-gil, Saman-dong, Gimhae, Gyeongsangnam-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%2010%20Saman-ro%2077beon-gil%2C%20Saman-dong%2C%20Gimhae%2C%20Gyeongsangnam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%2010%20Saman-ro%2077beon-gil%2C%20Saman-dong%2C%20Gimhae%2C%20Gyeongsangnam-do"
   },
   {
     "nama": "At-Taqwa Okpo Geoje",
-    "alamat": "2nd Floor, 54 Okpojungang-ro, Okpo 2-dong, Geoje-si, Gyeongsangnam-do"
+    "alamat": "2nd Floor, 54 Okpojungang-ro, Okpo 2-dong, Geoje-si, Gyeongsangnam-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%2054%20Okpojungang-ro%2C%20Okpo%202-dong%2C%20Geoje-si%2C%20Gyeongsangnam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%2054%20Okpojungang-ro%2C%20Okpo%202-dong%2C%20Geoje-si%2C%20Gyeongsangnam-do"
   },
   {
     "nama": "Bahrul Islah Mosque Tongyeong",
-    "alamat": "2nd Floor, 390 Tongyeonghaean-ro, Jeongryang-dong, Tongyeong-si, Gyeongsangnam-do"
+    "alamat": "2nd Floor, 390 Tongyeonghaean-ro, Jeongryang-dong, Tongyeong-si, Gyeongsangnam-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%20390%20Tongyeonghaean-ro%2C%20Jeongryang-dong%2C%20Tongyeong-si%2C%20Gyeongsangnam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%20390%20Tongyeonghaean-ro%2C%20Jeongryang-dong%2C%20Tongyeong-si%2C%20Gyeongsangnam-do"
   },
   {
     "nama": "Islam Haman Center",
-    "alamat": "2nd Floor, 54 Namgyeong-gil, Gaya-eup, Haman, Gyeongsangnam-do"
+    "alamat": "2nd Floor, 54 Namgyeong-gil, Gaya-eup, Haman, Gyeongsangnam-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%2054%20Namgyeong-gil%2C%20Gaya-eup%2C%20Haman%2C%20Gyeongsangnam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%2054%20Namgyeong-gil%2C%20Gaya-eup%2C%20Haman%2C%20Gyeongsangnam-do"
   },
   {
     "nama": "Al-Amin Daegu",
-    "alamat": "4th Floor, 1238 Dalgubeol-daero, Igok-dong, Dalseo-gu, Daegu"
+    "alamat": "4th Floor, 1238 Dalgubeol-daero, Igok-dong, Dalseo-gu, Daegu",
+    "kakao_map": "https://map.kakao.com/link/search/4th%20Floor%2C%201238%20Dalgubeol-daero%2C%20Igok-dong%2C%20Dalseo-gu%2C%20Daegu",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=4th%20Floor%2C%201238%20Dalgubeol-daero%2C%20Igok-dong%2C%20Dalseo-gu%2C%20Daegu"
   },
   {
     "nama": "Permata Islamic Center Daegu",
-    "alamat": "B1, 194 Seongseoseo-ro, Igok-dong, Dalseo-gu, Daegu"
+    "alamat": "B1, 194 Seongseoseo-ro, Igok-dong, Dalseo-gu, Daegu",
+    "kakao_map": "https://map.kakao.com/link/search/B1%2C%20194%20Seongseoseo-ro%2C%20Igok-dong%2C%20Dalseo-gu%2C%20Daegu",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=B1%2C%20194%20Seongseoseo-ro%2C%20Igok-dong%2C%20Dalseo-gu%2C%20Daegu"
   },
   {
     "nama": "At-Taubah Mosque Guji",
-    "alamat": "2nd Floor, 38 Dalseong2cha-dong 2-ro, Guji-myeon, Dalseong-gun, Daegu"
+    "alamat": "2nd Floor, 38 Dalseong2cha-dong 2-ro, Guji-myeon, Dalseong-gun, Daegu",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%2038%20Dalseong2cha-dong%202-ro%2C%20Guji-myeon%2C%20Dalseong-gun%2C%20Daegu",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%2038%20Dalseong2cha-dong%202-ro%2C%20Guji-myeon%2C%20Dalseong-gun%2C%20Daegu"
   },
   {
     "nama": "Al-Azhar Islamic Center Gyeongsan",
-    "alamat": "2nd Floor, 25 Gongdan 6-ro 24-gil, Jillyang-eup, Gyeongsan, Gyeongsangbuk-do"
+    "alamat": "2nd Floor, 25 Gongdan 6-ro 24-gil, Jillyang-eup, Gyeongsan, Gyeongsangbuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%2025%20Gongdan%206-ro%2024-gil%2C%20Jillyang-eup%2C%20Gyeongsan%2C%20Gyeongsangbuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%2025%20Gongdan%206-ro%2024-gil%2C%20Jillyang-eup%2C%20Gyeongsan%2C%20Gyeongsangbuk-do"
   },
   {
     "nama": "Baitul Noor Gyeongju",
-    "alamat": "2208-60 Saneom-ro, Oedong-eup, Gyeongju, Gyeongsangbuk-do"
+    "alamat": "2208-60 Saneom-ro, Oedong-eup, Gyeongju, Gyeongsangbuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/2208-60%20Saneom-ro%2C%20Oedong-eup%2C%20Gyeongju%2C%20Gyeongsangbuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2208-60%20Saneom-ro%2C%20Oedong-eup%2C%20Gyeongju%2C%20Gyeongsangbuk-do"
   },
   {
     "nama": "Al-Mu'min Goryeong",
-    "alamat": "2nd Floor, 1283 Daegaya-ro, Goryeong-eup, Goryeong, Gyeongsangbuk-do"
+    "alamat": "2nd Floor, 1283 Daegaya-ro, Goryeong-eup, Goryeong, Gyeongsangbuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%201283%20Daegaya-ro%2C%20Goryeong-eup%2C%20Goryeong%2C%20Gyeongsangbuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%201283%20Daegaya-ro%2C%20Goryeong-eup%2C%20Goryeong%2C%20Gyeongsangbuk-do"
   },
   {
     "nama": "An-Nur Seonnam Seongju",
-    "alamat": "2nd Floor, 1027 Naseon-ro, Seonnam-myeon, Seongju, Gyeongsangbuk-do"
+    "alamat": "2nd Floor, 1027 Naseon-ro, Seonnam-myeon, Seongju, Gyeongsangbuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%201027%20Naseon-ro%2C%20Seonnam-myeon%2C%20Seongju%2C%20Gyeongsangbuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%201027%20Naseon-ro%2C%20Seonnam-myeon%2C%20Seongju%2C%20Gyeongsangbuk-do"
   },
   {
     "nama": "Al-Ihsan Waegwan",
-    "alamat": "2nd Floor, 198-17 Gongdan-ro, Waegwan, Chilgok-gun, Gyeongsangbuk-do"
+    "alamat": "2nd Floor, 198-17 Gongdan-ro, Waegwan, Chilgok-gun, Gyeongsangbuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%20198-17%20Gongdan-ro%2C%20Waegwan%2C%20Chilgok-gun%2C%20Gyeongsangbuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%20198-17%20Gongdan-ro%2C%20Waegwan%2C%20Chilgok-gun%2C%20Gyeongsangbuk-do"
   },
   {
     "nama": "Pohang Islamic Center",
-    "alamat": "3rd Floor, 1032 Jenae-ri, Daesong-myeon, Nam-gu, Pohang, Gyeongsangbuk-do"
+    "alamat": "3rd Floor, 1032 Jenae-ri, Daesong-myeon, Nam-gu, Pohang, Gyeongsangbuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/3rd%20Floor%2C%201032%20Jenae-ri%2C%20Daesong-myeon%2C%20Nam-gu%2C%20Pohang%2C%20Gyeongsangbuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=3rd%20Floor%2C%201032%20Jenae-ri%2C%20Daesong-myeon%2C%20Nam-gu%2C%20Pohang%2C%20Gyeongsangbuk-do"
   },
   {
     "nama": "Musholla Ar-Iman Yeongcheon",
-    "alamat": "2nd Floor, 19 Gangnam-gil, Wansan-dong, Yeongcheon, Gyeongsangbuk-do"
+    "alamat": "2nd Floor, 19 Gangnam-gil, Wansan-dong, Yeongcheon, Gyeongsangbuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%2019%20Gangnam-gil%2C%20Wansan-dong%2C%20Yeongcheon%2C%20Gyeongsangbuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%2019%20Gangnam-gil%2C%20Wansan-dong%2C%20Yeongcheon%2C%20Gyeongsangbuk-do"
   },
   {
     "nama": "Masjid Nurhidayah Anseong",
-    "alamat": "2nd Floor, 20 Sungin-dong, Anseong, Gyeonggi-do"
+    "alamat": "2nd Floor, 20 Sungin-dong, Anseong, Gyeonggi-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%2020%20Sungin-dong%2C%20Anseong%2C%20Gyeonggi-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%2020%20Sungin-dong%2C%20Anseong%2C%20Gyeonggi-do"
   },
   {
     "nama": "Masjid Al-Mujahidin Incheon",
-    "alamat": "Unit 201, 444-1 Nonhyeon-dong, Namdong-gu, Incheon"
+    "alamat": "Unit 201, 444-1 Nonhyeon-dong, Namdong-gu, Incheon",
+    "kakao_map": "https://map.kakao.com/link/search/Unit%20201%2C%20444-1%20Nonhyeon-dong%2C%20Namdong-gu%2C%20Incheon",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=Unit%20201%2C%20444-1%20Nonhyeon-dong%2C%20Namdong-gu%2C%20Incheon"
   },
   {
     "nama": "Musholla At-Taubah Seosan",
-    "alamat": "2nd Floor, 16 Sijang 4-gil, Dongmun-dong, Seosan, Chungcheongnam-do"
+    "alamat": "2nd Floor, 16 Sijang 4-gil, Dongmun-dong, Seosan, Chungcheongnam-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%2016%20Sijang%204-gil%2C%20Dongmun-dong%2C%20Seosan%2C%20Chungcheongnam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%2016%20Sijang%204-gil%2C%20Dongmun-dong%2C%20Seosan%2C%20Chungcheongnam-do"
   },
   {
     "nama": "Mushola Al-Ikhlas Yeongam",
-    "alamat": "1651-1 Yongang-ri, Samho-eup, Yeongam, Jeollanam-do"
+    "alamat": "1651-1 Yongang-ri, Samho-eup, Yeongam, Jeollanam-do",
+    "kakao_map": "https://map.kakao.com/link/search/1651-1%20Yongang-ri%2C%20Samho-eup%2C%20Yeongam%2C%20Jeollanam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=1651-1%20Yongang-ri%2C%20Samho-eup%2C%20Yeongam%2C%20Jeollanam-do"
   },
   {
     "nama": "At-Taubah Masjid Gwangju",
-    "alamat": "B1, 166 Hanamsandan 8beon-ro, Docheon-dong, Gwangsan-gu, Gwangju"
+    "alamat": "B1, 166 Hanamsandan 8beon-ro, Docheon-dong, Gwangsan-gu, Gwangju",
+    "kakao_map": "https://map.kakao.com/link/search/B1%2C%20166%20Hanamsandan%208beon-ro%2C%20Docheon-dong%2C%20Gwangsan-gu%2C%20Gwangju",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=B1%2C%20166%20Hanamsandan%208beon-ro%2C%20Docheon-dong%2C%20Gwangsan-gu%2C%20Gwangju"
   },
   {
     "nama": "Mushola Wali Songo Yeosu",
-    "alamat": "Unit 202, 33 Daegyo-ro, Daegyo-dong, Yeosu, Jeollanam-do"
+    "alamat": "Unit 202, 33 Daegyo-ro, Daegyo-dong, Yeosu, Jeollanam-do",
+    "kakao_map": "https://map.kakao.com/link/search/Unit%20202%2C%2033%20Daegyo-ro%2C%20Daegyo-dong%2C%20Yeosu%2C%20Jeollanam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=Unit%20202%2C%2033%20Daegyo-ro%2C%20Daegyo-dong%2C%20Yeosu%2C%20Jeollanam-do"
   },
   {
     "nama": "Masjid Anas Bin Malik Gunsan",
-    "alamat": "1st Floor, 47 Yojugan 1-gil, Osikdo-dong, Gunsan, Jeollabuk-do"
+    "alamat": "1st Floor, 47 Yojugan 1-gil, Osikdo-dong, Gunsan, Jeollabuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/1st%20Floor%2C%2047%20Yojugan%201-gil%2C%20Osikdo-dong%2C%20Gunsan%2C%20Jeollabuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=1st%20Floor%2C%2047%20Yojugan%201-gil%2C%20Osikdo-dong%2C%20Gunsan%2C%20Jeollabuk-do"
   },
   {
     "nama": "Mushola Al-Hasan Jeongeup",
-    "alamat": "3rd Floor, 544-28 Sigi-dong, Jeongeup, Jeollabuk-do"
+    "alamat": "3rd Floor, 544-28 Sigi-dong, Jeongeup, Jeollabuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/3rd%20Floor%2C%20544-28%20Sigi-dong%2C%20Jeongeup%2C%20Jeollabuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=3rd%20Floor%2C%20544-28%20Sigi-dong%2C%20Jeongeup%2C%20Jeollabuk-do"
   },
   {
     "nama": "Masjid Abu Bakar Jeonju",
-    "alamat": "1567-10 Inhu 2-dong, Deokjin-gu, Jeonju-si, Jeollabuk-do"
+    "alamat": "1567-10 Inhu 2-dong, Deokjin-gu, Jeonju-si, Jeollabuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/1567-10%20Inhu%202-dong%2C%20Deokjin-gu%2C%20Jeonju-si%2C%20Jeollabuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=1567-10%20Inhu%202-dong%2C%20Deokjin-gu%2C%20Jeonju-si%2C%20Jeollabuk-do"
   },
   {
     "nama": "Masjid Amar Bin Yaser Iksan",
-    "alamat": "3rd Floor, 140 Inbuk-ro, Jungang-dong, Iksan, Jeollabuk-do"
+    "alamat": "3rd Floor, 140 Inbuk-ro, Jungang-dong, Iksan, Jeollabuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/3rd%20Floor%2C%20140%20Inbuk-ro%2C%20Jungang-dong%2C%20Iksan%2C%20Jeollabuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=3rd%20Floor%2C%20140%20Inbuk-ro%2C%20Jungang-dong%2C%20Iksan%2C%20Jeollabuk-do"
   },
   {
     "nama": "Mushola Abu Huroiroh Wanju",
-    "alamat": "134-10 Bongdongdongseo-ro, Bongdong-eup, Wanju-gun, Jeollabuk-do"
+    "alamat": "134-10 Bongdongdongseo-ro, Bongdong-eup, Wanju-gun, Jeollabuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/134-10%20Bongdongdongseo-ro%2C%20Bongdong-eup%2C%20Wanju-gun%2C%20Jeollabuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=134-10%20Bongdongdongseo-ro%2C%20Bongdong-eup%2C%20Wanju-gun%2C%20Jeollabuk-do"
   },
   {
     "nama": "Surau Al-Hijrah Nonsan",
-    "alamat": "3rd Floor, 1039-17 Chwiam-dong, Nonsan, Chungcheongnam-do"
+    "alamat": "3rd Floor, 1039-17 Chwiam-dong, Nonsan, Chungcheongnam-do",
+    "kakao_map": "https://map.kakao.com/link/search/3rd%20Floor%2C%201039-17%20Chwiam-dong%2C%20Nonsan%2C%20Chungcheongnam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=3rd%20Floor%2C%201039-17%20Chwiam-dong%2C%20Nonsan%2C%20Chungcheongnam-do"
   },
   {
     "nama": "Baburrahmah Masjid Ulsan",
-    "alamat": "2nd Floor, 1603-5 Samsan-dong, Nam-gu, Ulsan"
+    "alamat": "2nd Floor, 1603-5 Samsan-dong, Nam-gu, Ulsan",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%201603-5%20Samsan-dong%2C%20Nam-gu%2C%20Ulsan",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%201603-5%20Samsan-dong%2C%20Nam-gu%2C%20Ulsan"
   },
   {
     "nama": "Mushola Baiturrahman Jeju (Masjid Indonesia Jeju)",
-    "alamat": "22 Gwandeong-ro 15-gil, Ildoil-dong, Jeju-si, Jeju-do"
+    "alamat": "22 Gwandeong-ro 15-gil, Ildoil-dong, Jeju-si, Jeju-do",
+    "kakao_map": "https://map.kakao.com/link/search/22%20Gwandeong-ro%2015-gil%2C%20Ildoil-dong%2C%20Jeju-si%2C%20Jeju-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=22%20Gwandeong-ro%2015-gil%2C%20Ildoil-dong%2C%20Jeju-si%2C%20Jeju-do"
   },
   {
     "nama": "Miftahul Jannah Masjid Yangsan",
-    "alamat": "3rd Floor, 11 Jangteo 1-gil, Jungang-dong, Yangsan, Gyeongsangnam-do"
+    "alamat": "3rd Floor, 11 Jangteo 1-gil, Jungang-dong, Yangsan, Gyeongsangnam-do",
+    "kakao_map": "https://map.kakao.com/link/search/3rd%20Floor%2C%2011%20Jangteo%201-gil%2C%20Jungang-dong%2C%20Yangsan%2C%20Gyeongsangnam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=3rd%20Floor%2C%2011%20Jangteo%201-gil%2C%20Jungang-dong%2C%20Yangsan%2C%20Gyeongsangnam-do"
   },
   {
     "nama": "Al-Misbah Masjid Busan",
-    "alamat": "B1, Gwangjang-ro 37beon-gil, Gwaebeop-dong, Sasang-gu, Busan"
+    "alamat": "B1, Gwangjang-ro 37beon-gil, Gwaebeop-dong, Sasang-gu, Busan",
+    "kakao_map": "https://map.kakao.com/link/search/B1%2C%20Gwangjang-ro%2037beon-gil%2C%20Gwaebeop-dong%2C%20Sasang-gu%2C%20Busan",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=B1%2C%20Gwangjang-ro%2037beon-gil%2C%20Gwaebeop-dong%2C%20Sasang-gu%2C%20Busan"
   },
   {
     "nama": "Al-Pukyong Musholla Busan",
-    "alamat": "Unit 906, Yongso-ro, Daeyeon 3-dong, Nam-gu, Busan"
+    "alamat": "Unit 906, Yongso-ro, Daeyeon 3-dong, Nam-gu, Busan",
+    "kakao_map": "https://map.kakao.com/link/search/Unit%20906%2C%20Yongso-ro%2C%20Daeyeon%203-dong%2C%20Nam-gu%2C%20Busan",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=Unit%20906%2C%20Yongso-ro%2C%20Daeyeon%203-dong%2C%20Nam-gu%2C%20Busan"
   },
   {
     "nama": "Ulsan Islamic Center",
-    "alamat": "2nd Floor, 12 Sinbong-ro 21beon-gil, Mugeo-dong, Nam-gu, Ulsan"
+    "alamat": "2nd Floor, 12 Sinbong-ro 21beon-gil, Mugeo-dong, Nam-gu, Ulsan",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%2012%20Sinbong-ro%2021beon-gil%2C%20Mugeo-dong%2C%20Nam-gu%2C%20Ulsan",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%2012%20Sinbong-ro%2021beon-gil%2C%20Mugeo-dong%2C%20Nam-gu%2C%20Ulsan"
   },
   {
     "nama": "Al Jawahir Musholla Angang",
-    "alamat": "2nd Floor, 82 Bihwawon-ro, Angang-eup, Gyeongju, Gyeongsangbuk-do"
+    "alamat": "2nd Floor, 82 Bihwawon-ro, Angang-eup, Gyeongju, Gyeongsangbuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/2nd%20Floor%2C%2082%20Bihwawon-ro%2C%20Angang-eup%2C%20Gyeongju%2C%20Gyeongsangbuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=2nd%20Floor%2C%2082%20Bihwawon-ro%2C%20Angang-eup%2C%20Gyeongju%2C%20Gyeongsangbuk-do"
   },
   {
     "nama": "Ezen Baitul Aman Masjid Gimpo",
-    "alamat": "92-38 Yuhyeonsaksi-ro, Yangchon-eup, Gimpo-si, Gyeonggi-do"
+    "alamat": "92-38 Yuhyeonsaksi-ro, Yangchon-eup, Gimpo-si, Gyeonggi-do",
+    "kakao_map": "https://map.kakao.com/link/search/92-38%20Yuhyeonsaksi-ro%2C%20Yangchon-eup%2C%20Gimpo-si%2C%20Gyeonggi-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=92-38%20Yuhyeonsaksi-ro%2C%20Yangchon-eup%2C%20Gimpo-si%2C%20Gyeonggi-do"
   },
   {
     "nama": "Masjid Al Hikmah Gwangju",
-    "alamat": "8-15 Bia-ro 34beon-gil, Gwangsan-gu, Gwangju"
+    "alamat": "8-15 Bia-ro 34beon-gil, Gwangsan-gu, Gwangju",
+    "kakao_map": "https://map.kakao.com/link/search/8-15%20Bia-ro%2034beon-gil%2C%20Gwangsan-gu%2C%20Gwangju",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=8-15%20Bia-ro%2034beon-gil%2C%20Gwangsan-gu%2C%20Gwangju"
   },
   {
     "nama": "Masjid Agung Baitul Ma'mur Daegu",
-    "alamat": "1340 Dalgubeol-daero, Dalseo-gu, Daegu"
+    "alamat": "1340 Dalgubeol-daero, Dalseo-gu, Daegu",
+    "kakao_map": "https://map.kakao.com/link/search/1340%20Dalgubeol-daero%2C%20Dalseo-gu%2C%20Daegu",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=1340%20Dalgubeol-daero%2C%20Dalseo-gu%2C%20Daegu"
   },
   {
     "nama": "Masjid Al Hikmah Nonggong",
-    "alamat": "803-32 Buk-ri, Nonggong-eup, Dalseong-gun, Daegu"
+    "alamat": "803-32 Buk-ri, Nonggong-eup, Dalseong-gun, Daegu",
+    "kakao_map": "https://map.kakao.com/link/search/803-32%20Buk-ri%2C%20Nonggong-eup%2C%20Dalseong-gun%2C%20Daegu",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=803-32%20Buk-ri%2C%20Nonggong-eup%2C%20Dalseong-gun%2C%20Daegu"
   },
   {
     "nama": "Masjid Al Mujahidin Jindong Masan",
-    "alamat": "3F, 664 Samjin-uigeo-daero, Masanhappo-gu, Changwon, Gyeongsangnam-do"
+    "alamat": "3F, 664 Samjin-uigeo-daero, Masanhappo-gu, Changwon, Gyeongsangnam-do",
+    "kakao_map": "https://map.kakao.com/link/search/3F%2C%20664%20Samjin-uigeo-daero%2C%20Masanhappo-gu%2C%20Changwon%2C%20Gyeongsangnam-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=3F%2C%20664%20Samjin-uigeo-daero%2C%20Masanhappo-gu%2C%20Changwon%2C%20Gyeongsangnam-do"
   },
   {
     "nama": "Mushola Al Muttaqin Dasan",
-    "alamat": "74 Dasan-ro, Dasan-myeon, Goryeong-gun, Gyeongsangbuk-do"
+    "alamat": "74 Dasan-ro, Dasan-myeon, Goryeong-gun, Gyeongsangbuk-do",
+    "kakao_map": "https://map.kakao.com/link/search/74%20Dasan-ro%2C%20Dasan-myeon%2C%20Goryeong-gun%2C%20Gyeongsangbuk-do",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=74%20Dasan-ro%2C%20Dasan-myeon%2C%20Goryeong-gun%2C%20Gyeongsangbuk-do"
   }
 ]
