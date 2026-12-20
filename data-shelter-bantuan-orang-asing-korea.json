@@ -1,0 +1,810 @@
+[
+  {
+    "nama": "Shelter & Pusat Bantuan Pekerja Asing Ansan",
+    "nama_korea": "안산 외국인근로자 지원센터 / 상담소",
+    "wilayah": "Gyeonggi · Ansan",
+    "alamat": "경기도 안산시 단원구 부부로 55",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EB%8B%A8%EC%9B%90%EA%B5%AC%20%EB%B6%80%EB%B6%80%EB%A1%9C%2055",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EB%8B%A8%EC%9B%90%EA%B5%AC%20%EB%B6%80%EB%B6%80%EB%A1%9C%2055"
+  },
+  {
+    "nama": "Shelter & Pusat Bantuan Cheonan",
+    "nama_korea": "충남외국인근로자지원센터 (천안 쉼터)",
+    "wilayah": "Chungnam · Cheonan",
+    "alamat": "충청남도 천안시 서북구 성정공원5로 21",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EC%84%B1%EC%A0%95%EA%B3%B5%EC%9B%905%EB%A1%9C%2021",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EC%84%B1%EC%A0%95%EA%B3%B5%EC%9B%905%EB%A1%9C%2021"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Incheon",
+    "nama_korea": "인천외국인근로자지원센터",
+    "wilayah": "Incheon",
+    "alamat": "인천광역시 남동구 호구포로 220",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EB%8F%99%EA%B5%AC%20%ED%98%B8%EA%B5%AC%ED%8F%AC%EB%A1%9C%20220",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EB%8F%99%EA%B5%AC%20%ED%98%B8%EA%B5%AC%ED%8F%AC%EB%A1%9C%20220"
+  },
+  {
+    "nama": "Pusat Bantuan Gwangju Gyeonggi",
+    "nama_korea": "한국이주노동재단 (경기 광주)",
+    "wilayah": "Gyeonggi · Gwangju",
+    "alamat": "경기도 광주시 경안로25번길 7",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B4%91%EC%A3%BC%EC%8B%9C%20%EA%B2%BD%EC%95%88%EB%A1%9C25%EB%B2%88%EA%B8%B8%207",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B4%91%EC%A3%BC%EC%8B%9C%20%EA%B2%BD%EC%95%88%EB%A1%9C25%EB%B2%88%EA%B8%B8%207"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Cheongju",
+    "nama_korea": "청주시 외국인근로자 지원센터",
+    "wilayah": "Chungbuk · Cheongju",
+    "alamat": "충청북도 청주시 흥덕구 송정동 140-41",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%ED%9D%A5%EB%8D%95%EA%B5%AC%20%EC%86%A1%EC%A0%95%EB%8F%99%20140-41",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%ED%9D%A5%EB%8D%95%EA%B5%AC%20%EC%86%A1%EC%A0%95%EB%8F%99%20140-41"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Gangneung",
+    "nama_korea": "강릉시 외국인근로자 지원센터",
+    "wilayah": "Gangwon · Gangneung",
+    "alamat": "강원특별자치도 강릉시 옥가로19번길 26",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EA%B0%95%EB%A6%89%EC%8B%9C%20%EC%98%A5%EA%B0%80%EB%A1%9C19%EB%B2%88%EA%B8%B8%2026",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EA%B0%95%EB%A6%89%EC%8B%9C%20%EC%98%A5%EA%B0%80%EB%A1%9C19%EB%B2%88%EA%B8%B8%2026"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Gwangju & Jeonnam",
+    "nama_korea": "전남광주외국인주민지원센터",
+    "wilayah": "Gwangju (Barat Daya)",
+    "alamat": "광주광역시 광산구 풍영로145번길 82",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%ED%92%8D%EC%98%81%EB%A1%9C145%EB%B2%88%EA%B8%B8%2082",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%ED%92%8D%EC%98%81%EB%A1%9C145%EB%B2%88%EA%B8%B8%2082"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Jeonbuk (Jeonju)",
+    "nama_korea": "전북외국인근로자지원센터",
+    "wilayah": "Jeonbuk · Jeonju",
+    "alamat": "전북특별자치도 전주시 완산구 홍산로 276",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%84%EC%A3%BC%EC%8B%9C%20%EC%99%84%EC%82%B0%EA%B5%AC%20%ED%99%8D%EC%82%B0%EB%A1%9C%20276",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%84%EC%A3%BC%EC%8B%9C%20%EC%99%84%EC%82%B0%EA%B5%AC%20%ED%99%8D%EC%82%B0%EB%A1%9C%20276"
+  },
+  {
+    "nama": "Pusat Bantuan Terpadu Wilayah Timur (Yeosu)",
+    "nama_korea": "동부 이민외국인 종합지원센터 (여수)",
+    "wilayah": "Jeonnam · Yeosu",
+    "alamat": "전라남도 여수시 좌수영로 962-12",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%97%AC%EC%88%98%EC%8B%9C%20%EC%A2%8C%EC%88%98%EC%98%81%EB%A1%9C%20962-12",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%97%AC%EC%88%98%EC%8B%9C%20%EC%A2%8C%EC%88%98%EC%98%81%EB%A1%9C%20962-12"
+  },
+  {
+    "nama": "Pusat Bantuan Terpadu Wilayah Barat (Yeongam)",
+    "nama_korea": "전남 이민 외국인 종합지원센터 (영암)",
+    "wilayah": "Jeonnam · Yeongam",
+    "alamat": "전라남도 영암군 삼호읍 대불주거3로 75",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%98%81%EC%95%94%EA%B5%B0%20%EC%82%BC%ED%98%B8%EC%9D%8D%20%EB%8C%80%EB%B6%88%EC%A3%BC%EA%B1%B03%EB%A1%9C%2075",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%98%81%EC%95%94%EA%B5%B0%20%EC%82%BC%ED%98%B8%EC%9D%8D%20%EB%8C%80%EB%B6%88%EC%A3%BC%EA%B1%B03%EB%A1%9C%2075"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Busan",
+    "nama_korea": "부산외국인근로자지원센터",
+    "wilayah": "Busan",
+    "alamat": "부산광역시 연제구 연수로 86",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%97%B0%EC%A0%9C%EA%B5%AC%20%EC%97%B0%EC%88%98%EB%A1%9C%2086",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%97%B0%EC%A0%9C%EA%B5%AC%20%EC%97%B0%EC%88%98%EB%A1%9C%2086"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Daegu",
+    "nama_korea": "대구외국인근로자지원센터",
+    "wilayah": "Daegu",
+    "alamat": "대구광역시 달성군 다사읍 달구벌대로 863",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0%20%EB%8B%A4%EC%82%AC%EC%9D%8D%20%EB%8B%AC%EA%B5%AC%EB%B2%8C%EB%8C%80%EB%A1%9C%20863",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0%20%EB%8B%A4%EC%82%AC%EC%9D%8D%20%EB%8B%AC%EA%B5%AC%EB%B2%8C%EB%8C%80%EB%A1%9C%20863"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Gimhae",
+    "nama_korea": "김해외국인근로자지원센터",
+    "wilayah": "Gyeongnam · Gimhae",
+    "alamat": "경상남도 김해시 가락로 81",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EA%B9%80%ED%95%B4%EC%8B%9C%20%EA%B0%80%EB%9D%BD%EB%A1%9C%2081",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EA%B9%80%ED%95%B4%EC%8B%9C%20%EA%B0%80%EB%9D%BD%EB%A1%9C%2081"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Yangsan",
+    "nama_korea": "양산외국인근로자지원센터",
+    "wilayah": "Gyeongnam · Yangsan",
+    "alamat": "경상남도 양산시 연호로 28",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%96%91%EC%82%B0%EC%8B%9C%20%EC%97%B0%ED%98%B8%EB%A1%9C%2028",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%96%91%EC%82%B0%EC%8B%9C%20%EC%97%B0%ED%98%B8%EB%A1%9C%2028"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Changwon",
+    "nama_korea": "창원외국인근로자지원센터",
+    "wilayah": "Gyeongnam · Changwon",
+    "alamat": "경상남도 창원시 마산합포구 3·15대로 203",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EB%A7%88%EC%82%B0%ED%95%A9%ED%8F%AC%EA%B5%AC%203%C2%B715%EB%8C%80%EB%A1%9C%20203",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EB%A7%88%EC%82%B0%ED%95%A9%ED%8F%AC%EA%B5%AC%203%C2%B715%EB%8C%80%EB%A1%9C%20203"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing K-Dream Gumi",
+    "nama_korea": "K드림외국인지원센터 (구미)",
+    "wilayah": "Gyeongbuk · Gumi",
+    "alamat": "경상북도 구미시 구미대로 350-27",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EA%B5%AC%EB%AF%B8%EB%8C%80%EB%A1%9C%20350-27",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EA%B5%AC%EB%AF%B8%EB%8C%80%EB%A1%9C%20350-27"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Jinju (House of Love)",
+    "nama_korea": "진주 사랑의 집",
+    "wilayah": "Gyeongnam · Jinju",
+    "alamat": "경상남도 진주시 에나로77번길 6-11",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%A7%84%EC%A3%BC%EC%8B%9C%20%EC%97%90%EB%82%98%EB%A1%9C77%EB%B2%88%EA%B8%B8%206-11",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%A7%84%EC%A3%BC%EC%8B%9C%20%EC%97%90%EB%82%98%EB%A1%9C77%EB%B2%88%EA%B8%B8%206-11"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Ulsan",
+    "nama_korea": "울산외국인근로자지원센터",
+    "wilayah": "Ulsan",
+    "alamat": "울산광역시 동구 방어진순환도로 652",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC%20%EB%B0%A9%EC%96%B4%EC%A7%84%EC%88%9C%ED%99%98%EB%8F%84%EB%A1%9C%20652",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC%20%EB%B0%A9%EC%96%B4%EC%A7%84%EC%88%9C%ED%99%98%EB%8F%84%EB%A1%9C%20652"
+  },
+  {
+    "nama": "Komunitas Bersama Wonju (shelter)",
+    "nama_korea": "함께하는 공동체",
+    "wilayah": "Gangwon · Wonju",
+    "alamat": "강원도 원주시 문막읍 왕건로143-7",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B0%95%EC%9B%90%EB%8F%84%20%EC%9B%90%EC%A3%BC%EC%8B%9C%20%EB%AC%B8%EB%A7%89%EC%9D%8D%20%EC%99%95%EA%B1%B4%EB%A1%9C143-7",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B0%95%EC%9B%90%EB%8F%84%20%EC%9B%90%EC%A3%BC%EC%8B%9C%20%EB%AC%B8%EB%A7%89%EC%9D%8D%20%EC%99%95%EA%B1%B4%EB%A1%9C143-7"
+  },
+  {
+    "nama": "Pusat Pekerja Migran Osan",
+    "nama_korea": "오산 이주노동자센터",
+    "wilayah": "Gyeonggi · Osan",
+    "alamat": "경기도 오산시 성호대로 50번길 38",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%98%A4%EC%82%B0%EC%8B%9C%20%EC%84%B1%ED%98%B8%EB%8C%80%EB%A1%9C%2050%EB%B2%88%EA%B8%B8%2038",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%98%A4%EC%82%B0%EC%8B%9C%20%EC%84%B1%ED%98%B8%EB%8C%80%EB%A1%9C%2050%EB%B2%88%EA%B8%B8%2038"
+  },
+  {
+    "nama": "Pusat Migran Bucheon",
+    "nama_korea": "부천이주민센터",
+    "wilayah": "Gyeonggi · Bucheon",
+    "alamat": "경기도 부천시 원미구 계남로 336 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%B6%80%EC%B2%9C%EC%8B%9C%20%EC%9B%90%EB%AF%B8%EA%B5%AC%20%EA%B3%84%EB%82%A8%EB%A1%9C%20336%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%B6%80%EC%B2%9C%EC%8B%9C%20%EC%9B%90%EB%AF%B8%EA%B5%AC%20%EA%B3%84%EB%82%A8%EB%A1%9C%20336%203%EC%B8%B5"
+  },
+  {
+    "nama": "Guri EXODUS Keuskupan Uijeongbu (shelter)",
+    "nama_korea": "천주교의정부교구 구리EXODUS",
+    "wilayah": "Gyeonggi · Guri",
+    "alamat": "경기도 구리시 체육관로 153번길 18",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B5%AC%EB%A6%AC%EC%8B%9C%20%EC%B2%B4%EC%9C%A1%EA%B4%80%EB%A1%9C%20153%EB%B2%88%EA%B8%B8%2018",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B5%AC%EB%A6%AC%EC%8B%9C%20%EC%B2%B4%EC%9C%A1%EA%B4%80%EB%A1%9C%20153%EB%B2%88%EA%B8%B8%2018"
+  },
+  {
+    "nama": "Pusat Migran Gimpo Borderless Village",
+    "nama_korea": "(사)국경없는마을 김포이주민센터",
+    "wilayah": "Gyeonggi · Gimpo",
+    "alamat": "경기도 김포시 양촌읍 양곡1로 40번길 29 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B9%80%ED%8F%AC%EC%8B%9C%20%EC%96%91%EC%B4%8C%EC%9D%8D%20%EC%96%91%EA%B3%A11%EB%A1%9C%2040%EB%B2%88%EA%B8%B8%2029%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B9%80%ED%8F%AC%EC%8B%9C%20%EC%96%91%EC%B4%8C%EC%9D%8D%20%EC%96%91%EA%B3%A11%EB%A1%9C%2040%EB%B2%88%EA%B8%B8%2029%202%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Migran Anyang (shelter)",
+    "nama_korea": "안양이주민센터",
+    "wilayah": "Gyeonggi · Anyang",
+    "alamat": "경기도 안양시 만안구 안양4동 676-136",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%96%91%EC%8B%9C%20%EB%A7%8C%EC%95%88%EA%B5%AC%20%EC%95%88%EC%96%914%EB%8F%99%20676-136",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%96%91%EC%8B%9C%20%EB%A7%8C%EC%95%88%EA%B5%AC%20%EC%95%88%EC%96%914%EB%8F%99%20676-136"
+  },
+  {
+    "nama": "Rumah Pekerja Asing Ansan (shelter)",
+    "nama_korea": "안산외국인노동자의 집",
+    "wilayah": "Gyeonggi · Ansan",
+    "alamat": "경기도 안산시 단원구 원선로 26 라성3차 연립상가 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EB%8B%A8%EC%9B%90%EA%B5%AC%20%EC%9B%90%EC%84%A0%EB%A1%9C%2026%20%EB%9D%BC%EC%84%B13%EC%B0%A8%20%EC%97%B0%EB%A6%BD%EC%83%81%EA%B0%80%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EB%8B%A8%EC%9B%90%EA%B5%AC%20%EC%9B%90%EC%84%A0%EB%A1%9C%2026%20%EB%9D%BC%EC%84%B13%EC%B0%A8%20%EC%97%B0%EB%A6%BD%EC%83%81%EA%B0%80%202%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Migran Changwon Keuskupan Masan",
+    "nama_korea": "천주교마산교구창원이주민센터",
+    "wilayah": "Gyeongnam · Changwon",
+    "alamat": "경상남도 창원시 의창구 창이대로 600번길 2",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EC%9D%98%EC%B0%BD%EA%B5%AC%20%EC%B0%BD%EC%9D%B4%EB%8C%80%EB%A1%9C%20600%EB%B2%88%EA%B8%B8%202",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EC%9D%98%EC%B0%BD%EA%B5%AC%20%EC%B0%BD%EC%9D%B4%EB%8C%80%EB%A1%9C%20600%EB%B2%88%EA%B8%B8%202"
+  },
+  {
+    "nama": "Pusat Budaya Pekerja Asing Cabang Pohang (shelter)",
+    "nama_korea": "(사)외국인근로자 문화센터 포항지부",
+    "wilayah": "Gyeongbuk · Pohang",
+    "alamat": "경상북도 포항시 남구 오천읍 문덕리 305-4",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%ED%8F%AC%ED%95%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC%20%EC%98%A4%EC%B2%9C%EC%9D%8D%20%EB%AC%B8%EB%8D%95%EB%A6%AC%20305-4",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%ED%8F%AC%ED%95%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC%20%EC%98%A4%EC%B2%9C%EC%9D%8D%20%EB%AC%B8%EB%8D%95%EB%A6%AC%20305-4"
+  },
+  {
+    "nama": "Dream Makers Gumi (shelter)",
+    "nama_korea": "꿈을 이루는 사람들",
+    "wilayah": "Gyeongbuk · Gumi",
+    "alamat": "경상북도 구미시 지산1길 46-8",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EC%A7%80%EC%82%B01%EA%B8%B8%2046-8",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EC%A7%80%EC%82%B01%EA%B8%B8%2046-8"
+  },
+  {
+    "nama": "Pusat Budaya Pekerja Asing Gwangju (shelter)",
+    "nama_korea": "(사)외국인근로자 문화센터",
+    "wilayah": "Gwangju",
+    "alamat": "광주광역시 광산구 대산동 33번지",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%EB%8C%80%EC%82%B0%EB%8F%99%2033%EB%B2%88%EC%A7%80",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%EB%8C%80%EC%82%B0%EB%8F%99%2033%EB%B2%88%EC%A7%80"
+  },
+  {
+    "nama": "Pastoral Migran Caritas Gwangju (shelter)",
+    "nama_korea": "가톨릭광주사회복지회이주민사목부",
+    "wilayah": "Gwangju",
+    "alamat": "광주광역시 북구 태봉로 23",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC%20%ED%83%9C%EB%B4%89%EB%A1%9C%2023",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC%20%ED%83%9C%EB%B4%89%EB%A1%9C%2023"
+  },
+  {
+    "nama": "Pusat Terpadu Pekerja Migran Daejeon",
+    "nama_korea": "대전외국인이주노동자종합지원센터",
+    "wilayah": "Daejeon",
+    "alamat": "대전광역시 중구 목척7길 6",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EB%AA%A9%EC%B2%997%EA%B8%B8%206",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EB%AA%A9%EC%B2%997%EA%B8%B8%206"
+  },
+  {
+    "nama": "Misi Pekerja Asing Busan (shelter)",
+    "nama_korea": "부산외국인근로자선교회",
+    "wilayah": "Busan · Busanjin",
+    "alamat": "부산광역시 부산진구 전포2동 608-1 신우빌딩 511호",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%A0%84%ED%8F%AC2%EB%8F%99%20608-1%20%EC%8B%A0%EC%9A%B0%EB%B9%8C%EB%94%A9%20511%ED%98%B8",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%A0%84%ED%8F%AC2%EB%8F%99%20608-1%20%EC%8B%A0%EC%9A%B0%EB%B9%8C%EB%94%A9%20511%ED%98%B8"
+  },
+  {
+    "nama": "Asosiasi Bantuan Warga Asing Samsan (shelter)",
+    "nama_korea": "(사)삼산거주외국인지원협회",
+    "wilayah": "Busan · Sasang",
+    "alamat": "부산광역시 사상구 사상로 170번길 28-9",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%82%AC%EC%83%81%EA%B5%AC%20%EC%82%AC%EC%83%81%EB%A1%9C%20170%EB%B2%88%EA%B8%B8%2028-9",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%82%AC%EC%83%81%EA%B5%AC%20%EC%82%AC%EC%83%81%EB%A1%9C%20170%EB%B2%88%EA%B8%B8%2028-9"
+  },
+  {
+    "nama": "Yayasan Kesejahteraan Pekerja Migran Korea",
+    "nama_korea": "(사)한국이주노동자복지회",
+    "wilayah": "Seoul · Guro",
+    "alamat": "서울특별시 구로구 구로중앙로 217-1 5층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B5%AC%EB%A1%9C%EA%B5%AC%20%EA%B5%AC%EB%A1%9C%EC%A4%91%EC%95%99%EB%A1%9C%20217-1%205%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B5%AC%EB%A1%9C%EA%B5%AC%20%EA%B5%AC%EB%A1%9C%EC%A4%91%EC%95%99%EB%A1%9C%20217-1%205%EC%B8%B5"
+  },
+  {
+    "nama": "Blue People Seoul",
+    "nama_korea": "(사)푸른사람들",
+    "wilayah": "Seoul · Dongdaemun",
+    "alamat": "서울특별시 동대문구 이문동 346-41 영일빌딩 302호",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%9D%B4%EB%AC%B8%EB%8F%99%20346-41%20%EC%98%81%EC%9D%BC%EB%B9%8C%EB%94%A9%20302%ED%98%B8",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%9D%B4%EB%AC%B8%EB%8F%99%20346-41%20%EC%98%81%EC%9D%BC%EB%B9%8C%EB%94%A9%20302%ED%98%B8"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Elim",
+    "nama_korea": "엘림외국인지원센터",
+    "wilayah": "Incheon · Jung-gu",
+    "alamat": "인천광역시 중구 인중로 146번길 6",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%9D%B8%EC%A4%91%EB%A1%9C%20146%EB%B2%88%EA%B8%B8%206",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%9D%B8%EC%A4%91%EB%A1%9C%20146%EB%B2%88%EA%B8%B8%206"
+  },
+  {
+    "nama": "Pusat Pekerja Asing Incheon",
+    "nama_korea": "인천외국인노동자센터",
+    "wilayah": "Incheon · Michuhol",
+    "alamat": "인천광역시 미추홀구 염전로 239번길 27-11",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%AF%B8%EC%B6%94%ED%99%80%EA%B5%AC%20%EC%97%BC%EC%A0%84%EB%A1%9C%20239%EB%B2%88%EA%B8%B8%2027-11",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%AF%B8%EC%B6%94%ED%99%80%EA%B5%AC%20%EC%97%BC%EC%A0%84%EB%A1%9C%20239%EB%B2%88%EA%B8%B8%2027-11"
+  },
+  {
+    "nama": "Pusat Budaya Pekerja Asing Yeosu (shelter)",
+    "nama_korea": "여수외국인근로자문화센터",
+    "wilayah": "Jeonnam · Yeosu",
+    "alamat": "전라남도 여수시 어항단지로 53 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%97%AC%EC%88%98%EC%8B%9C%20%EC%96%B4%ED%95%AD%EB%8B%A8%EC%A7%80%EB%A1%9C%2053%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%97%AC%EC%88%98%EC%8B%9C%20%EC%96%B4%ED%95%AD%EB%8B%A8%EC%A7%80%EB%A1%9C%2053%202%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Budaya Pekerja Asing Mokpo–Yeongam (shelter)",
+    "nama_korea": "전남목포영암 외국인근로자문화지원센터",
+    "wilayah": "Jeonnam · Yeongam",
+    "alamat": "전라남도 영암군 삼호읍 대불산단1로8길 23",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%98%81%EC%95%94%EA%B5%B0%20%EC%82%BC%ED%98%B8%EC%9D%8D%20%EB%8C%80%EB%B6%88%EC%82%B0%EB%8B%A81%EB%A1%9C8%EA%B8%B8%2023",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%98%81%EC%95%94%EA%B5%B0%20%EC%82%BC%ED%98%B8%EC%9D%8D%20%EB%8C%80%EB%B6%88%EC%82%B0%EB%8B%A81%EB%A1%9C8%EA%B8%B8%2023"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Asan",
+    "nama_korea": "아산외국인노동자지원센터",
+    "wilayah": "Chungnam · Asan",
+    "alamat": "충청남도 아산시 시장길 29 시민문화복지센터 203호",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%95%84%EC%82%B0%EC%8B%9C%20%EC%8B%9C%EC%9E%A5%EA%B8%B8%2029%20%EC%8B%9C%EB%AF%BC%EB%AC%B8%ED%99%94%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20203%ED%98%B8",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%95%84%EC%82%B0%EC%8B%9C%20%EC%8B%9C%EC%9E%A5%EA%B8%B8%2029%20%EC%8B%9C%EB%AF%BC%EB%AC%B8%ED%99%94%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20203%ED%98%B8"
+  },
+  {
+    "nama": "Konferensi Chungbuk Gereja Metodis (shelter)",
+    "nama_korea": "기독교 대한감리회 충북연회",
+    "wilayah": "Chungbuk · Cheongju",
+    "alamat": "충청북도 청주시 서원구 남이면 석판2길 8-21",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%84%9C%EC%9B%90%EA%B5%AC%20%EB%82%A8%EC%9D%B4%EB%A9%B4%20%EC%84%9D%ED%8C%902%EA%B8%B8%208-21",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%84%9C%EC%9B%90%EA%B5%AC%20%EB%82%A8%EC%9D%B4%EB%A9%B4%20%EC%84%9D%ED%8C%902%EA%B8%B8%208-21"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Migran Chungbuk",
+    "nama_korea": "충북 외국인이주노동자지원센터",
+    "wilayah": "Chungbuk · Jincheon",
+    "alamat": "충청북도 진천군 진천읍 교성리 319-1",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%A7%84%EC%B2%9C%EA%B5%B0%20%EC%A7%84%EC%B2%9C%EC%9D%8D%20%EA%B5%90%EC%84%B1%EB%A6%AC%20319-1",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%A7%84%EC%B2%9C%EA%B5%B0%20%EC%A7%84%EC%B2%9C%EC%9D%8D%20%EA%B5%90%EC%84%B1%EB%A6%AC%20319-1"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Gyeongju",
+    "nama_korea": "(사)경주외국인지원센터",
+    "wilayah": "Gyeongbuk · Gyeongju",
+    "alamat": "경상북도 경주시 외동읍 입실로2길 37-6 뉴코아 202호",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B2%BD%EC%A3%BC%EC%8B%9C%20%EC%99%B8%EB%8F%99%EC%9D%8D%20%EC%9E%85%EC%8B%A4%EB%A1%9C2%EA%B8%B8%2037-6%20%EB%89%B4%EC%BD%94%EC%95%84%20202%ED%98%B8",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B2%BD%EC%A3%BC%EC%8B%9C%20%EC%99%B8%EB%8F%99%EC%9D%8D%20%EC%9E%85%EC%8B%A4%EB%A1%9C2%EA%B8%B8%2037-6%20%EB%89%B4%EC%BD%94%EC%95%84%20202%ED%98%B8"
+  },
+  {
+    "nama": "Pusat Migran Jeju (shelter)",
+    "nama_korea": "제주이주민센터",
+    "wilayah": "Jeju",
+    "alamat": "제주특별자치도 제주시 서광로2길 33-1 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%84%9C%EA%B4%91%EB%A1%9C2%EA%B8%B8%2033-1%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%84%9C%EA%B4%91%EB%A1%9C2%EA%B8%B8%2033-1%203%EC%B8%B5"
+  },
+  {
+    "nama": "Rumah Pekerja Santo Yusuf Keuskupan Jeonju",
+    "nama_korea": "천주교전주교구성요셉근로자의 집",
+    "wilayah": "Jeonbuk · Iksan",
+    "alamat": "전북특별자치도 익산시 중앙로11길 41",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%9D%B5%EC%82%B0%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C11%EA%B8%B8%2041",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%9D%B5%EC%82%B0%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C11%EA%B8%B8%2041"
+  },
+  {
+    "nama": "Suncheon Road World Vision",
+    "nama_korea": "순천로드월드비전",
+    "wilayah": "Jeonnam · Suncheon",
+    "alamat": "전라남도 순천시 조례못등1길 3-5 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%88%9C%EC%B2%9C%EC%8B%9C%20%EC%A1%B0%EB%A1%80%EB%AA%BB%EB%93%B11%EA%B8%B8%203-5%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%88%9C%EC%B2%9C%EC%8B%9C%20%EC%A1%B0%EB%A1%80%EB%AA%BB%EB%93%B11%EA%B8%B8%203-5%202%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Korea (Seoul)",
+    "nama_korea": "한국외국인근로자지원센터",
+    "wilayah": "Seoul · Guro",
+    "alamat": "서울특별시 구로구 남부순환로 1291 B동 1·3·4층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B5%AC%EB%A1%9C%EA%B5%AC%20%EB%82%A8%EB%B6%80%EC%88%9C%ED%99%98%EB%A1%9C%201291%20B%EB%8F%99%201%C2%B73%C2%B74%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B5%AC%EB%A1%9C%EA%B5%AC%20%EB%82%A8%EB%B6%80%EC%88%9C%ED%99%98%EB%A1%9C%201291%20B%EB%8F%99%201%C2%B73%C2%B74%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Uijeongbu",
+    "nama_korea": "의정부외국인근로자지원센터",
+    "wilayah": "Gyeonggi · Uijeongbu",
+    "alamat": "경기도 의정부시 경의로 94 대자빌딩",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C%20%EA%B2%BD%EC%9D%98%EB%A1%9C%2094%20%EB%8C%80%EC%9E%90%EB%B9%8C%EB%94%A9",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C%20%EA%B2%BD%EC%9D%98%EB%A1%9C%2094%20%EB%8C%80%EC%9E%90%EB%B9%8C%EB%94%A9"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Pyeongtaek",
+    "nama_korea": "평택외국인근로자지원센터",
+    "wilayah": "Gyeonggi · Pyeongtaek",
+    "alamat": "경기도 평택시 중앙로 264 2층 201호",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%89%ED%83%9D%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C%20264%202%EC%B8%B5%20201%ED%98%B8",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%89%ED%83%9D%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C%20264%202%EC%B8%B5%20201%ED%98%B8"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Seosan",
+    "nama_korea": "서산시 외국인근로자지원센터",
+    "wilayah": "Chungnam · Seosan",
+    "alamat": "충청남도 서산시 읍내3로 28",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%84%9C%EC%82%B0%EC%8B%9C%20%EC%9D%8D%EB%82%B43%EB%A1%9C%2028",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%84%9C%EC%82%B0%EC%8B%9C%20%EC%9D%8D%EB%82%B43%EB%A1%9C%2028"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Dalseong",
+    "nama_korea": "달성외국인근로자지원센터",
+    "wilayah": "Daegu · Dalseong",
+    "alamat": "대구광역시 달성군 논공읍 논공중앙로34길 1",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0%20%EB%85%BC%EA%B3%B5%EC%9D%8D%20%EB%85%BC%EA%B3%B5%EC%A4%91%EC%95%99%EB%A1%9C34%EA%B8%B8%201",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0%20%EB%85%BC%EA%B3%B5%EC%9D%8D%20%EB%85%BC%EA%B3%B5%EC%A4%91%EC%95%99%EB%A1%9C34%EA%B8%B8%201"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Sacheon",
+    "nama_korea": "사천외국인근로자지원센터",
+    "wilayah": "Gyeongnam · Sacheon",
+    "alamat": "경상남도 사천시 사천읍 무산로 21 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%82%AC%EC%B2%9C%EC%8B%9C%20%EC%82%AC%EC%B2%9C%EC%9D%8D%20%EB%AC%B4%EC%82%B0%EB%A1%9C%2021%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%82%AC%EC%B2%9C%EC%8B%9C%20%EC%82%AC%EC%B2%9C%EC%9D%8D%20%EB%AC%B4%EC%82%B0%EB%A1%9C%2021%203%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Dangjin",
+    "nama_korea": "당진외국인근로자지원센터",
+    "wilayah": "Chungnam · Dangjin",
+    "alamat": "충청남도 당진시 밤절로 149 당진공영버스터미널 내",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EB%8B%B9%EC%A7%84%EC%8B%9C%20%EB%B0%A4%EC%A0%88%EB%A1%9C%20149%20%EB%8B%B9%EC%A7%84%EA%B3%B5%EC%98%81%EB%B2%84%EC%8A%A4%ED%84%B0%EB%AF%B8%EB%84%90%20%EB%82%B4",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EB%8B%B9%EC%A7%84%EC%8B%9C%20%EB%B0%A4%EC%A0%88%EB%A1%9C%20149%20%EB%8B%B9%EC%A7%84%EA%B3%B5%EC%98%81%EB%B2%84%EC%8A%A4%ED%84%B0%EB%AF%B8%EB%84%90%20%EB%82%B4"
+  },
+  {
+    "nama": "Pusat Bantuan Pekerja Asing Chilgok",
+    "nama_korea": "칠곡군외국인근로자지원센터",
+    "wilayah": "Gyeongbuk · Chilgok",
+    "alamat": "경상북도 칠곡군 왜관읍 공단로4길 18-16 근로자종합복지관 1층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%B9%A0%EA%B3%A1%EA%B5%B0%20%EC%99%9C%EA%B4%80%EC%9D%8D%20%EA%B3%B5%EB%8B%A8%EB%A1%9C4%EA%B8%B8%2018-16%20%EA%B7%BC%EB%A1%9C%EC%9E%90%EC%A2%85%ED%95%A9%EB%B3%B5%EC%A7%80%EA%B4%80%201%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%B9%A0%EA%B3%A1%EA%B5%B0%20%EC%99%9C%EA%B4%80%EC%9D%8D%20%EA%B3%B5%EB%8B%A8%EB%A1%9C4%EA%B8%B8%2018-16%20%EA%B7%BC%EB%A1%9C%EC%9E%90%EC%A2%85%ED%95%A9%EB%B3%B5%EC%A7%80%EA%B4%80%201%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Kesejahteraan Warga Asing Suwon",
+    "nama_korea": "수원시 외국인복지센터",
+    "wilayah": "Gyeonggi · Suwon",
+    "alamat": "경기도 수원시 팔달구 중부대로 43",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%88%98%EC%9B%90%EC%8B%9C%20%ED%8C%94%EB%8B%AC%EA%B5%AC%20%EC%A4%91%EB%B6%80%EB%8C%80%EB%A1%9C%2043",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%88%98%EC%9B%90%EC%8B%9C%20%ED%8C%94%EB%8B%AC%EA%B5%AC%20%EC%A4%91%EB%B6%80%EB%8C%80%EB%A1%9C%2043"
+  },
+  {
+    "nama": "Pusat Kesejahteraan Warga Asing Yongin",
+    "nama_korea": "용인시 외국인복지센터",
+    "wilayah": "Gyeonggi · Yongin",
+    "alamat": "경기도 용인시 처인구 금령로 36 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC%20%EA%B8%88%EB%A0%B9%EB%A1%9C%2036%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC%20%EA%B8%88%EB%A0%B9%EB%A1%9C%2036%203%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Kesejahteraan Warga Asing Hwaseong",
+    "nama_korea": "화성시 외국인복지센터",
+    "wilayah": "Gyeonggi · Hwaseong",
+    "alamat": "경기도 화성시 향남읍 발안공단로 92-23",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%ED%96%A5%EB%82%A8%EC%9D%8D%20%EB%B0%9C%EC%95%88%EA%B3%B5%EB%8B%A8%EB%A1%9C%2092-23",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%ED%96%A5%EB%82%A8%EC%9D%8D%20%EB%B0%9C%EC%95%88%EA%B3%B5%EB%8B%A8%EB%A1%9C%2092-23"
+  },
+  {
+    "nama": "Pusat Keluarga Seongnam Tim Kesejahteraan Warga Asing (shelter)",
+    "nama_korea": "성남시 가족센터(외국인복지팀)",
+    "wilayah": "Gyeonggi · Seongnam",
+    "alamat": "경기도 성남시 수정구 수정남로 10 제일프라자 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%84%B1%EB%82%A8%EC%8B%9C%20%EC%88%98%EC%A0%95%EA%B5%AC%20%EC%88%98%EC%A0%95%EB%82%A8%EB%A1%9C%2010%20%EC%A0%9C%EC%9D%BC%ED%94%84%EB%9D%BC%EC%9E%90%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%84%B1%EB%82%A8%EC%8B%9C%20%EC%88%98%EC%A0%95%EA%B5%AC%20%EC%88%98%EC%A0%95%EB%82%A8%EB%A1%9C%2010%20%EC%A0%9C%EC%9D%BC%ED%94%84%EB%9D%BC%EC%9E%90%202%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Kesejahteraan Warga Asing Namyangju",
+    "nama_korea": "남양주시 외국인복지센터",
+    "wilayah": "Gyeonggi · Namyangju",
+    "alamat": "경기도 남양주시 화도읍 가구단지중앙길 2",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C%20%ED%99%94%EB%8F%84%EC%9D%8D%20%EA%B0%80%EA%B5%AC%EB%8B%A8%EC%A7%80%EC%A4%91%EC%95%99%EA%B8%B8%202",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C%20%ED%99%94%EB%8F%84%EC%9D%8D%20%EA%B0%80%EA%B5%AC%EB%8B%A8%EC%A7%80%EC%A4%91%EC%95%99%EA%B8%B8%202"
+  },
+  {
+    "nama": "Pusat Konsultasi Warga Asing Ansan",
+    "nama_korea": "안산시 외국인주민상담지원센터",
+    "wilayah": "Gyeonggi · Ansan",
+    "alamat": "경기도 안산시 단원구 부부로 43 1층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EB%8B%A8%EC%9B%90%EA%B5%AC%20%EB%B6%80%EB%B6%80%EB%A1%9C%2043%201%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EB%8B%A8%EC%9B%90%EA%B5%AC%20%EB%B6%80%EB%B6%80%EB%A1%9C%2043%201%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Kesejahteraan Warga Asing Pyeongtaek (shelter)",
+    "nama_korea": "평택시 외국인복지센터",
+    "wilayah": "Gyeonggi · Pyeongtaek",
+    "alamat": "경기도 평택시 평택로64번길 43",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%89%ED%83%9D%EC%8B%9C%20%ED%8F%89%ED%83%9D%EB%A1%9C64%EB%B2%88%EA%B8%B8%2043",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%89%ED%83%9D%EC%8B%9C%20%ED%8F%89%ED%83%9D%EB%A1%9C64%EB%B2%88%EA%B8%B8%2043"
+  },
+  {
+    "nama": "Pusat Kesejahteraan Warga Asing Siheung",
+    "nama_korea": "시흥시 외국인복지센터",
+    "wilayah": "Gyeonggi · Siheung",
+    "alamat": "경기도 시흥시 공단1대로259번길 5",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%8B%9C%ED%9D%A5%EC%8B%9C%20%EA%B3%B5%EB%8B%A81%EB%8C%80%EB%A1%9C259%EB%B2%88%EA%B8%B8%205",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%8B%9C%ED%9D%A5%EC%8B%9C%20%EA%B3%B5%EB%8B%A81%EB%8C%80%EB%A1%9C259%EB%B2%88%EA%B8%B8%205"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Gimpo",
+    "nama_korea": "김포시 외국인주민지원센터",
+    "wilayah": "Gyeonggi · Gimpo",
+    "alamat": "경기도 김포시 양촌읍 황금로110번길 52",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B9%80%ED%8F%AC%EC%8B%9C%20%EC%96%91%EC%B4%8C%EC%9D%8D%20%ED%99%A9%EA%B8%88%EB%A1%9C110%EB%B2%88%EA%B8%B8%2052",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B9%80%ED%8F%AC%EC%8B%9C%20%EC%96%91%EC%B4%8C%EC%9D%8D%20%ED%99%A9%EA%B8%88%EB%A1%9C110%EB%B2%88%EA%B8%B8%2052"
+  },
+  {
+    "nama": "Pusat Kesejahteraan Warga Asing Yeoju",
+    "nama_korea": "여주시 외국인복지센터",
+    "wilayah": "Gyeonggi · Yeoju",
+    "alamat": "경기도 여주시 여흥로109번길 15 동방빌딩 6층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%97%AC%EC%A3%BC%EC%8B%9C%20%EC%97%AC%ED%9D%A5%EB%A1%9C109%EB%B2%88%EA%B8%B8%2015%20%EB%8F%99%EB%B0%A9%EB%B9%8C%EB%94%A9%206%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%97%AC%EC%A3%BC%EC%8B%9C%20%EC%97%AC%ED%9D%A5%EB%A1%9C109%EB%B2%88%EA%B8%B8%2015%20%EB%8F%99%EB%B0%A9%EB%B9%8C%EB%94%A9%206%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Pocheon",
+    "nama_korea": "포천시 외국인주민지원센터",
+    "wilayah": "Gyeonggi · Pocheon",
+    "alamat": "경기도 포천시 군내면 용정리 483-1 포천비즈니스센터 4층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%AC%EC%B2%9C%EC%8B%9C%20%EA%B5%B0%EB%82%B4%EB%A9%B4%20%EC%9A%A9%EC%A0%95%EB%A6%AC%20483-1%20%ED%8F%AC%EC%B2%9C%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%EC%84%BC%ED%84%B0%204%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%8F%AC%EC%B2%9C%EC%8B%9C%20%EA%B5%B0%EB%82%B4%EB%A9%B4%20%EC%9A%A9%EC%A0%95%EB%A6%AC%20483-1%20%ED%8F%AC%EC%B2%9C%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%EC%84%BC%ED%84%B0%204%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Anseong Cabang Naeri",
+    "nama_korea": "안성시 외국인주민지원센터 내리점",
+    "wilayah": "Gyeonggi · Anseong",
+    "alamat": "경기도 안성시 대덕면 내리8길 26",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%84%B1%EC%8B%9C%20%EB%8C%80%EB%8D%95%EB%A9%B4%20%EB%82%B4%EB%A6%AC8%EA%B8%B8%2026",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%84%B1%EC%8B%9C%20%EB%8C%80%EB%8D%95%EB%A9%B4%20%EB%82%B4%EB%A6%AC8%EA%B8%B8%2026"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Anseong Cabang Ayang",
+    "nama_korea": "안성시 외국인주민지원센터 아양점",
+    "wilayah": "Gyeonggi · Anseong",
+    "alamat": "경기도 안성시 아양2로 37 안성시가족센터 4층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%84%B1%EC%8B%9C%20%EC%95%84%EC%96%912%EB%A1%9C%2037%20%EC%95%88%EC%84%B1%EC%8B%9C%EA%B0%80%EC%A1%B1%EC%84%BC%ED%84%B0%204%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%84%B1%EC%8B%9C%20%EC%95%84%EC%96%912%EB%A1%9C%2037%20%EC%95%88%EC%84%B1%EC%8B%9C%EA%B0%80%EC%A1%B1%EC%84%BC%ED%84%B0%204%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Integrasi Masyarakat Imigran Gyeonggi",
+    "nama_korea": "경기도이민사회통합지원센터",
+    "wilayah": "Gyeonggi · Uijeongbu",
+    "alamat": "경기도 의정부시 추동로 140 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C%20%EC%B6%94%EB%8F%99%EB%A1%9C%20140%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C%20%EC%B6%94%EB%8F%99%EB%A1%9C%20140%202%EC%B8%B5"
+  },
+  {
+    "nama": "Seoul Global Center",
+    "nama_korea": "서울글로벌센터",
+    "wilayah": "Seoul · Jongno",
+    "alamat": "서울특별시 종로구 종로 38 서울글로벌센터 4·5층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%2038%20%EC%84%9C%EC%9A%B8%EA%B8%80%EB%A1%9C%EB%B2%8C%EC%84%BC%ED%84%B0%204%C2%B75%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%2038%20%EC%84%9C%EC%9A%B8%EA%B8%80%EB%A1%9C%EB%B2%8C%EC%84%BC%ED%84%B0%204%C2%B75%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Warga Asing Seoul",
+    "nama_korea": "서울외국인주민센터",
+    "wilayah": "Seoul · Yeongdeungpo",
+    "alamat": "서울특별시 영등포구 도신로 40",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%20%EB%8F%84%EC%8B%A0%EB%A1%9C%2040",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%20%EB%8F%84%EC%8B%A0%EB%A1%9C%2040"
+  },
+  {
+    "nama": "Pusat Warga Asing Dongbu",
+    "nama_korea": "동부외국인주민센터",
+    "wilayah": "Seoul · Seongdong",
+    "alamat": "서울특별시 성동구 무학로6길 47-1",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%AC%B4%ED%95%99%EB%A1%9C6%EA%B8%B8%2047-1",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%AC%B4%ED%95%99%EB%A1%9C6%EA%B8%B8%2047-1"
+  },
+  {
+    "nama": "Pusat Warga Asing Gangdong",
+    "nama_korea": "강동외국인주민센터",
+    "wilayah": "Seoul · Gangdong",
+    "alamat": "서울특별시 강동구 천호옛길 67 샬롬빌딩 5층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%8F%99%EA%B5%AC%20%EC%B2%9C%ED%98%B8%EC%98%9B%EA%B8%B8%2067%20%EC%83%AC%EB%A1%AC%EB%B9%8C%EB%94%A9%205%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%8F%99%EA%B5%AC%20%EC%B2%9C%ED%98%B8%EC%98%9B%EA%B8%B8%2067%20%EC%83%AC%EB%A1%AC%EB%B9%8C%EB%94%A9%205%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Warga Asing Geumcheon",
+    "nama_korea": "금천외국인주민센터",
+    "wilayah": "Seoul · Geumcheon",
+    "alamat": "서울특별시 금천구 가산로 129 가산동주민센터 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EA%B0%80%EC%82%B0%EB%A1%9C%20129%20%EA%B0%80%EC%82%B0%EB%8F%99%EC%A3%BC%EB%AF%BC%EC%84%BC%ED%84%B0%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EA%B0%80%EC%82%B0%EB%A1%9C%20129%20%EA%B0%80%EC%82%B0%EB%8F%99%EC%A3%BC%EB%AF%BC%EC%84%BC%ED%84%B0%203%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Warga Asing Seongbuk",
+    "nama_korea": "성북외국인주민센터",
+    "wilayah": "Seoul · Seongbuk",
+    "alamat": "서울특별시 성북구 오패산로16길 23",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%98%A4%ED%8C%A8%EC%82%B0%EB%A1%9C16%EA%B8%B8%2023",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%98%A4%ED%8C%A8%EC%82%B0%EB%A1%9C16%EA%B8%B8%2023"
+  },
+  {
+    "nama": "Pusat Warga Asing Yangcheon",
+    "nama_korea": "양천외국인주민센터",
+    "wilayah": "Seoul · Yangcheon",
+    "alamat": "서울특별시 양천구 목동동로12길 59",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%96%91%EC%B2%9C%EA%B5%AC%20%EB%AA%A9%EB%8F%99%EB%8F%99%EB%A1%9C12%EA%B8%B8%2059",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%96%91%EC%B2%9C%EA%B5%AC%20%EB%AA%A9%EB%8F%99%EB%8F%99%EB%A1%9C12%EA%B8%B8%2059"
+  },
+  {
+    "nama": "Pusat Warga Asing Eunpyeong",
+    "nama_korea": "은평외국인주민센터",
+    "wilayah": "Seoul · Eunpyeong",
+    "alamat": "서울특별시 은평구 은평로21길 14-26",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%9D%80%ED%8F%89%EA%B5%AC%20%EC%9D%80%ED%8F%89%EB%A1%9C21%EA%B8%B8%2014-26",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%9D%80%ED%8F%89%EA%B5%AC%20%EC%9D%80%ED%8F%89%EB%A1%9C21%EA%B8%B8%2014-26"
+  },
+  {
+    "nama": "Gangnam Global Village Center",
+    "nama_korea": "강남글로벌빌리지센터",
+    "wilayah": "Seoul · Gangnam",
+    "alamat": "서울특별시 강남구 역삼로7길 16 역삼1문화센터 5층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%97%AD%EC%82%BC%EB%A1%9C7%EA%B8%B8%2016%20%EC%97%AD%EC%82%BC1%EB%AC%B8%ED%99%94%EC%84%BC%ED%84%B0%205%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%97%AD%EC%82%BC%EB%A1%9C7%EA%B8%B8%2016%20%EC%97%AD%EC%82%BC1%EB%AC%B8%ED%99%94%EC%84%BC%ED%84%B0%205%EC%B8%B5"
+  },
+  {
+    "nama": "Geumcheon Global Village Center",
+    "nama_korea": "금천글로벌빌리지센터",
+    "wilayah": "Seoul · Geumcheon",
+    "alamat": "서울특별시 금천구 가산로 116 효연빌딩 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EA%B0%80%EC%82%B0%EB%A1%9C%20116%20%ED%9A%A8%EC%97%B0%EB%B9%8C%EB%94%A9%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EA%B0%80%EC%82%B0%EB%A1%9C%20116%20%ED%9A%A8%EC%97%B0%EB%B9%8C%EB%94%A9%203%EC%B8%B5"
+  },
+  {
+    "nama": "Seorae Global Village Center",
+    "nama_korea": "서래글로벌빌리지센터",
+    "wilayah": "Seoul · Seocho",
+    "alamat": "서울특별시 서초구 서래로 28 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EC%84%9C%EB%9E%98%EB%A1%9C%2028%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EC%84%9C%EB%9E%98%EB%A1%9C%2028%203%EC%B8%B5"
+  },
+  {
+    "nama": "Seongbuk Global Village Center",
+    "nama_korea": "성북글로벌빌리지센터",
+    "wilayah": "Seoul · Seongbuk",
+    "alamat": "서울특별시 성북구 성북로 134 1층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%84%B1%EB%B6%81%EB%A1%9C%20134%201%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%84%B1%EB%B6%81%EB%A1%9C%20134%201%EC%B8%B5"
+  },
+  {
+    "nama": "Yeonnam Global Village Center",
+    "nama_korea": "연남글로벌빌리지센터",
+    "wilayah": "Seoul · Mapo",
+    "alamat": "서울특별시 마포구 동교로 219 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C%20219%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C%20219%203%EC%B8%B5"
+  },
+  {
+    "nama": "Ichon Global Village Center",
+    "nama_korea": "이촌글로벌빌리지센터",
+    "wilayah": "Seoul · Yongsan",
+    "alamat": "서울특별시 용산구 이촌로 224 한강쇼핑센터 3층 304호",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%EC%B4%8C%EB%A1%9C%20224%20%ED%95%9C%EA%B0%95%EC%87%BC%ED%95%91%EC%84%BC%ED%84%B0%203%EC%B8%B5%20304%ED%98%B8",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%EC%B4%8C%EB%A1%9C%20224%20%ED%95%9C%EA%B0%95%EC%87%BC%ED%95%91%EC%84%BC%ED%84%B0%203%EC%B8%B5%20304%ED%98%B8"
+  },
+  {
+    "nama": "Itaewon Global Village Center",
+    "nama_korea": "이태원글로벌빌리지센터",
+    "wilayah": "Seoul · Yongsan",
+    "alamat": "서울특별시 용산구 이태원로27가길 54-14 지하 1층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C27%EA%B0%80%EA%B8%B8%2054-14%20%EC%A7%80%ED%95%98%201%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C27%EA%B0%80%EA%B8%B8%2054-14%20%EC%A7%80%ED%95%98%201%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Incheon",
+    "nama_korea": "인천외국인지원센터",
+    "wilayah": "Incheon · Namdong",
+    "alamat": "인천광역시 남동구 예술로192번길 40 인천광역시 새마을센터 8층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EB%8F%99%EA%B5%AC%20%EC%98%88%EC%88%A0%EB%A1%9C192%EB%B2%88%EA%B8%B8%2040%20%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%83%88%EB%A7%88%EC%9D%84%EC%84%BC%ED%84%B0%208%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EB%8F%99%EA%B5%AC%20%EC%98%88%EC%88%A0%EB%A1%9C192%EB%B2%88%EA%B8%B8%2040%20%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%83%88%EB%A7%88%EC%9D%84%EC%84%BC%ED%84%B0%208%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Incheon Cabang",
+    "nama_korea": "인천외국인주민지원센터 분소",
+    "wilayah": "Incheon · Namdong",
+    "alamat": "인천광역시 남동구 남동대로239번길 96 하나은행 남동산단금융센터지점 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EB%8F%99%EA%B5%AC%20%EB%82%A8%EB%8F%99%EB%8C%80%EB%A1%9C239%EB%B2%88%EA%B8%B8%2096%20%ED%95%98%EB%82%98%EC%9D%80%ED%96%89%20%EB%82%A8%EB%8F%99%EC%82%B0%EB%8B%A8%EA%B8%88%EC%9C%B5%EC%84%BC%ED%84%B0%EC%A7%80%EC%A0%90%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EB%8F%99%EA%B5%AC%20%EB%82%A8%EB%8F%99%EB%8C%80%EB%A1%9C239%EB%B2%88%EA%B8%B8%2096%20%ED%95%98%EB%82%98%EC%9D%80%ED%96%89%20%EB%82%A8%EB%8F%99%EC%82%B0%EB%8B%A8%EA%B8%88%EC%9C%B5%EC%84%BC%ED%84%B0%EC%A7%80%EC%A0%90%202%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Bantuan Imigrasi dan Warga Asing (asrama)",
+    "nama_korea": "법무부 출입국·외국인지원센터 생활관",
+    "wilayah": "Incheon · Jung-gu",
+    "alamat": "인천광역시 중구 영종해안북로1204번길 123",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%98%81%EC%A2%85%ED%95%B4%EC%95%88%EB%B6%81%EB%A1%9C1204%EB%B2%88%EA%B8%B8%20123",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%98%81%EC%A2%85%ED%95%B4%EC%95%88%EB%B6%81%EB%A1%9C1204%EB%B2%88%EA%B8%B8%20123"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Cheongju",
+    "nama_korea": "청주시외국인주민지원센터",
+    "wilayah": "Chungbuk · Cheongju",
+    "alamat": "충청북도 청주시 흥덕구 봉명로 163",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%ED%9D%A5%EB%8D%95%EA%B5%AC%20%EB%B4%89%EB%AA%85%EB%A1%9C%20163",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%ED%9D%A5%EB%8D%95%EA%B5%AC%20%EB%B4%89%EB%AA%85%EB%A1%9C%20163"
+  },
+  {
+    "nama": "Pusat Terpadu Warga Asing Daejeon",
+    "nama_korea": "대전광역시 외국인주민 통합지원센터",
+    "wilayah": "Daejeon · Dong-gu",
+    "alamat": "대전광역시 동구 대전로 841 2·3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC%20%EB%8C%80%EC%A0%84%EB%A1%9C%20841%202%C2%B73%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC%20%EB%8C%80%EC%A0%84%EB%A1%9C%20841%202%C2%B73%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Migran Plus Cheonan",
+    "nama_korea": "천안시다문화 이주민+센터",
+    "wilayah": "Chungnam · Cheonan",
+    "alamat": "충청남도 천안시 동남구 버들로 40 8층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EB%8F%99%EB%82%A8%EA%B5%AC%20%EB%B2%84%EB%93%A4%EB%A1%9C%2040%208%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EB%8F%99%EB%82%A8%EA%B5%AC%20%EB%B2%84%EB%93%A4%EB%A1%9C%2040%208%EC%B8%B5"
+  },
+  {
+    "nama": "Shelter Pekerja Asing Wilayah Chungnam",
+    "nama_korea": "충남광역외국인 노동자쉼터",
+    "wilayah": "Chungnam · Cheonan",
+    "alamat": "충청남도 천안시 서북구 노태산로 21",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EB%85%B8%ED%83%9C%EC%82%B0%EB%A1%9C%2021",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EB%85%B8%ED%83%9C%EC%82%B0%EB%A1%9C%2021"
+  },
+  {
+    "nama": "Busan Global City Foundation",
+    "nama_korea": "부산글로벌도시재단",
+    "wilayah": "Busan · Yeonje",
+    "alamat": "부산광역시 연제구 중앙대로 1000 국민연금 부산회관 13층",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%97%B0%EC%A0%9C%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C%201000%20%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%20%EB%B6%80%EC%82%B0%ED%9A%8C%EA%B4%80%2013%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%97%B0%EC%A0%9C%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C%201000%20%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%20%EB%B6%80%EC%82%B0%ED%9A%8C%EA%B4%80%2013%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Busan",
+    "nama_korea": "부산외국인주민지원센터",
+    "wilayah": "Busan · Sasang",
+    "alamat": "부산광역시 사상구 사상로 448 부산은행 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%82%AC%EC%83%81%EA%B5%AC%20%EC%82%AC%EC%83%81%EB%A1%9C%20448%20%EB%B6%80%EC%82%B0%EC%9D%80%ED%96%89%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%82%AC%EC%83%81%EA%B5%AC%20%EC%82%AC%EC%83%81%EB%A1%9C%20448%20%EB%B6%80%EC%82%B0%EC%9D%80%ED%96%89%203%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Bantuan Warga Asing Gyeongsangnam-do (shelter)",
+    "nama_korea": "경상남도외국인주민지원센터",
+    "wilayah": "Gyeongnam · Changwon",
+    "alamat": "경상남도 창원시 의창구 사화로18번길 30 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EC%9D%98%EC%B0%BD%EA%B5%AC%20%EC%82%AC%ED%99%94%EB%A1%9C18%EB%B2%88%EA%B8%B8%2030%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EC%9D%98%EC%B0%BD%EA%B5%AC%20%EC%82%AC%ED%99%94%EB%A1%9C18%EB%B2%88%EA%B8%B8%2030%203%EC%B8%B5"
+  },
+  {
+    "nama": "Jeju Global Center",
+    "nama_korea": "제주글로벌센터",
+    "wilayah": "Jeju",
+    "alamat": "제주특별자치도 제주시 중앙로 248 아산빌딩 5층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C%20248%20%EC%95%84%EC%82%B0%EB%B9%8C%EB%94%A9%205%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C%20248%20%EC%95%84%EC%82%B0%EB%B9%8C%EB%94%A9%205%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Konsultasi Perempuan Migran Jeju",
+    "nama_korea": "제주이주여성상담소",
+    "wilayah": "Jeju",
+    "alamat": "제주특별자치도 제주시 도남로15길 5 영진빌딩 1층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EB%8F%84%EB%82%A8%EB%A1%9C15%EA%B8%B8%205%20%EC%98%81%EC%A7%84%EB%B9%8C%EB%94%A9%201%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EB%8F%84%EB%82%A8%EB%A1%9C15%EA%B8%B8%205%20%EC%98%81%EC%A7%84%EB%B9%8C%EB%94%A9%201%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Warga Asing Yeongcheon",
+    "nama_korea": "(사)영천외국인센터",
+    "wilayah": "Gyeongbuk · Yeongcheon",
+    "alamat": "경상북도 영천시 최무선로 214 3층",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%98%81%EC%B2%9C%EC%8B%9C%20%EC%B5%9C%EB%AC%B4%EC%84%A0%EB%A1%9C%20214%203%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%98%81%EC%B2%9C%EC%8B%9C%20%EC%B5%9C%EB%AC%B4%EC%84%A0%EB%A1%9C%20214%203%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Hak Asasi Perempuan Migran Korea",
+    "nama_korea": "한국이주여성인권센터",
+    "wilayah": "Seoul · Jongno",
+    "alamat": "서울특별시 종로구 종로65길 27-1 코콤빌딩 2층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C65%EA%B8%B8%2027-1%20%EC%BD%94%EC%BD%A4%EB%B9%8C%EB%94%A9%202%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C65%EA%B8%B8%2027-1%20%EC%BD%94%EC%BD%A4%EB%B9%8C%EB%94%A9%202%EC%B8%B5"
+  },
+  {
+    "nama": "Pusat Konsultasi Perempuan Migran Seoul",
+    "nama_korea": "서울이주여성상담센터",
+    "wilayah": "Seoul · Jongno",
+    "alamat": "서울특별시 종로구 종로 38 서울글로벌센터빌딩 6층",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%2038%20%EC%84%9C%EC%9A%B8%EA%B8%80%EB%A1%9C%EB%B2%8C%EC%84%BC%ED%84%B0%EB%B9%8C%EB%94%A9%206%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%2038%20%EC%84%9C%EC%9A%B8%EA%B8%80%EB%A1%9C%EB%B2%8C%EC%84%BC%ED%84%B0%EB%B9%8C%EB%94%A9%206%EC%B8%B5"
+  },
+  {
+    "nama": "Lembaga Bantuan Perempuan Migran Korban Kekerasan Busan",
+    "nama_korea": "부산 폭력피해 이주여성 지원기관",
+    "wilayah": "Busan · Dongrae",
+    "alamat": "부산광역시 동래구 사직로 24 5층",
+    "kakao_map": "https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EC%82%AC%EC%A7%81%EB%A1%9C%2024%205%EC%B8%B5",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EC%82%AC%EC%A7%81%EB%A1%9C%2024%205%EC%B8%B5"
+  },
+  {
+    "nama": "Durebang",
+    "nama_korea": "두레방",
+    "wilayah": "Gyeonggi · Uijeongbu",
+    "alamat": "경기도 의정부시 민락로 195 중흥S클래스트와이스 C동 243호",
+    "kakao_map": "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C%20%EB%AF%BC%EB%9D%BD%EB%A1%9C%20195%20%EC%A4%91%ED%9D%A5S%ED%81%B4%EB%9E%98%EC%8A%A4%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4%20C%EB%8F%99%20243%ED%98%B8",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C%20%EB%AF%BC%EB%9D%BD%EB%A1%9C%20195%20%EC%A4%91%ED%9D%A5S%ED%81%B4%EB%9E%98%EC%8A%A4%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4%20C%EB%8F%99%20243%ED%98%B8"
+  },
+  {
+    "nama": "YWCA Yeosu Perlindungan Perempuan Migran",
+    "nama_korea": "여수YWCA 이주여성 보호시설",
+    "wilayah": "Jeonnam · Yeosu",
+    "alamat": "전라남도 여수시 동문로 120",
+    "kakao_map": "https://map.kakao.com/link/search/%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%97%AC%EC%88%98%EC%8B%9C%20%EB%8F%99%EB%AC%B8%EB%A1%9C%20120",
+    "naver_map": "https://m.map.naver.com/search2/search.naver?query=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%EC%97%AC%EC%88%98%EC%8B%9C%20%EB%8F%99%EB%AC%B8%EB%A1%9C%20120"
+  }
+]
