@@ -1,7 +1,7 @@
 # Etalase GitHub Kawan E9 — Panduan Pemilik 🏪
 
 Dokumen ini daftar periksa memaksimalkan fungsi GitHub repo
-**kawan-e9/kawan-e9**. Bagian yang bisa dikerjakan lewat file sudah
+**wonfarming/kawan-e9**. Bagian yang bisa dikerjakan lewat file sudah
 dikerjakan di repo; bagian yang hanya bisa diklik pemilik di
 halaman GitHub ditulis persis nilai isinya, tinggal salin-tempel.
 
@@ -107,7 +107,7 @@ Perantau Indonesia di Korea Selatan 🇮🇩🇰🇷 Membangun aplikasi untuk se
 - **URL:** `https://wonfarming.github.io/kawan-e9/`
 - **Pin repo:** kawan-e9, teman-saenghwal, sailfishlivewallpaper
   (Customize your pins di profil).
-- Catatan: repo profil khusus `kawan-e9/kawan-e9` adalah repo ini
+- Catatan: repo profil khusus `wonfarming/kawan-e9` adalah repo ini
   sendiri, jadi README etalase di sini otomatis jadi etalase profil.
 
 ### 8. Label tambahan (opsional)

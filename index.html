@@ -4110,7 +4110,7 @@
       const { isoToday } = getSeoulTimeParts();
       const [yy, mm] = isoToday.split("-");
       const ym = yy + "-" + mm;
-      const ns = "kawan-e9.github.io";
+      const ns = "wonfarming.github.io";
       const keys = { daily: "visits-" + isoToday, monthly: "visits-" + ym, yearly: "visits-" + yy };
       let counted = false;
       try { counted = sessionStorage.getItem(VISIT_SESSION_KEY) === isoToday; } catch (e) {}
